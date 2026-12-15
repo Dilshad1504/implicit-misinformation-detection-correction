@@ -5,10 +5,14 @@ __pycache__/
 venv/
 
 # Large model weights (>100 MB GitHub limit) - keep configs/tokenizers or ignore all checkpoints
-models/**/model.safetensors
+# Ignore unused checkpoints; keep ONLY models/classifier_threshold_tuned/
+models/classifier/
 models/classifier_backup*/
 models/classifier_baseline_oct26/
 models/classifier_distilbert_*/
+models/classifier_final/
+models/classifier_implicit_tuned/
+models/classifier_improved/
 models/classifier_nli_roberta/
 
 # Cached probability arrays & archived scratch scripts
