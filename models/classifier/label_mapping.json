@@ -1,0 +1,25 @@
+{
+  "label2id": {
+    "NORMAL": 0,
+    "IMPLICIT": 1,
+    "EXPLICIT": 2
+  },
+  "id2label": {
+    "0": "NORMAL",
+    "1": "IMPLICIT",
+    "2": "EXPLICIT"
+  },
+  "model_name": "distilbert-base-uncased",
+  "dataset_file": "dataset_final.csv",
+  "best_epoch": 3,
+  "best_val_macro_f1": 0.8164,
+  "best_val_accuracy": 0.7999,
+  "max_length": 64,
+  "class_weights": [
+    0.8660013306719894,
+    0.9431884057971015,
+    1.273830495204541
+  ],
+  "seed": 42,
+  "trained_at": "2026-10-26 19:29:21"
+}

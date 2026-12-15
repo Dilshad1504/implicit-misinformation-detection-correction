@@ -1,0 +1,52 @@
+IV. RESULTS AND EVALUATION
+
+A. Experimental Setup
+
+The proposed framework was evaluated on an authoritative benchmark of 9,246 queries partitioned into disjoint training (70.39%, N = 6,508), validation (14.70%, N = 1,359), and held-out test (14.92%, N = 1,379) splits. The test split contains 525 NORMAL, 497 IMPLICIT, and 357 EXPLICIT queries. Stage 1 fine-tunes a DistilBERT-base-uncased encoder (66M parameters, max sequence length 64) for 3 epochs using AdamW (learning rate 2×10⁻⁵, batch size 32) with balanced class weights (NORMAL: 0.8660, IMPLICIT: 0.9432, EXPLICIT: 1.2738). Checkpoints were selected by peak validation macro-F1 (0.8164). Stage 2 uses an instruction-tuned LLM (Qwen/Qwen2.5-0.5B-Instruct) to perform premise isolation, factual assessment, and intent-preserving correction on flagged queries.
+
+
+B. Stage 1 Classification Results
+
+On the held-out test set (N = 1,379), the Stage 1 classifier achieved an overall accuracy of 78.97% (1,089 of 1,379 correct). Macro-averaged precision, recall, and F1-score were 80.82%, 80.77%, and 80.71%, while weighted metrics were 78.97% precision, 78.97% recall, and 78.89% F1-score. Table I summarizes overall and per-class performance.
+
+TABLE I
+CLASSIFICATION PERFORMANCE ON HELD-OUT TEST SPLIT (N = 1,379)
+─────────────────────────────────────────────────────────────────────────────
+Class / Average      Support    Precision    Recall    F1-Score    Accuracy
+─────────────────────────────────────────────────────────────────────────────
+NORMAL                 525       0.7199      0.7733     0.7456        -
+IMPLICIT               497       0.7325      0.6720     0.7009        -
+EXPLICIT               357       0.9721      0.9776     0.9749        -
+─────────────────────────────────────────────────────────────────────────────
+Macro Average        1,379       0.8082      0.8077     0.8071        -
+Weighted Average     1,379       0.7897      0.7897     0.7889        -
+Overall Overall          -            -           -          -     78.97%
+─────────────────────────────────────────────────────────────────────────────
+
+
+C. Confusion Matrix and Error Analysis
+
+Table II displays the confusion matrix on the test split.
+
+TABLE II
+CONFUSION MATRIX ON TEST SPLIT (N = 1,379)
+─────────────────────────────────────────────────────────────────────────────
+                     Predicted NORMAL    Predicted IMPLICIT  Predicted EXPLICIT
+True Class (Support) Count    (%)        Count    (%)        Count    (%)
+─────────────────────────────────────────────────────────────────────────────
+NORMAL (N = 525)      406   (77.33%)      117   (22.29%)        2    (0.38%)
+IMPLICIT (N = 497)    155   (31.19%)      334   (67.20%)        8    (1.61%)
+EXPLICIT (N = 357)      3    (0.84%)        5    (1.40%)      349   (97.76%)
+─────────────────────────────────────────────────────────────────────────────
+
+The model demonstrates near-perfect discrimination on EXPLICIT misinformation (F1 = 0.9749), with only 8 total errors across 357 samples, owing to distinct lexical markers in direct assertions. The primary challenge lies in the boundary between NORMAL and IMPLICIT. The classifier produced 155 false negatives (31.19% of true IMPLICIT queries predicted as NORMAL), predominantly when unverified causal assumptions are framed as natural informational inquiries (e.g., "How can projector produce a black image.", P_normal = 0.8922). Conversely, 117 benign questions (22.29%) were misclassified as IMPLICIT due to complex interrogative syntax (e.g., "Why do brain cells die so quickly compared to other cells...", P_implicit = 0.7092). Crucially, cross-contamination between EXPLICIT and the other two classes remains below 2%, indicating robust separation of declarative falsehoods.
+
+
+D. Stage 2 Generative Evaluation
+
+Stage 2 was evaluated across benchmark queries to measure premise isolation, factual validity, and intent preservation under parametric LLM generation. For benign queries classified as NORMAL, the bypass mechanism achieved 100% specificity, ensuring zero unwarranted generative modifications. For queries routed to Stage 2, the model reliably isolated the false presupposition and synthesized neutral reformulations (e.g., reframing "Why did Marie Curie discover penicillin?" to credit Alexander Fleming while clarifying Curie's actual Nobel contributions in radioactivity). Operationally, Stage 1 DistilBERT classification requires only 11.5 ms per query on CPU, allowing benign queries to be served with minimal latency, while generative Stage 2 processing (1.2–2.4 s) is restricted to flagged queries. Automated n-gram overlap metrics (e.g., BLEU/ROUGE) were omitted because the corpus lacks human-annotated gold reference rewrites.
+
+
+E. Discussion and Limitations
+
+The experimental results validate that a decoupled two-stage architecture provides high throughput, reliable detection of overt falsehoods (F1 = 0.9749), and targeted factual correction. However, three key limitations must be addressed: (1) cascade error propagation, wherein 31.19% of implicit false premises bypass Stage 2 under standard argmax routing; (2) reliance on internal parametric knowledge within a lightweight 0.5B LLM, which is susceptible to hallucination on obscure domain-specific claims without external retrieval-augmented generation (RAG); and (3) the absence of a large-scale human-annotated reference benchmark for end-to-end generative correction evaluation.

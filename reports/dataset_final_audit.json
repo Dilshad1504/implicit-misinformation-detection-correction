@@ -1,0 +1,107 @@
+{
+  "dataset_path": "dataset_final.csv",
+  "total_rows": 9066,
+  "columns": [
+    "id",
+    "query",
+    "query_type",
+    "is_implicit",
+    "_model_split",
+    "dataset_source",
+    "source_role"
+  ],
+  "missing_values": {
+    "id": 0,
+    "query": 0,
+    "query_type": 0,
+    "is_implicit": 0,
+    "_model_split": 0,
+    "dataset_source": 0,
+    "source_role": 0
+  },
+  "split_counts": {
+    "train": 6328,
+    "test": 1379,
+    "validation": 1359
+  },
+  "class_counts": {
+    "NORMAL": 3500,
+    "IMPLICIT": 3225,
+    "EXPLICIT": 2341
+  },
+  "crosstab_split_class": {
+    "EXPLICIT": {
+      "test": 357,
+      "train": 1633,
+      "validation": 351,
+      "All": 2341
+    },
+    "IMPLICIT": {
+      "test": 497,
+      "train": 2245,
+      "validation": 483,
+      "All": 3225
+    },
+    "NORMAL": {
+      "test": 525,
+      "train": 2450,
+      "validation": 525,
+      "All": 3500
+    },
+    "All": {
+      "test": 1379,
+      "train": 6328,
+      "validation": 1359,
+      "All": 9066
+    }
+  },
+  "expected_counts_match": true,
+  "discrepancies": [],
+  "is_implicit_vs_class": {
+    "false": {
+      "EXPLICIT": 2341,
+      "IMPLICIT": 0,
+      "NORMAL": 3500
+    },
+    "true": {
+      "EXPLICIT": 0,
+      "IMPLICIT": 3225,
+      "NORMAL": 0
+    }
+  },
+  "duplicate_queries_count": 0,
+  "cross_split_leakage": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "sources": {
+    "CREPE": 5717,
+    "Synthetic_Explicit_Augmentation": 1659,
+    "Synthetic_Balancing_Augmentation": 1356,
+    "EchoMist": 308,
+    "PresuppositionAugmented": 26
+  },
+  "roles": {
+    "auxiliary": 5717,
+    "external_core_task": 3323,
+    "auxiliary_training_augmentation": 26
+  },
+  "train_class_counts": {
+    "NORMAL": 2450,
+    "IMPLICIT": 2245,
+    "EXPLICIT": 1633
+  },
+  "train_balanced_weights": {
+    "NORMAL": 0.861,
+    "IMPLICIT": 0.9396,
+    "EXPLICIT": 1.2917
+  },
+  "length_statistics": {
+    "mean_words": 16.25,
+    "median_words": 15.0,
+    "p95_words": 30.0,
+    "p99_words": 44.0,
+    "max_words": 180
+  }
+}

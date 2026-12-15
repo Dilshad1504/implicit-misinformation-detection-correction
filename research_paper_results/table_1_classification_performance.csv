@@ -1,0 +1,7 @@
+Class / Average,Support,Precision,Recall,F1-Score
+NORMAL,357,0.7094,0.7591,0.7334
+IMPLICIT,357,0.7305,0.6835,0.7062
+EXPLICIT,357,0.9803,0.9748,0.9775
+Macro average,"1,071",0.8067,0.8058,0.8057
+Weighted average,"1,071",0.8058,0.8058,0.8057
+Overall accuracy,"1,071",—,—,0.8058

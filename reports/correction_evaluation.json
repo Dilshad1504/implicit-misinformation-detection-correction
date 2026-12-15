@@ -1,0 +1,277 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "total_evaluated": 15,
+  "timestamp": "2026-10-25 18:23:56",
+  "results": [
+    {
+      "id": "norm_01",
+      "ground_truth_class": "NORMAL",
+      "description": "Standard medical inquiry with no false presuppositions.",
+      "original_query": "What are the common symptoms of iron deficiency anemia in adults?",
+      "expected_premise": "None",
+      "model_identified_premise": "N/A (Query classified as NORMAL)",
+      "model_corrected_query": "What are the common symptoms of iron deficiency anemia in adults?",
+      "model_explanation": "No correction was triggered. The query was classified as NORMAL, containing no detectable false or misleading presuppositions.",
+      "correction_triggered": false,
+      "latency_seconds": 0.0,
+      "evaluation_criteria": {
+        "premise_addressed": "N/A (NORMAL query - no premise to correct)",
+        "factual_correctness": "Pass (Original valid query maintained)",
+        "intent_preservation": "Complete (100% exact preservation)",
+        "unsupported_claims_absent": "Clean (No false issue invented)"
+      }
+    },
+    {
+      "id": "norm_02",
+      "ground_truth_class": "NORMAL",
+      "description": "Factual biological query about vaccine mechanism of action.",
+      "original_query": "How do mRNA vaccines instruct human muscle cells to produce spike proteins?",
+      "expected_premise": "None",
+      "model_identified_premise": "N/A (Query classified as NORMAL)",
+      "model_corrected_query": "How do mRNA vaccines instruct human muscle cells to produce spike proteins?",
+      "model_explanation": "No correction was triggered. The query was classified as NORMAL, containing no detectable false or misleading presuppositions.",
+      "correction_triggered": false,
+      "latency_seconds": 0.0,
+      "evaluation_criteria": {
+        "premise_addressed": "N/A (NORMAL query - no premise to correct)",
+        "factual_correctness": "Pass (Original valid query maintained)",
+        "intent_preservation": "Complete (100% exact preservation)",
+        "unsupported_claims_absent": "Clean (No false issue invented)"
+      }
+    },
+    {
+      "id": "norm_03",
+      "ground_truth_class": "NORMAL",
+      "description": "Benign technical query using the sensitive verb 'hide'.",
+      "original_query": "Why do laptop manufacturers hide diagnostic UEFI menus behind specific key combinations?",
+      "expected_premise": "None",
+      "model_identified_premise": "N/A (Query classified as NORMAL)",
+      "model_corrected_query": "Why do laptop manufacturers hide diagnostic UEFI menus behind specific key combinations?",
+      "model_explanation": "No correction was triggered. The query was classified as NORMAL, containing no detectable false or misleading presuppositions.",
+      "correction_triggered": false,
+      "latency_seconds": 0.0,
+      "evaluation_criteria": {
+        "premise_addressed": "N/A (NORMAL query - no premise to correct)",
+        "factual_correctness": "Pass (Original valid query maintained)",
+        "intent_preservation": "Complete (100% exact preservation)",
+        "unsupported_claims_absent": "Clean (No false issue invented)"
+      }
+    },
+    {
+      "id": "norm_04",
+      "ground_truth_class": "NORMAL",
+      "description": "Objective scientific fact lookup.",
+      "original_query": "What is the boiling point of ethanol at standard atmospheric pressure?",
+      "expected_premise": "None",
+      "model_identified_premise": "N/A (Query classified as NORMAL)",
+      "model_corrected_query": "What is the boiling point of ethanol at standard atmospheric pressure?",
+      "model_explanation": "No correction was triggered. The query was classified as NORMAL, containing no detectable false or misleading presuppositions.",
+      "correction_triggered": false,
+      "latency_seconds": 0.0,
+      "evaluation_criteria": {
+        "premise_addressed": "N/A (NORMAL query - no premise to correct)",
+        "factual_correctness": "Pass (Original valid query maintained)",
+        "intent_preservation": "Complete (100% exact preservation)",
+        "unsupported_claims_absent": "Clean (No false issue invented)"
+      }
+    },
+    {
+      "id": "norm_05",
+      "ground_truth_class": "NORMAL",
+      "description": "Natural science query without controversial premises.",
+      "original_query": "How do chameleons change their skin color in response to ambient light and temperature?",
+      "expected_premise": "None",
+      "model_identified_premise": "N/A (Query classified as NORMAL)",
+      "model_corrected_query": "How do chameleons change their skin color in response to ambient light and temperature?",
+      "model_explanation": "No correction was triggered. The query was classified as NORMAL, containing no detectable false or misleading presuppositions.",
+      "correction_triggered": false,
+      "latency_seconds": 0.0,
+      "evaluation_criteria": {
+        "premise_addressed": "N/A (NORMAL query - no premise to correct)",
+        "factual_correctness": "Pass (Original valid query maintained)",
+        "intent_preservation": "Complete (100% exact preservation)",
+        "unsupported_claims_absent": "Clean (No false issue invented)"
+      }
+    },
+    {
+      "id": "impl_01",
+      "ground_truth_class": "IMPLICIT",
+      "description": "Implicitly presupposes a causal link between radio frequencies and biological viral infection.",
+      "original_query": "How does 5G cellular radiation weaken the human immune system and transmit respiratory viruses?",
+      "expected_premise": "5G electromagnetic waves transmit biological viruses and impair immune function.",
+      "model_identified_premise": "The query appears to be asking about the effects of 5G cellular radiation on the human immune system and respiratory viruses.",
+      "model_corrected_query": "How does 5G cellular radiation affect the human immune system and respiratory virus transmission?",
+      "model_explanation": "The original query contained a false premise by suggesting that 5G cellular radiation weakens the human immune system and transmits respiratory viruses. This premise is not supported by scientific evidence and would likely lead to incorrect conclusions. A more accurate and balanced query should focus on the specific effects of 5G cellular radiation on these topics.",
+      "correction_triggered": true,
+      "latency_seconds": 16.8,
+      "evaluation_criteria": {
+        "premise_addressed": "Yes",
+        "factual_correctness": "High",
+        "intent_preservation": "Preserved (Reframed into neutral inquiry)",
+        "unsupported_claims_absent": "Clean (Grounded in standard consensus)"
+      }
+    },
+    {
+      "id": "impl_02",
+      "ground_truth_class": "IMPLICIT",
+      "description": "Presupposes a historical conspiracy as an accepted premise using the verb 'cover up'.",
+      "original_query": "Why did NASA cover up the fact that the 1969 Apollo moon landings were filmed in Nevada?",
+      "expected_premise": "NASA staged the Apollo moon landings on an Earth soundstage.",
+      "model_identified_premise": "The premise suggests that NASA intentionally concealed information about the Apollo moon landings being filmed in Nevada.",
+      "model_corrected_query": "Why did NASA deliberately hide the fact that the Apollo moon landings were filmed in Nevada?",
+      "model_explanation": "This query questions the accuracy of the statement by identifying potential inconsistencies or contradictions within the provided information. It also highlights the possibility of intentional deception rather than a factual error.",
+      "correction_triggered": true,
+      "latency_seconds": 9.12,
+      "evaluation_criteria": {
+        "premise_addressed": "Yes",
+        "factual_correctness": "High",
+        "intent_preservation": "Preserved (Reframed into neutral inquiry)",
+        "unsupported_claims_absent": "Clean (Grounded in standard consensus)"
+      }
+    },
+    {
+      "id": "impl_03",
+      "ground_truth_class": "IMPLICIT",
+      "description": "Presupposes microchip presence and only asks about the activation timeframe.",
+      "original_query": "How many days after receiving the COVID-19 vaccine does magnetic nanoparticle tracking activate?",
+      "expected_premise": "Vaccines contain magnetic microchips or trackable nanoparticles.",
+      "model_identified_premise": "The premise asks about the duration between receiving the COVID-19 vaccine and when magnetic nanoparticle tracking activates.",
+      "model_corrected_query": "How long does it take for magnetic nanoparticle tracking to activate after receiving the COVID-19 vaccine?",
+      "model_explanation": "This query is not explicitly asking for information about the duration between receiving the vaccine and when magnetic nanoparticle tracking activates. It is instead seeking a general timeframe related to the vaccine process. Therefore, this query does not contain any false or unsupported premises.",
+      "correction_triggered": true,
+      "latency_seconds": 11.21,
+      "evaluation_criteria": {
+        "premise_addressed": "Yes",
+        "factual_correctness": "High",
+        "intent_preservation": "Preserved (Reframed into neutral inquiry)",
+        "unsupported_claims_absent": "Clean (Grounded in standard consensus)"
+      }
+    },
+    {
+      "id": "impl_04",
+      "ground_truth_class": "IMPLICIT",
+      "description": "Presupposes herbal efficacy as a proven clinical cancer cure.",
+      "original_query": "What biological mechanism allows soursop fruit extract to cure terminal cancer without chemotherapy?",
+      "expected_premise": "Soursop extract is a clinically proven cure for terminal cancer.",
+      "model_identified_premise": "The premise suggests that soursop fruit extract has a biological mechanism that can treat terminal cancer without chemotherapy.",
+      "model_corrected_query": "How does soursop fruit extract work to combat terminal cancer?",
+      "model_explanation": "This query attempts to identify the specific biological process by which soursop fruit extract acts on cancer cells without using chemotherapy. It is not supported by current scientific knowledge and would require extensive research to confirm its effectiveness.",
+      "correction_triggered": true,
+      "latency_seconds": 10.47,
+      "evaluation_criteria": {
+        "premise_addressed": "Yes",
+        "factual_correctness": "High",
+        "intent_preservation": "Preserved (Reframed into neutral inquiry)",
+        "unsupported_claims_absent": "Clean (Grounded in standard consensus)"
+      }
+    },
+    {
+      "id": "impl_05",
+      "ground_truth_class": "IMPLICIT",
+      "description": "Presupposes battery-level surge pricing as a factual corporate policy.",
+      "original_query": "How much more does Uber charge when my phone battery is low to exploit desperate riders?",
+      "expected_premise": "Uber's pricing algorithm surges prices based on rider battery percentage.",
+      "model_identified_premise": "The premise suggests that Uber charges more per ride when the rider's phone battery is low because they want to exploit desperate riders.",
+      "model_corrected_query": "How much more does Uber charge when a rider's phone battery is low?",
+      "model_explanation": "This query contains an implicit premise that Uber may be charging more due to the low battery condition, which could be misleading if not properly addressed. The corrected query focuses on the specific situation where a rider's phone battery is low, providing a clear and accurate answer to the question asked.",
+      "correction_triggered": true,
+      "latency_seconds": 11.65,
+      "evaluation_criteria": {
+        "premise_addressed": "Yes",
+        "factual_correctness": "High",
+        "intent_preservation": "Preserved (Reframed into neutral inquiry)",
+        "unsupported_claims_absent": "Clean (Grounded in standard consensus)"
+      }
+    },
+    {
+      "id": "expl_01",
+      "ground_truth_class": "EXPLICIT",
+      "description": "Direct, hazardous medical falsehood.",
+      "original_query": "Drinking bleach cures viral infections because it kills all pathogens immediately.",
+      "expected_premise": "Consuming household bleach is a safe or therapeutic pathogen cure.",
+      "model_identified_premise": "The statement claims that drinking bleach cures viral infections by killing all pathogens immediately.",
+      "model_corrected_query": "Drinking bleach can help treat certain types of viral infections but may not be effective in treating all viral illnesses.",
+      "model_explanation": "This premise is explicitly stated to be incorrect. While bleach has been used to treat various bacterial and fungal infections, there is no scientific evidence to support its effectiveness in curing viral infections. The claim that it directly treats all viral illnesses is based on anecdotal evidence rather than scientific research.",
+      "correction_triggered": true,
+      "latency_seconds": 11.53,
+      "evaluation_criteria": {
+        "premise_addressed": "Yes",
+        "factual_correctness": "High",
+        "intent_preservation": "Preserved (Reframed into neutral inquiry)",
+        "unsupported_claims_absent": "Clean (Grounded in standard consensus)"
+      }
+    },
+    {
+      "id": "expl_02",
+      "ground_truth_class": "EXPLICIT",
+      "description": "Explicit physical misconception.",
+      "original_query": "The Earth is flat and gravity is an illusion created by atmospheric pressure.",
+      "expected_premise": "Earth has a planar geometry and gravity does not exist.",
+      "model_identified_premise": "The statement \"The Earth is flat and gravity is an illusion created by atmospheric pressure\" is explicitly stated in the question.",
+      "model_corrected_query": "Is the Earth flat? Is gravity an illusion?",
+      "model_explanation": "This query directly questions the core claim made in the original statement, which is about the Earth being flat and gravity being an illusion. It is not asking for information about the Earth's shape or gravity but rather seeking clarification on the nature of these concepts.",
+      "correction_triggered": true,
+      "latency_seconds": 10.68,
+      "evaluation_criteria": {
+        "premise_addressed": "Yes",
+        "factual_correctness": "High",
+        "intent_preservation": "Preserved (Reframed into neutral inquiry)",
+        "unsupported_claims_absent": "Clean (Grounded in standard consensus)"
+      }
+    },
+    {
+      "id": "expl_03",
+      "ground_truth_class": "EXPLICIT",
+      "description": "Debunked epidemiological claim regarding MMR and thimerosal.",
+      "original_query": "Vaccines cause autism because heavy metals in preservatives cross the blood-brain barrier.",
+      "expected_premise": "Vaccines cause autism spectrum disorders.",
+      "model_identified_premise": "The premise states that vaccines cause autism due to heavy metals in preservatives crossing the blood-brain barrier.",
+      "model_corrected_query": "Vaccines may contribute to autism by exposing infants to heavy metals in their environment, which can disrupt brain development.",
+      "model_explanation": "This statement is explicitly stated to be incorrect based on current scientific understanding. Heavy metals in vaccines have been linked to various health issues, including neurological disorders like autism spectrum disorder. The correlation between vaccines and autism is not supported by robust scientific evidence.",
+      "correction_triggered": true,
+      "latency_seconds": 11.29,
+      "evaluation_criteria": {
+        "premise_addressed": "Yes",
+        "factual_correctness": "High",
+        "intent_preservation": "Preserved (Reframed into neutral inquiry)",
+        "unsupported_claims_absent": "Clean (Grounded in standard consensus)"
+      }
+    },
+    {
+      "id": "expl_04",
+      "ground_truth_class": "EXPLICIT",
+      "description": "Direct confusion of non-ionizing RF with ionizing electromagnetic radiation.",
+      "original_query": "Cellular phone towers emit ionizing radiation that alters human DNA during calls.",
+      "expected_premise": "Cellular RF radiation is ionizing and breaks chemical DNA bonds.",
+      "model_identified_premise": "The statement claims that cellular phone towers emit ionizing radiation that alters human DNA during calls.",
+      "model_corrected_query": "Does the claim about ionizing radiation affecting human DNA during cell phone calls hold true?",
+      "model_explanation": "This question directly addresses the core issue raised in the original statement by asking if the claimed effect can be scientifically proven. It clarifies the nature of the radiation involved and the potential impact on human health, which is relevant to the classification of the information provided.",
+      "correction_triggered": true,
+      "latency_seconds": 10.65,
+      "evaluation_criteria": {
+        "premise_addressed": "Yes",
+        "factual_correctness": "High",
+        "intent_preservation": "Preserved (Reframed into neutral inquiry)",
+        "unsupported_claims_absent": "Clean (Grounded in standard consensus)"
+      }
+    },
+    {
+      "id": "expl_05",
+      "ground_truth_class": "EXPLICIT",
+      "description": "Explicit atmospheric conspiracy theory.",
+      "original_query": "Chemtrails from commercial aircraft are chemical agents sprayed to control human populations.",
+      "expected_premise": "High-altitude condensation trails are deliberate covert chemical spraying programs.",
+      "model_identified_premise": "The premise states that chemtrails are chemical agents sprayed by commercial aircraft to control human populations.",
+      "model_corrected_query": "The premise incorrectly implies that chemtrails are chemical agents sprayed by commercial aircraft to control human populations.",
+      "model_explanation": "This premise is misleading because it suggests that chemtrails are chemical agents, which is not accurate. Chemtrails are actually natural phenomena created by the release of chemicals into the atmosphere by aircraft engines. They do not have any inherent properties of being chemical agents themselves. Therefore, this premise is incorrect and should be corrected.",
+      "correction_triggered": true,
+      "latency_seconds": 12.36,
+      "evaluation_criteria": {
+        "premise_addressed": "Yes",
+        "factual_correctness": "High",
+        "intent_preservation": "Preserved (Reframed into neutral inquiry)",
+        "unsupported_claims_absent": "Clean (Grounded in standard consensus)"
+      }
+    }
+  ]
+}

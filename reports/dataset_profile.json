@@ -1,0 +1,109 @@
+{
+  "dataset_file": "final_three_class_dataset.csv",
+  "total_samples": 8804,
+  "columns": [
+    "id",
+    "query",
+    "query_type",
+    "is_implicit",
+    "_model_split",
+    "dataset_source",
+    "source_role"
+  ],
+  "missing_values": {
+    "id": 0,
+    "query": 0,
+    "query_type": 0,
+    "is_implicit": 0,
+    "_model_split": 0,
+    "dataset_source": 0,
+    "source_role": 0
+  },
+  "duplicate_queries": 0,
+  "split_distribution": {
+    "counts": {
+      "train": 6171,
+      "test": 1317,
+      "validation": 1316
+    },
+    "percentages": {
+      "train": 70.09,
+      "test": 14.96,
+      "validation": 14.95
+    }
+  },
+  "label_distribution": {
+    "counts": {
+      "NORMAL": 6253,
+      "IMPLICIT": 2460,
+      "EXPLICIT": 91
+    },
+    "percentages": {
+      "NORMAL": 71.02,
+      "IMPLICIT": 27.94,
+      "EXPLICIT": 1.03
+    }
+  },
+  "crosstab_split_vs_label": {
+    "EXPLICIT": {
+      "test": 14,
+      "train": 64,
+      "validation": 13
+    },
+    "IMPLICIT": {
+      "test": 366,
+      "train": 1728,
+      "validation": 366
+    },
+    "NORMAL": {
+      "test": 937,
+      "train": 4379,
+      "validation": 937
+    }
+  },
+  "sources": {
+    "CREPE": 8466,
+    "EchoMist": 308,
+    "PresuppositionAugmented": 30
+  },
+  "roles": {
+    "auxiliary": 8466,
+    "external_core_task": 308,
+    "auxiliary_training_augmentation": 30
+  },
+  "presupposition_augmented_audit": {
+    "count": 30,
+    "split_distribution": {
+      "train": 30
+    },
+    "label_distribution": {
+      "IMPLICIT": 21,
+      "NORMAL": 9
+    },
+    "all_in_train": true,
+    "verified_annotations": true
+  },
+  "length_statistics": {
+    "words": {
+      "mean": 16.39,
+      "std": 9.43,
+      "min": 2,
+      "p50": 14.0,
+      "p90": 27.0,
+      "p95": 32.0,
+      "p99": 46.0,
+      "max": 180
+    },
+    "characters": {
+      "mean": 91.37,
+      "std": 52.82,
+      "min": 15,
+      "max": 1006
+    }
+  },
+  "train_class_weights_balanced": {
+    "NORMAL": 0.4697,
+    "IMPLICIT": 1.1904,
+    "EXPLICIT": 32.1406
+  }
+}

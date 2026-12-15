@@ -1,0 +1,68 @@
+{
+  "split": "test",
+  "sample_count": 1071,
+  "overall": {
+    "accuracy": 0.7993,
+    "macro_f1": 0.7991,
+    "weighted_f1": 0.7991
+  },
+  "per_class": {
+    "NORMAL": {
+      "precision": 0.6939,
+      "recall": 0.7619,
+      "f1_score": 0.7263,
+      "support": 357
+    },
+    "IMPLICIT": {
+      "precision": 0.7231,
+      "recall": 0.6583,
+      "f1_score": 0.6891,
+      "support": 357
+    },
+    "EXPLICIT": {
+      "precision": 0.9859,
+      "recall": 0.9776,
+      "f1_score": 0.9817,
+      "support": 357
+    }
+  },
+  "confusion_matrix_raw": [
+    [
+      272,
+      85,
+      0
+    ],
+    [
+      117,
+      235,
+      5
+    ],
+    [
+      3,
+      5,
+      349
+    ]
+  ],
+  "confusion_matrix_normalized": [
+    [
+      0.7619,
+      0.2381,
+      0.0
+    ],
+    [
+      0.3277,
+      0.6583,
+      0.014
+    ],
+    [
+      0.0084,
+      0.014,
+      0.9776
+    ]
+  ],
+  "classes": [
+    "NORMAL",
+    "IMPLICIT",
+    "EXPLICIT"
+  ]
+}

@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large model weights (>100 MB GitHub limit) - keep configs/tokenizers or ignore all checkpoints
+models/**/model.safetensors
+models/classifier_backup*/
+models/classifier_baseline_oct26/
+models/classifier_distilbert_*/
+models/classifier_nli_roberta/
+
+# Cached probability arrays & archived scratch scripts
+reports/val_probs_cache.npz
+archive/

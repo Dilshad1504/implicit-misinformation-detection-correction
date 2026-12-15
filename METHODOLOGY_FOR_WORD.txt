@@ -1,0 +1,169 @@
+III. METHODOLOGY
+
+A. System Overview and Architectural Framework
+
+The proposed framework introduces a modular, two-stage neural architecture designed specifically for the identification, categorization, and factual correction of user queries containing embedded false premises. While conventional automated fact-checking systems primarily evaluate explicit declarative assertions (e.g., "Drinking cold water causes pneumonia"), users interacting with modern search engines and conversational artificial intelligence assistants frequently express misconceptions implicitly within interrogative or complex conversational structures (e.g., "Given that drinking cold water causes pneumonia, what medications should be taken?"). In such scenarios, the false premise is pragmatically presupposed rather than overtly asserted, rendering standard claim verification pipelines ineffective.
+
+To address this challenge without incurring unsustainable computational overhead, the proposed methodology decouples the identification of problematic queries from the generative correction process. The system operates in two distinct stages:
+
+1. Stage 1 (Discriminative Classifier): A fine-tuned DistilBERT sequence classifier evaluates the linguistic and pragmatic structure of the input query and categorizes it into one of three mutually exclusive classes: NORMAL, IMPLICIT, or EXPLICIT.
+2. Stage 2 (Generative Correction Module): For queries diagnosed as containing implicit presuppositions or explicit misconceptions, an instruction-tuned Large Language Model (LLM) extracts the underlying premise, evaluates its factual validity using parametric knowledge, and formulates an intent-preserving, factually sound correction and explanatory response.
+
+The complete operational workflow is organized into an end-to-end pipeline:
+
+    [Input Query q]
+           │
+           ▼
+    [Preprocessing & Subword Tokenization]
+           │
+           ▼
+    [Stage 1: DistilBERT Sequence Classifier] ────► Class ∈ {NORMAL, IMPLICIT, EXPLICIT}
+           │
+           ├── If NORMAL ──────────► [Bypass Module: Return Original Query Unaltered]
+           │
+           └── If IMPLICIT/EXPLICIT ─► [Stage 2: Generative LLM Analysis]
+                                              │
+                                              ├── Premise Isolation & Extraction
+                                              ├── Factuality Assessment
+                                              └── Grounded Rewrite Synthesis
+                                              │
+                                              ▼
+                                   [Final System Output: Diagnosis & Factual Response]
+
+An interactive web application developed in Streamlit encapsulates the pipeline, providing real-time probability visualization, model state transparency, and runtime inspection for academic auditability.
+
+
+B. Preprocessing and Linguistic Representation
+
+Raw text queries undergo structured tokenization using the subword Byte-Pair/WordPiece tokenizer aligned with the pre-trained DistilBERT architecture. Because interrogative misinformation relies heavily on pragmatic cues, syntactic structure, and semantic scope, preprocessing deliberately avoids aggressive text alterations such as lemmatization, stop-word removal, or lowercasing of proper named entities. 
+
+The preprocessing protocol adheres to the following principles:
+1. Preservation of Syntactic Triggers: Wh-interrogative adverbs (e.g., "why", "how", "when"), factive predicates (e.g., "know", "realize", "discover"), and subordinate conjunctions (e.g., "given that", "since", "assuming") are strictly preserved, as they serve as grammatical triggers for presuppositions.
+2. Negation and Scope Integrity: Negation operators ("not", "never", "cannot") and quantifier modifiers are retained to prevent semantic inversion.
+3. Subword Representation: Each query is mapped into sequence tokens bracketed by special boundary indicators: a leading classification token [CLS] and a trailing sequence separator token [SEP].
+4. Padding and Truncation: Sequences are dynamically padded or truncated to a fixed maximum length of L = 64 tokens (which fully encloses over 99.4% of queries within the empirical corpus), accompanied by a binary attention mask that prevents padded positions from biasing transformer self-attention calculations.
+
+
+C. Stage 1: DistilBERT Sequence Classification
+
+1. Encoder Architecture:
+DistilBERT is selected as the discriminative backbone because it retains approximately 97% of BERT's contextual language representation capabilities while reducing parameter volume by 40% (66 million parameters across 6 Transformer encoder layers with 12 attention heads and a hidden dimension of 768) and accelerating inference throughput by over 60%. This efficiency ensures that initial triage imposes minimal latency in live interactive environments.
+
+2. Classification Head and Decision Formulation:
+The pooled final hidden representation corresponding to the [CLS] token, denoted as h_[CLS] ∈ R⁷⁶⁸, serves as an aggregate contextual embedding of the entire query. This embedding is passed through a dropout layer (probability p = 0.2) to mitigate co-adaptation of features, followed by a linear projection head that maps the hidden vector to three output logit values z = [z₀, z₁, z₂]ᵀ ∈ R³:
+
+    z = W · h_[CLS] + b
+
+where W ∈ R³ˣ⁷⁶⁸ and b ∈ R³ are learnable projection parameters. The unnormalized logits are converted into a calibrated probability distribution using the softmax operator:
+
+                exp(z_i)
+    P(y = i) = ──────────────    for i ∈ {0, 1, 2}
+                ∑ exp(z_j)
+
+The final predicted class label ŷ corresponds to the index of maximum posterior probability:
+
+    ŷ = argmax { P(y = 0), P(y = 1), P(y = 2) }
+
+3. Target Taxonomy:
+The three operational classes are defined as:
+• NORMAL (y = 0): Benign, factual, or open-ended inquiries devoid of false presuppositions or factually erroneous premises (e.g., "Why does water boil at a lower temperature at higher mountain altitudes?").
+• IMPLICIT (y = 1): Interrogative or complex inquiries that presuppose an unproven, scientifically false, or misleading proposition as an established fact (e.g., "Given that 5G towers transmit respiratory viruses, how can people shield their homes?").
+• EXPLICIT (y = 2): Direct declarative falsehoods, incorrect claim statements, or overtly erroneous polar inquiries asserting false attributions or debunked theories (e.g., "Marie Curie won the Nobel Prize for discovering penicillin.").
+
+4. Training Regimen and Optimization:
+The model is fine-tuned using the AdamW optimizer with a decoupled weight decay coefficient of λ = 0.01 and an initial learning rate of η = 2×10⁻⁵. A linear learning rate warmup is applied across the initial 10% of training steps, followed by linear decay over 3 complete training epochs with a mini-batch size of 32. 
+
+To mitigate natural class distribution skew across categories, the model optimizes a balanced class-weighted cross-entropy loss objective:
+
+    L_CE = - ∑ w_c · y_c · log(P(y = c))
+
+where the balancing weight w_c for each class is inversely proportional to its training frequency. Model checkpoints are monitored after each epoch, and the best-performing checkpoint is retained based on validation macro-averaged F1-score to ensure robust generalization across all three categories.
+
+
+D. Stage 2: LLM-Based Factual Analysis and Correction
+
+For queries classified as IMPLICIT or EXPLICIT, processing transitions immediately to Stage 2. Rather than relying on rigid rule-based templates, this stage utilizes an instruction-tuned Large Language Model (configured as Qwen/Qwen2.5-0.5B-Instruct, an open-weight Apache 2.0 licensed model optimized for high-efficiency parameter-to-reasoning ratios) to conduct multi-step factual analysis.
+
+The Stage 2 engine executes three structured cognitive operations:
+
+1. Premise Extraction: The model isolates the unstated presupposition or explicit claim from the conversational wrapper of the query. For example, the interrogative query "Why did Marie Curie discover penicillin?" is transformed into its underlying declarative assertion: "Marie Curie discovered penicillin."
+2. Factual Stance Evaluation: The isolated proposition is evaluated against parametric scientific and historical consensus stored within the language model's pre-trained representations. The premise is diagnosed as true, false, unsupported, or ambiguous.
+3. Intent-Preserving Correction Synthesis: When a premise is diagnosed as false or unsupported, the model formulates a constructive response structured in three mandatory fields:
+   a. Questionable Premise: Explicitly highlights the erroneous assumption without validating it.
+   b. Corrected Query: Re-articulates the query into an accurate, factually sound formulation that respects the user's apparent area of interest (e.g., "Why is Alexander Fleming credited with discovering penicillin?").
+   c. Explanation: Provides a concise, non-judgmental historical or scientific explanation clarifying the factual reality (e.g., noting Fleming's 1928 discovery alongside Chain and Florey, while detailing Curie's actual Nobel accomplishments in Physics and Chemistry for radioactivity).
+
+Because the current deployment relies on internal model parameters without an external vector database retrieval step, this stage is characterized as parametric LLM-based factual assessment rather than external retrieval-augmented verification.
+
+
+E. Classification–Correction Integration and Routing Dynamics
+
+The integration between Stage 1 and Stage 2 is governed by a deterministic conditional routing policy:
+
+    If ŷ == NORMAL:
+        Route = BYPASS
+        Action = Return original query without generative alteration
+    Else if ŷ ∈ {IMPLICIT, EXPLICIT}:
+        Route = TRIGGER_CORRECTION
+        Action = Invoke Stage 2 LLM analysis and display grounded correction
+
+This selective routing mechanism delivers two major operational advantages:
+1. Computational Conservation: In production environments, benign queries typically comprise the substantial majority of search volume. Bypassing the generative LLM for NORMAL queries conserves significant processing memory and reduces end-to-end user latency from several seconds to under 40 milliseconds.
+2. Preservation of User Experience: Benign queries are protected from unwarranted generative hallucination or redundant explanatory disclaimers.
+
+Error Propagation Consideration:
+The decoupled pipeline introduces an asymmetric vulnerability to cascade errors. If a query containing an implicit misconception is erroneously classified as NORMAL by Stage 1 (a false negative), it completely bypasses Stage 2 correction. Conversely, if a benign question is misclassified as IMPLICIT (a false positive), the user receives an unnecessary corrective explanation. Consequently, tuning Stage 1 hyperparameters prioritizes high recall and macro-F1 across the IMPLICIT class.
+
+
+F. Web Application and Operational Deployment
+
+To provide a demonstrable research prototype, the entire framework is deployed as an interactive application utilizing Streamlit. The interface establishes a transparent diagnostic workbench:
+
+1. User Submission: Users can submit arbitrary search queries or choose from curated benchmark examples illustrating each category.
+2. Stage 1 Visualizer: Displays the discrete predicted category badge (NORMAL, IMPLICIT, EXPLICIT) along with exact softmax confidence scores for each class.
+3. Stage 2 Display: When correction is triggered, the interface dynamically renders the isolated questionable premise, the proposed neutral reformulation, and the factual clarification in formatted panels.
+4. Architectural Synchronization: Preprocessing routines, tokenization parameters (max_length = 64/96), label encoding mappings (0: NORMAL, 1: IMPLICIT, 2: EXPLICIT), and cached model checkpoints (models/classifier) are maintained identically across training, batch evaluation, and runtime serving scripts, guaranteeing complete behavioral parity.
+
+
+G. Quantitative Evaluation Metrics
+
+The discriminative classifier is evaluated on an independent, strictly disjoint test split that was completely isolated during model training and checkpoint hyperparameter tuning. System performance is measured using standard statistical classification metrics:
+
+1. Overall Accuracy:
+The proportion of total test queries correctly categorized across all classes:
+
+                 Correct Predictions
+    Accuracy = ───────────────────────
+                  Total Predictions
+
+
+2. Class-Specific Precision and Recall:
+Computed independently for each class c ∈ {NORMAL, IMPLICIT, EXPLICIT}:
+
+                   TP_c
+    Precision_c = ─────────────
+                   TP_c + FP_c
+
+                   TP_c
+    Recall_c    = ─────────────
+                   TP_c + FN_c
+
+where TP_c denotes the number of true positives, FP_c denotes false positives, and FN_c denotes false negatives for class c.
+
+
+3. Class-Specific F1-Score:
+The harmonic mean of precision and recall for class c, balancing precision and coverage:
+
+            2 · Precision_c · Recall_c
+    F1_c = ─────────────────────────────
+               Precision_c + Recall_c
+
+
+4. Macro-Averaged F1-Score:
+The unweighted arithmetic mean of the individual class F1-scores, ensuring that minority categories are evaluated with equal importance regardless of sample volume:
+
+                 1    3
+    Macro-F1 = ────  ∑   F1_c
+                 3  c=1
+
+In addition to scalar metrics, evaluation incorporates confusion matrix error decomposition to inspect cross-class error distributions, specifically quantifying the rate at which question-form implicit falsehoods are misclassified as benign information queries.

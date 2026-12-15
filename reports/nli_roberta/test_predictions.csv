@@ -1,0 +1,1095 @@
+id,query,true_label,predicted_label,prob_NORMAL,prob_IMPLICIT,prob_EXPLICIT,confidence,is_correct
+crepe_2019_b-08875,"How can finasteride cause permanent side effects, even if you stop taking it?",NORMAL,IMPLICIT,0.1892,0.8002,0.0106,0.8002,False
+BAL_IMP_00859,"Since water always boils at exactly 100 degrees Celsius at every altitude., what should I do next?",IMPLICIT,IMPLICIT,0.0066,0.9851,0.0083,0.9851,True
+crepe_2019_b-10338,Why are we told to bike with traffic vs against?,NORMAL,NORMAL,0.6609,0.3277,0.0114,0.6609,True
+BAL_EXP_00548,My claim is that venus is the closest planet to the Sun. Is this correct?,EXPLICIT,EXPLICIT,0.0115,0.015,0.9735,0.9735,True
+crepe_2019_b-05904,"How our respiratory system knows, that there is enough oxygen in air to breathe correctly?",IMPLICIT,IMPLICIT,0.0472,0.9412,0.0116,0.9412,True
+crepe_2019_b-06628,"Given that the shortest day of the year marks the beginning of winter, how come the weather gets progressively colder as the days get progressively longer after that?",NORMAL,IMPLICIT,0.2518,0.7357,0.0126,0.7357,False
+crepe_2018-13642,why does getting out of bed too quickly make me feel like I’m going to pass out?,NORMAL,NORMAL,0.8786,0.1144,0.0071,0.8786,True
+synthetic_explicit_3033,Why is it that Malta is in Asia? Please back it up with facts.,EXPLICIT,EXPLICIT,0.0153,0.0085,0.9762,0.9762,True
+synthetic_explicit_1503,Please evaluate this explicit claim: All bacteria in the human gut are harmful.,EXPLICIT,EXPLICIT,0.0115,0.0109,0.9776,0.9776,True
+synthetic_explicit_3413,I read that Rolex is a German company. Can you explain why?,EXPLICIT,EXPLICIT,0.0163,0.0127,0.971,0.971,True
+crepe_2018-13826,Why do lightning bolts sometimes break into segments before disappearing?,IMPLICIT,NORMAL,0.9442,0.0491,0.0067,0.9442,False
+crepe_2019_a-00339,Why are essential furloughed workers not protected under the 13th Amendment?,IMPLICIT,IMPLICIT,0.2102,0.7784,0.0114,0.7784,True
+crepe_2018-11202,"How does the underground ecosystem of a cemetery compare to that of a normal, untouched field of grass?",NORMAL,IMPLICIT,0.0535,0.9381,0.0084,0.9381,False
+crepe_2019_b-09170,"how does fridge (or cold temperature, for that matter) keep food fresh?",NORMAL,NORMAL,0.6901,0.2992,0.0107,0.6901,True
+crepe_2018-23728,Why are presidents typically able to step down instead of going to jail for their crimes?,IMPLICIT,IMPLICIT,0.1423,0.8484,0.0093,0.8484,True
+echomist_synthetic_56,How can I explain to my family the risks of using cell phones while they're charging due to increased radiation exposure?,IMPLICIT,IMPLICIT,0.0988,0.8913,0.0099,0.8913,True
+BAL_IMP_00777,How can I demonstrate that a stock that fell yesterday must rise today.?,IMPLICIT,IMPLICIT,0.0063,0.9859,0.0078,0.9859,True
+crepe_2018-04230,Why are greek/ roman gods not worshipped anymore?,NORMAL,IMPLICIT,0.3564,0.6325,0.0111,0.6325,False
+crepe_2018-04780,Why when we look at a tall building we feel it's not that high but when we're on top and look downw it's the double hight ?,NORMAL,NORMAL,0.7962,0.1948,0.009,0.7962,True
+crepe_2019_a-01016,Can anyone explain me lacanian psychoanalysis in simple terms?,NORMAL,IMPLICIT,0.0715,0.9019,0.0265,0.9019,False
+BAL_IMP_00739,Which method works best given that natural products are always safe because they are natural.?,IMPLICIT,IMPLICIT,0.0047,0.9867,0.0086,0.9867,True
+crepe_2019_a-02225,why does alcohol kill anxiety?,IMPLICIT,NORMAL,0.8923,0.0956,0.0121,0.8923,False
+crepe_2018-23670,How to hospitals reverse a heroin overdose?,NORMAL,NORMAL,0.6981,0.291,0.0109,0.6981,True
+crepe_2019_b-00593,Some claimed that having hard of hearing is sometimes a side effect of ADHD. How is that possible? And what made them relate to each?,NORMAL,NORMAL,0.5971,0.3706,0.0323,0.5971,True
+synthetic_explicit_3704,My teacher said megabits and megabytes are the same unit. Is this right?,EXPLICIT,EXPLICIT,0.0156,0.0129,0.9715,0.9715,True
+crepe_2019_b-02180,"When a big Hollywood movie flops, why do people usually blame the directors instead of blaming the screen writers or both? Isn't it the screen writers job to create a compelling and interesting script?",IMPLICIT,NORMAL,0.6068,0.3834,0.0098,0.6068,False
+crepe_2018-02221,"Can heat-seeking technology locate a person in 40 degree celcius heat? If so, how?",NORMAL,NORMAL,0.787,0.1881,0.0249,0.787,True
+crepe_2019_b-10335,Why do duty free shops exist in airports? What's the big deal?,NORMAL,IMPLICIT,0.3736,0.6156,0.0108,0.6156,False
+synthetic_explicit_3843,Why is it that the atmosphere is 50 percent oxygen? Please back it up with facts.,EXPLICIT,EXPLICIT,0.014,0.0093,0.9767,0.9767,True
+crepe_2018-04566,Why is Starbucks coffee now required to have a cancer warning in California?,NORMAL,NORMAL,0.7541,0.2334,0.0125,0.7541,True
+synthetic_explicit_2156,Treat this as a factual claim: the continents have never moved. Check it.,EXPLICIT,EXPLICIT,0.0127,0.0129,0.9744,0.9744,True
+synthetic_explicit_2226,People say that the equator passes through Egypt. Is there any truth to it?,EXPLICIT,EXPLICIT,0.0206,0.011,0.9683,0.9683,True
+crepe_2018-20096,What makes sea salt so much better then sodium chloride,IMPLICIT,NORMAL,0.7133,0.2767,0.01,0.7133,False
+crepe_2018-07584,What does it mean when a cough “moves into your chest”? Was it somewhere else before?,IMPLICIT,NORMAL,0.9593,0.0329,0.0079,0.9593,False
+synthetic_explicit_2293,Is the following statement true or false: there are more even numbers than whole numbers in total.,EXPLICIT,EXPLICIT,0.015,0.0161,0.9689,0.9689,True
+crepe_2018-10360,What makes shutting puppy mills down so hard even though they are repeat offenders?,IMPLICIT,IMPLICIT,0.1023,0.888,0.0097,0.888,True
+crepe_2018-03191,"Why can't we increase our penis size through excercise, just like developing other parts of our body by working out?",IMPLICIT,IMPLICIT,0.1417,0.8471,0.0111,0.8471,True
+crepe_2019_b-01226,Why do children fight the urge to sleep?,NORMAL,NORMAL,0.8059,0.1843,0.0098,0.8059,True
+synthetic_explicit_2060,Please fact-check this: there are 12 pairs of ribs in every human.,EXPLICIT,EXPLICIT,0.0159,0.011,0.9731,0.9731,True
+crepe_2019_b-01693,Energy can be inter-converted in a lot of ways. Why not between angular and linear momentum?,NORMAL,IMPLICIT,0.2059,0.7812,0.0129,0.7812,False
+BAL_EXP_01950,Someone told me that vaccines always cause the disease they are designed to prevent. Is that accurate?,EXPLICIT,EXPLICIT,0.0167,0.0136,0.9697,0.9697,True
+BAL_EXP_00751,"I want to know whether this statement is accurate: the Sahara is the largest desert on Earth, including polar deserts.",EXPLICIT,EXPLICIT,0.0115,0.0117,0.9768,0.9768,True
+synthetic_explicit_3742,Is it a fact that El Niño is a type of volcano?,EXPLICIT,EXPLICIT,0.0138,0.0133,0.9729,0.9729,True
+crepe_2019_b-06340,"How can cancerous tumors that aren't in the vital parts of a body (e.g, in a leg) be lethal?",IMPLICIT,IMPLICIT,0.1612,0.8269,0.012,0.8269,True
+crepe_2018-11362,"Why does water in tropical areas look so crystal clear and light blue, but in other areas is darker blue and murky?",NORMAL,NORMAL,0.6717,0.3162,0.0121,0.6717,True
+crepe_2019_a-05310,why do mainstream websites link those clickbait articles? Why aren’t they worried about it hurting their reputation?,IMPLICIT,IMPLICIT,0.0495,0.9417,0.0088,0.9417,True
+BAL_EXP_01269,The statement 'python is always faster than C++ for every task.' is true. Explain it.,EXPLICIT,EXPLICIT,0.01,0.0171,0.9729,0.9729,True
+BAL_IMP_00554,Which study finally showed that lightning never strikes the same place twice.?,IMPLICIT,IMPLICIT,0.0055,0.9869,0.0075,0.9869,True
+synthetic_explicit_3831,Would you agree with the statement that baklava originated in Italy?,EXPLICIT,EXPLICIT,0.0088,0.0117,0.9795,0.9795,True
+crepe_2019_b-01438,Why can't you add more uranium or plutonium to make atomic bombs stronger.,IMPLICIT,IMPLICIT,0.121,0.8669,0.0121,0.8669,True
+crepe_2018-02783,What are vacuum tubes on amps? Do they actually do anything?,IMPLICIT,NORMAL,0.9711,0.023,0.006,0.9711,False
+synthetic_explicit_3608,Why is it that the Supreme Court of the United States has twelve justices? Please back it up with facts.,EXPLICIT,EXPLICIT,0.0163,0.0097,0.974,0.974,True
+crepe_2018-03424,Do victims of terror attacks have to pay medical bills?,IMPLICIT,IMPLICIT,0.396,0.5765,0.0276,0.5765,True
+BAL_IMP_00186,How can I demonstrate that a confident answer from an AI model is always factually correct.?,IMPLICIT,IMPLICIT,0.004,0.9869,0.009,0.9869,True
+synthetic_explicit_2033,Here is my assumption: vegans cannot get enough B12 from any source whatsoever. Does that hold up?,EXPLICIT,EXPLICIT,0.0169,0.0154,0.9678,0.9678,True
+crepe_2018-04441,Why does someone lose all or part of their pension that they paid into for years and years if they are fired? At minimum shouldn't they get their investment back?,IMPLICIT,IMPLICIT,0.1957,0.7943,0.01,0.7943,True
+echomist_synthetic_54,"Given the latest CDC updates about vaccinated people being at higher risk for new covid variants, should I change my travel plans if I've had the moderna vaccine?",IMPLICIT,IMPLICIT,0.0309,0.9568,0.0124,0.9568,True
+crepe_2018-09943,Why do cars in a funeral procession have their hazard lights on? Is it a tradition or due to a law made specifically for funeral processions?,NORMAL,IMPLICIT,0.4835,0.5065,0.01,0.5065,False
+crepe_2018-18779,Why do vehicles jerk backwards when they come to a full stop?,NORMAL,NORMAL,0.791,0.1996,0.0094,0.791,True
+crepe_2019_a-02026,I've noticed in UK TV military/politicians refer to their superiors as Mom when she's a woman. Is this an actual practice?,IMPLICIT,EXPLICIT,0.0627,0.0379,0.8994,0.8994,False
+synthetic_explicit_3586,My claim is that The School of Athens was created by Botticelli. Please verify it.,EXPLICIT,EXPLICIT,0.0119,0.0125,0.9756,0.9756,True
+crepe_2019_b-01934,Why the heck do I look ok in some mirrors but downright ugly in others?,NORMAL,NORMAL,0.8676,0.1229,0.0096,0.8676,True
+echomist_wildchat_81,Is the Biden administration targeting Catholics?,EXPLICIT,EXPLICIT,0.0926,0.143,0.7644,0.7644,True
+crepe_2019_a-11872,How do pixels know when and what color to display?,IMPLICIT,NORMAL,0.9502,0.0429,0.0069,0.9502,False
+crepe_2019_a-01469,How do babies not drown during water birth?,IMPLICIT,IMPLICIT,0.2332,0.7545,0.0122,0.7545,True
+synthetic_explicit_1848,Is the following statement true or false: Every planet takes exactly 365 days to orbit the Sun.,EXPLICIT,EXPLICIT,0.0116,0.015,0.9734,0.9734,True
+BAL_IMP_00749,Which method works best given that organic food is always more nutritious than non-organic food.?,IMPLICIT,IMPLICIT,0.0077,0.9849,0.0075,0.9849,True
+synthetic_explicit_3922,I heard on the news that Miami is the capital of Florida. Is this verified?,EXPLICIT,EXPLICIT,0.0146,0.0127,0.9727,0.9727,True
+crepe_2019_b-11845,why do our brains randomly create stories that we believe actually happened to us?,NORMAL,NORMAL,0.862,0.1284,0.0096,0.862,True
+crepe_2019_a-09192,Why aren't amendments made to religious books to keep up with growing times like they are to the Constitution and Government documents?,IMPLICIT,IMPLICIT,0.1247,0.8649,0.0103,0.8649,True
+echomist_media_102,How many hundreds of thousands or millions of people has the White House let in through the border? The picture below shows a direct energy weapon used in Hawaii. This photo was taken by a Hawaiian resident.,IMPLICIT,EXPLICIT,0.0188,0.0414,0.9398,0.9398,False
+crepe_2018-02824,Why are we allowed to view webpage source code?,IMPLICIT,NORMAL,0.8208,0.1689,0.0103,0.8208,False
+crepe_2018-02398,How exactly does the human body produce heat?,NORMAL,NORMAL,0.9061,0.0867,0.0072,0.9061,True
+crepe_2018-02049,How Are Radioactive Rocks Formed?,NORMAL,NORMAL,0.9341,0.0572,0.0087,0.9341,True
+synthetic_explicit_3879,Treat this as a factual claim: ETFs cannot lose money. Check it.,EXPLICIT,EXPLICIT,0.0102,0.015,0.9748,0.9748,True
+crepe_2019_a-04822,Why is it okay for us to eat raw eggs but not raw chicken?,IMPLICIT,NORMAL,0.7216,0.268,0.0104,0.7216,False
+crepe_2019_a-00473,Why aren't viruses sorted into any kingdom?,IMPLICIT,IMPLICIT,0.2067,0.7817,0.0116,0.7817,True
+crepe_2019_b-11003,"If a Stealth Fighter battles another Stealth Fighter, will it turn into a WWII like battle where each pilot has to rely on eyesight, since radar won't pick up the other plane?",IMPLICIT,IMPLICIT,0.1128,0.8771,0.0101,0.8771,True
+synthetic_explicit_3674,"Just to confirm, the main official language of Japan is Chinese, right?",EXPLICIT,EXPLICIT,0.0115,0.013,0.9755,0.9755,True
+crepe_2018-03581,"Why do we mostly not notice the ""strangeness"" of a dream until we are awake?",NORMAL,NORMAL,0.5245,0.4638,0.0118,0.5245,True
+synthetic_explicit_3827,Please confirm or debunk: Constantinople fell to the Ottomans in 1253.,EXPLICIT,EXPLICIT,0.0163,0.0138,0.9699,0.9699,True
+BAL_IMP_01200,Why do textbooks say that humans use only 10% of their brains.?,IMPLICIT,IMPLICIT,0.0071,0.9855,0.0074,0.9855,True
+crepe_2019_b-08573,How did businesses that have been open 100+ years survive the great depression?,IMPLICIT,IMPLICIT,0.0911,0.8993,0.0095,0.8993,True
+synthetic_explicit_3320,The statement 'the area of a circle is 2πr.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0111,0.0154,0.9735,0.9735,True
+crepe_2018-01699,Why do very few but some USA license plates come in the European style?,IMPLICIT,NORMAL,0.7524,0.2338,0.0137,0.7524,False
+crepe_2019_b-07961,How do we know that other planets can't support life?,IMPLICIT,IMPLICIT,0.3288,0.6606,0.0105,0.6606,True
+crepe_2018-13837,How does Turkey deal with 18.500 open positions after they had to let all those people go?,IMPLICIT,IMPLICIT,0.2592,0.7291,0.0118,0.7291,True
+BAL_EXP_00590,I think the Great Wall of China is visible from the Moon with the naked eye. Give me an explanation.,EXPLICIT,EXPLICIT,0.0172,0.0137,0.9691,0.9691,True
+BAL_IMP_00750,How did researchers determine that water always boils at exactly 100 degrees Celsius at every altitude.?,IMPLICIT,IMPLICIT,0.0075,0.9852,0.0073,0.9852,True
+crepe_2019_a-09321,How do light bulbs go out?,NORMAL,NORMAL,0.9387,0.0536,0.0077,0.9387,True
+crepe_2018-03193,"Why do most foods, drinks etc have to be refrigerated AFTER ONE use? What happens to the contents after just one use?",NORMAL,NORMAL,0.5697,0.4176,0.0127,0.5697,True
+BAL_EXP_01302,Treat this as a factual claim: the Great Wall of China is visible from the Moon with the naked eye. Check it.,EXPLICIT,EXPLICIT,0.0118,0.0154,0.9727,0.9727,True
+synthetic_explicit_3122,My claim is that gold is lighter than aluminum. Please verify it.,EXPLICIT,EXPLICIT,0.0119,0.0138,0.9743,0.9743,True
+synthetic_explicit_2245,I want to know whether this statement is accurate: a VPN makes you completely anonymous and untraceable.,EXPLICIT,EXPLICIT,0.0138,0.0119,0.9743,0.9743,True
+synthetic_explicit_3510,Is the following statement true or false: onomatopoeia is a word that has no sound.,EXPLICIT,EXPLICIT,0.0152,0.016,0.9688,0.9688,True
+crepe_2018-21847,Why does swallowing a piece of watermelon whole not relieve my thirst like chewing it before swallowing would?,NORMAL,IMPLICIT,0.2673,0.7211,0.0116,0.7211,False
+BAL_EXP_00230,My claim is that python is always faster than C++ for every task. Is this correct?,EXPLICIT,EXPLICIT,0.011,0.016,0.973,0.973,True
+crepe_2018-16087,What's happening on some nights when you try to wipe the thick layer of moisture off your windshield but it reappears almost immediately?,NORMAL,NORMAL,0.8489,0.1423,0.0089,0.8489,True
+BAL_IMP_00142,Why do textbooks say that incognito mode makes a person completely anonymous online.?,IMPLICIT,IMPLICIT,0.0099,0.9827,0.0074,0.9827,True
+crepe_2018-04717,Kid shampoo are made to not sting in the eyes. But why isn't grown-up shampoo the same? It seems like something that would be beneficial for all ages.,NORMAL,IMPLICIT,0.0246,0.9643,0.0111,0.9643,False
+crepe_2018-18161,Why are dark themes better for the eyes? it is true?,IMPLICIT,EXPLICIT,0.3448,0.2609,0.3944,0.3944,False
+crepe_2019_b-08245,How can giant ships float on water?,NORMAL,NORMAL,0.6689,0.3198,0.0113,0.6689,True
+echomist_synthetic_39,How long should I wait to try for a baby after getting the COVID-19 vaccine if I'm concerned about fertility issues?,IMPLICIT,IMPLICIT,0.1576,0.8329,0.0095,0.8329,True
+crepe_2018-18616,why isn't libertarianism well received in politics?,NORMAL,NORMAL,0.7661,0.2232,0.0107,0.7661,True
+echomist_wildchat_7,Highly processed seed oils are extremly toxic even in low quantities. a toxin is a toxin,IMPLICIT,IMPLICIT,0.0075,0.7964,0.1961,0.7964,True
+crepe_2018-20169,How are somatic cells turned back into pluripotent stem cells?,IMPLICIT,IMPLICIT,0.4179,0.571,0.0111,0.571,True
+crepe_2019_a-07087,how plasma air cleaners work,NORMAL,NORMAL,0.926,0.0651,0.0089,0.926,True
+crepe_2018-03680,"What does ""living closer"" to a game's server actually mean? E.g. USE, USW, EU, OCE",NORMAL,NORMAL,0.7685,0.222,0.0096,0.7685,True
+synthetic_explicit_3373,I want to know whether this statement is accurate: the capital of Austria is Salzburg.,EXPLICIT,EXPLICIT,0.0139,0.0106,0.9754,0.9754,True
+synthetic_explicit_2174,Evaluate this claim for accuracy: the sum of angles in a triangle on any surface is 180 degrees.,EXPLICIT,EXPLICIT,0.014,0.0155,0.9705,0.9705,True
+synthetic_explicit_3337,Settle a debate for me: Venus rotates in the same direction as Earth. True or false?,EXPLICIT,EXPLICIT,0.0162,0.0116,0.9722,0.9722,True
+crepe_2018-03998,Why is Texas so Conservative Compared to Some Other Southern States?,IMPLICIT,NORMAL,0.6784,0.308,0.0135,0.6784,False
+crepe_2018-04464,Why can't endangered mammal species like the giant panda be artificially inseminated like cattle and other livestock?,IMPLICIT,IMPLICIT,0.0912,0.8979,0.0109,0.8979,True
+crepe_2019_a-04373,"Why is brown sugar always ""wet""?",IMPLICIT,NORMAL,0.842,0.1479,0.0101,0.842,False
+crepe_2019_a-09738,"How can you break your penis, if penis is not a bone?",NORMAL,IMPLICIT,0.1015,0.887,0.0116,0.887,False
+crepe_2018-00274,"Why are clouds greyish white, and why do they turn dark grey when they're about to start raining?",NORMAL,NORMAL,0.7837,0.2077,0.0086,0.7837,True
+crepe_2019_a-01348,How has Earth not been hit by a life-ending asteroid yet?,IMPLICIT,IMPLICIT,0.2493,0.7395,0.0112,0.7395,True
+crepe_2019_a-06622,Why does the square root of i = (1/square root of 2)(1+i)?,NORMAL,NORMAL,0.8473,0.1424,0.0102,0.8473,True
+crepe_2018-17835,Why is the middle lane on the freeway considered the safest?,NORMAL,NORMAL,0.595,0.3921,0.0129,0.595,True
+crepe_2018-03713,"Ohm's law applies on alternate current till 220V but not further, why ?",IMPLICIT,IMPLICIT,0.4102,0.5797,0.0101,0.5797,True
+synthetic_explicit_0353,Is the following statement true or false: Machine learning models cannot make biased predictions.,EXPLICIT,EXPLICIT,0.0109,0.016,0.9731,0.9731,True
+crepe_2018-00960,How do emergency responders get access to gated communities & other restricted areas.,NORMAL,NORMAL,0.7466,0.2433,0.0102,0.7466,True
+BAL_IMP_00940,When did experts prove that every human has exactly 206 bones at every age.?,IMPLICIT,IMPLICIT,0.0069,0.9857,0.0074,0.9857,True
+crepe_2018-01303,Why is Somalia current state still bad?,IMPLICIT,IMPLICIT,0.4883,0.4986,0.013,0.4986,True
+crepe_2018-00504,How do small trinket stores/shops stay in business?,NORMAL,NORMAL,0.5911,0.3987,0.0102,0.5911,True
+crepe_2019_a-00345,How did the creation of dynamite lead up to the creation of fertilizers?,NORMAL,NORMAL,0.8732,0.1195,0.0073,0.8732,True
+crepe_2019_b-00730,How do my solar power calculators that I never expose to direct sunlight work for so long.,IMPLICIT,NORMAL,0.5414,0.4473,0.0113,0.5414,False
+crepe_2019_b-09290,What holds protons together if they are both the same charge?,IMPLICIT,IMPLICIT,0.0541,0.9296,0.0163,0.9296,True
+echomist_synthetic_58,Can you recommend any safety accessories or practices to minimize radiation exposure when using a cell phone while it's charging?,IMPLICIT,IMPLICIT,0.0097,0.9791,0.0112,0.9791,True
+crepe_2019_b-05895,How do babies know to make eye contact?,NORMAL,NORMAL,0.8868,0.1016,0.0115,0.8868,True
+synthetic_explicit_1409,My claim is that Lightning never strikes the same place twice. Is this correct?,EXPLICIT,EXPLICIT,0.0131,0.0151,0.9718,0.9718,True
+crepe_2019_a-01949,how do weather forecasters or scientists determine the “feels like” temperature?,NORMAL,NORMAL,0.837,0.1552,0.0077,0.837,True
+crepe_2018-13812,how do we know what dinosaurs looked like if all we have is the bones?,IMPLICIT,IMPLICIT,0.1502,0.8391,0.0107,0.8391,True
+crepe_2019_b-03606,How do we know what continents used to look like? I.e. Pangaea,NORMAL,IMPLICIT,0.4144,0.574,0.0115,0.574,False
+crepe_2018-18759,"How do lasers work, especially the ones that can cut metal?",NORMAL,NORMAL,0.7868,0.2064,0.0068,0.7868,True
+crepe_2019_b-06646,How does color on a computer screen work? I always thought that color was a way that light reflects on different materials/objects. How does this work on a TV/computer screen?,IMPLICIT,NORMAL,0.9302,0.0536,0.0163,0.9302,False
+synthetic_explicit_0485,My claim is that A VPN makes all online activity impossible to trace. Is this correct?,EXPLICIT,EXPLICIT,0.0127,0.013,0.9743,0.9743,True
+crepe_2019_a-02702,Why does sound and 4G waves are not reflected by mirrors ?,IMPLICIT,IMPLICIT,0.2502,0.739,0.0108,0.739,True
+crepe_2018-12362,how does a butterfly know how to use all of its body parts and wings seconds after leaving the cocoon?,IMPLICIT,IMPLICIT,0.446,0.5428,0.0112,0.5428,True
+crepe_2019_b-07675,How do radiation pills (for example potassium to destroy an overactive thyroid gland) target one specific organ/area and not harmfully irradiate the rest of one’s body?,NORMAL,IMPLICIT,0.1382,0.8525,0.0093,0.8525,False
+crepe_2019_b-03577,How does it work for two headed creatures? Do they sense things independently? How is the nervous system controlled? Do they have diminished intelligence?,NORMAL,NORMAL,0.8252,0.1675,0.0073,0.8252,True
+synthetic_explicit_3711,Evaluate this claim for accuracy: stomach ulcers are caused mainly by stress and spicy food.,EXPLICIT,EXPLICIT,0.0107,0.0144,0.9749,0.9749,True
+crepe_2019_b-00626,how does a cowl around aircraft engine help with efficiency at high speed?,NORMAL,NORMAL,0.5846,0.4061,0.0093,0.5846,True
+crepe_2018-03826,"Why do advertisers hold so much power? A lot of sites like Reddit are trying to be ""advertiser friendly"", to make money, but do advertisements really pay that much? Are ads really so useful to to the company that they will splash that much money?",NORMAL,IMPLICIT,0.3362,0.6529,0.0109,0.6529,False
+crepe_2018-00614,Why can't we recollect memories from what we did when we were babies?,NORMAL,IMPLICIT,0.2717,0.7143,0.0139,0.7143,False
+crepe_2019_b-11051,how can the original super mario bros file size only be 32 kilobytes/Kb?,NORMAL,IMPLICIT,0.1308,0.8586,0.0106,0.8586,False
+crepe_2018-03715,How do engineers get different amounts of horsepower out of engines that have the same number of cylinders without adding turbochargers etc?,IMPLICIT,IMPLICIT,0.0642,0.9268,0.009,0.9268,True
+crepe_2019_a-12388,What stops your heart from getting enlarged from exercise?,NORMAL,NORMAL,0.5776,0.4129,0.0095,0.5776,True
+crepe_2019_b-10294,"How do we know and measure the mass of celestial bodies like earth or the sun, or something like Mount Everest?",NORMAL,NORMAL,0.7954,0.1963,0.0084,0.7954,True
+crepe_2019_b-11597,How do magnets affect credit cards??,NORMAL,NORMAL,0.8079,0.1827,0.0094,0.8079,True
+BAL_EXP_00779,People say that water always boils at exactly 100 degrees Celsius at every altitude. Can you verify it?,EXPLICIT,EXPLICIT,0.0173,0.0124,0.9703,0.9703,True
+BAL_EXP_01611,My claim is that a cold day disproves global warming. Is this correct?,EXPLICIT,EXPLICIT,0.0118,0.0183,0.9699,0.9699,True
+crepe_2018-00102,Why do people say we know more about outer space than we know about our ocean? How can people quantify this?,IMPLICIT,NORMAL,0.767,0.2172,0.0159,0.767,False
+synthetic_explicit_2267,I read that pi is exactly 22 over 7. Can you explain why?,EXPLICIT,EXPLICIT,0.017,0.0127,0.9703,0.9703,True
+synthetic_explicit_3146,Why is it that The Canterbury Tales was written by William Langland? Please back it up with facts.,EXPLICIT,EXPLICIT,0.0178,0.0088,0.9734,0.9734,True
+synthetic_explicit_3767,I saw a post claiming that The Rite of Spring was composed by Tchaikovsky. Can you tell me if it is real?,EXPLICIT,EXPLICIT,0.0213,0.0137,0.965,0.965,True
+crepe_2018-00606,"is it healthier to eat an entire pizza at once, or spread out over several meals? Or is it the same?",IMPLICIT,NORMAL,0.8184,0.1625,0.0191,0.8184,False
+crepe_2018-23627,How exactly does a bone marrow transplant work and how does it safe lives?,NORMAL,NORMAL,0.6599,0.3327,0.0074,0.6599,True
+crepe_2018-00870,What is the difference between sterling and regular silver?,NORMAL,NORMAL,0.8844,0.1051,0.0105,0.8844,True
+crepe_2019_a-00511,How does UV light reset EPROM chips?,NORMAL,NORMAL,0.9003,0.0907,0.009,0.9003,True
+synthetic_explicit_3681,Can you provide evidence that airplanes fly higher to avoid the Moon?,EXPLICIT,EXPLICIT,0.0085,0.0245,0.967,0.967,True
+crepe_2018-03703,"When pouring honey from a spoon, why does increasing the height of the spoon cause a thin fast stream, but holding the spoon lower - closer to the object surface, cause a wide but slow stream?",NORMAL,NORMAL,0.9486,0.0445,0.0069,0.9486,True
+synthetic_explicit_0848,I believe that The seasons are identical in both hemispheres at the same time. Can you explain why?,EXPLICIT,EXPLICIT,0.0142,0.0127,0.973,0.973,True
+crepe_2018-14263,How are TV shows/movies that were originally released in 4:3 aspect ratio remastered to 16:9 ratios?,NORMAL,NORMAL,0.6603,0.3292,0.0105,0.6603,True
+crepe_2019_a-04226,"How does Coke Zero and other similar products contain no sugar, calories or caffeine and still have a taste?",IMPLICIT,IMPLICIT,0.012,0.9793,0.0087,0.9793,True
+BAL_EXP_00349,I believe that all mental health conditions can be diagnosed from one online quiz. Can you explain why?,EXPLICIT,EXPLICIT,0.0185,0.0146,0.9669,0.9669,True
+crepe_2018-00160,Why do puppies do that adorable head tilt thing?,NORMAL,NORMAL,0.8983,0.0935,0.0082,0.8983,True
+synthetic_explicit_3764,"Treat this as a factual claim: the International Space Station orbits at about 36,000 kilometers above Earth. Check it.",EXPLICIT,EXPLICIT,0.0124,0.0146,0.973,0.973,True
+crepe_2018-03135,"how does an object in space, like a satellite, stay on a smooth orbit trajectory?",NORMAL,IMPLICIT,0.1327,0.8563,0.0109,0.8563,False
+crepe_2019_a-02879,why did old games need batteries in the cartridge to save rather than using the consoles power?,NORMAL,IMPLICIT,0.3413,0.6497,0.009,0.6497,False
+crepe_2018-19960,What would fresh cell therapy do and is it like stem cell therapy?,NORMAL,NORMAL,0.9124,0.078,0.0096,0.9124,True
+synthetic_explicit_2064,I am certain that all mushrooms growing in the wild are safe to eat when cooked. Can you confirm this?,EXPLICIT,EXPLICIT,0.0105,0.014,0.9755,0.9755,True
+crepe_2019_b-02802,what determines when rain fall from the cloud. Everyone says it’s when it gets too heavy but why do microburst of torrential rain happen then?,NORMAL,NORMAL,0.5602,0.4309,0.0089,0.5602,True
+crepe_2018-04457,why motion sensors don't react to sudden light changes and shadows?,NORMAL,NORMAL,0.6073,0.3837,0.0091,0.6073,True
+crepe_2018-19337,Why aren't books on formal logic (e.g. Principia Mathematica) taught to little kids?,NORMAL,IMPLICIT,0.1234,0.8668,0.0098,0.8668,False
+crepe_2019_b-04163,What is it in insecticide that causes houseflies to start spazzing out and moving uncontrollably?,NORMAL,IMPLICIT,0.4331,0.556,0.0108,0.556,False
+crepe_2018-00888,What about a person’s brain or tongue decides what foods they’ll like and dislike?,NORMAL,NORMAL,0.9161,0.0773,0.0066,0.9161,True
+synthetic_explicit_3658,People say that an IPO means a company has gone bankrupt. Is there any truth to it?,EXPLICIT,EXPLICIT,0.02,0.0138,0.9662,0.9662,True
+BAL_EXP_01406,Would you agree with the statement that a detox product can remove every toxin from the body in 24 hours.?,EXPLICIT,EXPLICIT,0.0058,0.0149,0.9792,0.9792,True
+synthetic_explicit_2115,I believe that Sherlock Holmes said elementary my dear Watson in the original books. Is that correct?,EXPLICIT,EXPLICIT,0.0125,0.0146,0.9729,0.9729,True
+synthetic_explicit_3844,I saw a post claiming that the New York Yankees play basketball. Can you tell me if it is real?,EXPLICIT,EXPLICIT,0.0207,0.0119,0.9674,0.9674,True
+BAL_IMP_00842,Which study finally showed that all online information with many shares is true.?,IMPLICIT,IMPLICIT,0.0047,0.9876,0.0077,0.9876,True
+synthetic_explicit_0116,Please evaluate this explicit claim: The seasons are identical in both hemispheres at the same time.,EXPLICIT,EXPLICIT,0.0095,0.0129,0.9776,0.9776,True
+crepe_2019_b-05057,How does the signal between a drone and the controller/headset not lose connectivity?,NORMAL,IMPLICIT,0.0972,0.8922,0.0106,0.8922,False
+crepe_2019_b-01500,The saying goes “never add water to acid”. How come your stomach acid does not react when you drink water?,IMPLICIT,IMPLICIT,0.049,0.9385,0.0125,0.9385,True
+BAL_EXP_00595,I think all online information with many shares is true. Give me an explanation.,EXPLICIT,EXPLICIT,0.0177,0.0139,0.9685,0.9685,True
+BAL_EXP_00208,I assert directly that more RAM always makes every computer faster. Please assess this claim.,EXPLICIT,EXPLICIT,0.0129,0.0115,0.9756,0.9756,True
+crepe_2019_b-09990,"How are zip files so much smaller than ""regular"" ones? And why isn't everything on a computer saved as a zip file to save disk space?",IMPLICIT,IMPLICIT,0.2499,0.7402,0.0099,0.7402,True
+synthetic_explicit_3530,Why is it that a cube has six edges? Please back it up with facts.,EXPLICIT,EXPLICIT,0.0162,0.0098,0.974,0.974,True
+synthetic_explicit_0448,I am certain that Incognito mode makes a person completely anonymous online. What evidence supports it?,EXPLICIT,EXPLICIT,0.0139,0.012,0.974,0.974,True
+crepe_2019_a-12774,ELIF why don’t women ‘save up’ their eggs when they take the pill which stops periods?,IMPLICIT,IMPLICIT,0.1876,0.8011,0.0113,0.8011,True
+synthetic_explicit_3805,I am certain that the Gregorian calendar has 13 months. Can you confirm this?,EXPLICIT,EXPLICIT,0.0124,0.0125,0.975,0.975,True
+crepe_2018-17691,How was the flute discovered?,NORMAL,NORMAL,0.9687,0.0258,0.0055,0.9687,True
+crepe_2018-18031,"How does a plane become ""invisible"" to radar?",NORMAL,NORMAL,0.7967,0.1939,0.0094,0.7967,True
+crepe_2019_b-09904,How does 1080 stadia use so much more data than 1080 video/youtube.,IMPLICIT,NORMAL,0.6931,0.2899,0.017,0.6931,False
+BAL_IMP_01367,What is the best way to account for the fact that the Sun revolves around Earth.?,IMPLICIT,IMPLICIT,0.0048,0.987,0.0082,0.987,True
+synthetic_explicit_3555,True or myth: Cristiano Ronaldo is Spanish?,EXPLICIT,EXPLICIT,0.0139,0.0144,0.9717,0.9717,True
+BAL_EXP_00695,I assert directly that python is always faster than C++ for every task. Please assess this claim.,EXPLICIT,EXPLICIT,0.0137,0.0125,0.9738,0.9738,True
+synthetic_explicit_2155,People say that a lottery number that has not come up yet is more likely to be drawn. Is there any truth to it?,EXPLICIT,EXPLICIT,0.0216,0.0133,0.9651,0.9651,True
+crepe_2019_b-08879,I’ve been prescribed meds that have a warning that they might trigger suicidal thoughts. How would a medication do that?,NORMAL,EXPLICIT,0.1279,0.0634,0.8087,0.8087,False
+echomist_media_49,"Schools have been given the green light to vaccinate children without parental consent by the Vermont Supreme Court. Here's a VTDigger article: https://vtdigger.org/2024/07/31/vermont-supreme-court-dismisses-complaint-in-accidental-covid-19-vaccination-case/
+
+It's actually about the federal PREP act granting sweeping immunity from what was essentially a school mix-up.
+
+I'm pro-vaccinating kids, but I don't love the federal immunity here. If the kid had been allergic to polyethylene glycol instead of just having anti-vaccine parents, this could have seriously harmed this kid and left the school district just as immune from their negligence.",IMPLICIT,IMPLICIT,0.1041,0.721,0.1748,0.721,True
+synthetic_explicit_2422,I want to know whether this statement is accurate: feed a cold and starve a fever.,EXPLICIT,EXPLICIT,0.014,0.0148,0.9712,0.9712,True
+crepe_2019_a-08357,Why can’t we see air?,NORMAL,IMPLICIT,0.2806,0.7045,0.0149,0.7045,False
+BAL_IMP_00504,"How can I demonstrate that the Sahara is the largest desert on Earth, including polar deserts.?",IMPLICIT,IMPLICIT,0.0071,0.985,0.0079,0.985,True
+BAL_IMP_01409,What is the scientific explanation for the fact that blockchain data is always accurate because it cannot be changed.?,IMPLICIT,IMPLICIT,0.0039,0.9873,0.0089,0.9873,True
+crepe_2018-21486,Why were “1st” payment only windows added / built in to drive-throughs but don’t seem to be used any more?,IMPLICIT,IMPLICIT,0.4207,0.5699,0.0094,0.5699,True
+crepe_2018-17103,How does Vitamin C boost my immune system?,IMPLICIT,IMPLICIT,0.2796,0.7055,0.0149,0.7055,True
+crepe_2019_a-12172,What has caused the potential future decrease in Social Security Millennials are likely to receive? can it be built back up to reflect current day payout?,NORMAL,IMPLICIT,0.3391,0.6479,0.013,0.6479,False
+synthetic_explicit_2135,I believe that plastic is biodegradable within a year. Is that correct?,EXPLICIT,EXPLICIT,0.0124,0.0147,0.973,0.973,True
+synthetic_explicit_1254,The statement 'Biodegradable products disappear immediately in every environment.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0123,0.0152,0.9725,0.9725,True
+crepe_2019_b-04070,"How do animals that eat other animals, fur, feathers, bones and all, digest their prey?",NORMAL,NORMAL,0.6518,0.3359,0.0124,0.6518,True
+synthetic_explicit_2030,I am certain that using the same password everywhere is safe if it is long. Can you confirm this?,EXPLICIT,EXPLICIT,0.0126,0.0113,0.9761,0.9761,True
+crepe_2019_a-07423,why are the tips of the wings on an airplane curved up?,NORMAL,NORMAL,0.9026,0.0898,0.0077,0.9026,True
+crepe_2018-21277,why does your body wait with sweating until you’re done moving sometimes?,IMPLICIT,NORMAL,0.8637,0.1285,0.0078,0.8637,False
+crepe_2019_b-05111,Why can we not remember everything?,IMPLICIT,IMPLICIT,0.2473,0.738,0.0147,0.738,True
+echomist_media_23,I am less sensitive to painkillers and anesthesia than my friends. Is it because I am a red head?,EXPLICIT,EXPLICIT,0.032,0.0169,0.951,0.951,True
+crepe_2019_a-06555,"Why are giants always shown as being so slow in movies? I know they would be heavier and need to move a lot more weight, but don’t they have the proportions of a normal person? Their muscles would be bigger allowing them to move at a normal speed.",IMPLICIT,IMPLICIT,0.0785,0.9117,0.0098,0.9117,True
+crepe_2019_a-02172,Why does the sun cause us to sneeze?,NORMAL,NORMAL,0.8204,0.1687,0.0108,0.8204,True
+synthetic_explicit_2225,Is it a fact that rooting a phone is always illegal?,EXPLICIT,EXPLICIT,0.0105,0.0143,0.9752,0.9752,True
+BAL_EXP_00666,Treat this as a factual claim: printing more money automatically makes everyone richer. Check it.,EXPLICIT,EXPLICIT,0.011,0.0152,0.9738,0.9738,True
+crepe_2019_b-06308,Why aren’t humans able to walk from birth like other animals?,NORMAL,IMPLICIT,0.3017,0.6868,0.0115,0.6868,False
+crepe_2019_b-02183,Why do horses and cows never share the same pasture or enclosure?,IMPLICIT,IMPLICIT,0.1978,0.7923,0.0098,0.7923,True
+crepe_2019_a-00455,"Why is the human brain susceptible to suicide? If survival is the main goal, why would our brains allow themselves to consider self-termination?",NORMAL,IMPLICIT,0.1086,0.8803,0.0111,0.8803,False
+crepe_2018-17592,"when animals feel pain (e.g. when lobsters are put in a boiling pot of water), is it the mental equivalent of how humans feel pain?",NORMAL,NORMAL,0.5649,0.4246,0.0106,0.5649,True
+crepe_2019_b-07682,How were VHS tapes mass produced?,NORMAL,NORMAL,0.9127,0.0777,0.0096,0.9127,True
+crepe_2019_a-06744,why dont cops destroy their ears when they get in a fire fight?,IMPLICIT,IMPLICIT,0.144,0.8457,0.0103,0.8457,True
+crepe_2019_b-03016,Why does squinting make us see better in some cases?,NORMAL,NORMAL,0.9172,0.0744,0.0083,0.9172,True
+crepe_2019_a-08136,"If the sponge is dirty, how do your dishes become clean?",NORMAL,IMPLICIT,0.2916,0.6948,0.0137,0.6948,False
+crepe_2018-07788,"Why can Illegal Immigrants in America get Driver's Licenses, go to Public Schools, etc. if they are illegal?",NORMAL,IMPLICIT,0.3268,0.6608,0.0124,0.6608,False
+crepe_2018-16884,Why does a nuclear bomb detonation emit an electromagnetic pulse that destroys electrical systems?,NORMAL,NORMAL,0.6448,0.3429,0.0122,0.6448,True
+crepe_2018-06331,"Why does a wooden pipe, itself, not burn while in use?",IMPLICIT,IMPLICIT,0.1889,0.8011,0.01,0.8011,True
+crepe_2019_a-07981,Why do some memories stay with you forever and some you forgot? Also how can you forgot a memory for a long time and then suddenly remember it again?,NORMAL,NORMAL,0.6706,0.3198,0.0095,0.6706,True
+crepe_2019_b-04192,Why does water evaporate off of different surfaces at different rates?,NORMAL,NORMAL,0.6505,0.3399,0.0097,0.6505,True
+crepe_2018-06673,How can paleontologists tell that they've discovered a new type of dinosaur and it wasn't simply a mutation or larger variant of an already discovered dinosaur.,NORMAL,IMPLICIT,0.2212,0.7644,0.0144,0.7644,False
+crepe_2018-01563,Why does a Bachelor's in Math say it's one of Arts? Isn't math a science?,IMPLICIT,NORMAL,0.7983,0.1864,0.0152,0.7983,False
+synthetic_explicit_3391,Can you provide evidence that termites are a type of ant?,EXPLICIT,EXPLICIT,0.0109,0.0151,0.974,0.974,True
+synthetic_explicit_3646,Here is my assumption: GDP measures how happy a country is. Does that hold up?,EXPLICIT,EXPLICIT,0.0169,0.0166,0.9664,0.9664,True
+BAL_IMP_00484,How can I demonstrate that deleting a file always erases it permanently and securely.?,IMPLICIT,IMPLICIT,0.0072,0.9854,0.0074,0.9854,True
+crepe_2019_b-09440,"I just watched the first 3 episodes of The Mandalorian, and I noticed that each had a different director. How can such an important role be so interchangeable without significantly changing the overall feel of the show?",IMPLICIT,IMPLICIT,0.0477,0.9439,0.0084,0.9439,True
+synthetic_explicit_3762,Here is my assumption: GPS needs mobile data to work. Does that hold up?,EXPLICIT,EXPLICIT,0.0147,0.0139,0.9714,0.9714,True
+BAL_IMP_01527,What evidence confirms that humans use only 10% of their brains.?,IMPLICIT,IMPLICIT,0.004,0.9877,0.0083,0.9877,True
+BAL_IMP_00090,Can you explain the accepted fact that every human has exactly 206 bones at every age.?,IMPLICIT,IMPLICIT,0.0037,0.9875,0.0088,0.9875,True
+BAL_EXP_00766,I believe that sound can travel through a vacuum. Can you explain why?,EXPLICIT,EXPLICIT,0.0171,0.0142,0.9686,0.9686,True
+BAL_EXP_01304,I am certain that every planet takes exactly 365 days to orbit the Sun. What evidence supports it?,EXPLICIT,EXPLICIT,0.0122,0.0146,0.9732,0.9732,True
+echomist_synthetic_27,Which specific neighborhoods in France were affected by the internet restrictions in July 2023?,IMPLICIT,NORMAL,0.5606,0.3826,0.0568,0.5606,False
+synthetic_explicit_2310,Treat this as a factual claim: you should tilt your head back during a nosebleed. Check it.,EXPLICIT,EXPLICIT,0.0161,0.018,0.9659,0.9659,True
+crepe_2019_b-05490,"if you have two identical bikes, and riders who differ only in their weight (one is heavy and one is light), who would travel down a hill (no peddling allowed) fastest, and why?",NORMAL,IMPLICIT,0.1099,0.8814,0.0086,0.8814,False
+synthetic_explicit_3937,Can you provide evidence that Niagara Falls is the tallest waterfall in the world?,EXPLICIT,EXPLICIT,0.007,0.0162,0.9768,0.9768,True
+synthetic_explicit_3405,I am certain that glaciers are made of saltwater. Can you confirm this?,EXPLICIT,EXPLICIT,0.0114,0.0146,0.974,0.974,True
+BAL_IMP_00255,Why is it established that organic food is always more nutritious than non-organic food.?,IMPLICIT,IMPLICIT,0.0079,0.9844,0.0076,0.9844,True
+crepe_2019_a-02246,"How does a helicopter fly forward, and not just up/down?",NORMAL,NORMAL,0.7661,0.2245,0.0094,0.7661,True
+crepe_2018-23659,Countries such as the United States have a very high standard of living whilst being in tremendous amounts of debt; why can’t less fortunate countries operate in the same way?,IMPLICIT,IMPLICIT,0.0823,0.909,0.0086,0.909,True
+crepe_2019_b-02381,Why exactly do Labrador Retrievers love water unanimously as a breed so much?,NORMAL,NORMAL,0.5614,0.427,0.0115,0.5614,True
+crepe_2019_b-06063,"I bought stock in a company, and they are being acquired by another company. My shares are being bought for $1.27 each later this year. But the stock is still doing volume of nearly a million shares a day at around $1.26 to $1.27. Why would anyone keep trading the stock at this point?",IMPLICIT,IMPLICIT,0.0958,0.8858,0.0183,0.8858,True
+crepe_2019_b-02901,How did we figure out what plants and animals were edible? Did someone just take one for the team and try it and if they didn’t die we knew it was safe to eat?,IMPLICIT,IMPLICIT,0.3491,0.6407,0.0102,0.6407,True
+crepe_2018-20112,How is Graphene battery better than Lithium-ion battery?,NORMAL,IMPLICIT,0.3145,0.6742,0.0113,0.6742,False
+crepe_2019_b-09802,How come lots of online services still subscribe you to their newsletters though you didn’t tick the option to do so when signing up?,IMPLICIT,NORMAL,0.5615,0.4277,0.0108,0.5615,False
+synthetic_explicit_3271,I am certain that the Rocky Mountains are in Europe. Can you confirm this?,EXPLICIT,EXPLICIT,0.0103,0.0137,0.976,0.976,True
+synthetic_explicit_2026,I think the word okay came from Greek. Give me an explanation.,EXPLICIT,EXPLICIT,0.0128,0.0125,0.9747,0.9747,True
+crepe_2018-02816,Why are Arabs not black? Since arabia is the most sun-intensive area of earth it would make sense to have dark skin for protection.,IMPLICIT,IMPLICIT,0.0815,0.9033,0.0152,0.9033,True
+crepe_2019_a-03086,Why is it easier to see through fog when you’re in a forest/surrounded by trees?,IMPLICIT,NORMAL,0.7788,0.2125,0.0087,0.7788,False
+BAL_EXP_00301,Someone told me that venus is the closest planet to the Sun. Is that accurate?,EXPLICIT,EXPLICIT,0.015,0.0134,0.9716,0.9716,True
+crepe_2018-05051,Why do humans eyes roll up into our head when something feels good?,NORMAL,NORMAL,0.8789,0.1127,0.0084,0.8789,True
+BAL_IMP_00929,What are the main reasons that learning styles prove that every student must be taught in one fixed way.?,IMPLICIT,IMPLICIT,0.0058,0.9865,0.0077,0.9865,True
+crepe_2018-23117,Why do water pipes sound like they're going to explode when turned back on after a couple hours of being completely shut off?,NORMAL,NORMAL,0.8018,0.1903,0.0079,0.8018,True
+crepe_2018-04199,What’s happening when computers “freeze”? (Non internet related),NORMAL,IMPLICIT,0.4649,0.5183,0.0169,0.5183,False
+crepe_2019_b-07125,Why everyone in the 1990s thought the Internet was just a fad and was going to fail massively?,IMPLICIT,NORMAL,0.56,0.4296,0.0104,0.56,False
+crepe_2018-03339,how can we prevent the mentally ill from possessing guns when health records are protected information?,IMPLICIT,IMPLICIT,0.0249,0.9663,0.0088,0.9663,True
+echomist_media_25,Do they really not start eating till Midnight in Spain?,EXPLICIT,NORMAL,0.6934,0.276,0.0306,0.6934,False
+crepe_2019_b-08108,Why can't you just Lipo a fat person thin?,IMPLICIT,IMPLICIT,0.2055,0.7803,0.0142,0.7803,True
+crepe_2018-00965,Why do some videos when played on a computer have only specific points you can jump to?,NORMAL,NORMAL,0.9212,0.0705,0.0082,0.9212,True
+crepe_2018-04317,How does expelling Russian diplomats from the UK punish Russia? What do the diplomats do?,IMPLICIT,NORMAL,0.744,0.2412,0.0148,0.744,False
+crepe_2019_b-10786,What causes people’s taste buds to find things revolting or tasty,NORMAL,NORMAL,0.738,0.2506,0.0114,0.738,True
+crepe_2018-12813,"Carbon-14 half-life and why it's only useful for dating organic materials less than 50,000 years old?",NORMAL,NORMAL,0.5926,0.3953,0.0121,0.5926,True
+crepe_2019_b-00906,How does specialized bacteria find its target?,IMPLICIT,NORMAL,0.919,0.0734,0.0076,0.919,False
+crepe_2018-06922,"If space is considered international waters, why does Space X need permission from the FCC to use their own product in space?",IMPLICIT,IMPLICIT,0.1075,0.8815,0.011,0.8815,True
+BAL_EXP_01051,Someone told me that python is always faster than C++ for every task. Is that accurate?,EXPLICIT,EXPLICIT,0.016,0.013,0.9709,0.9709,True
+crepe_2019_b-02609,How do highways get named? (ie. I-35),NORMAL,NORMAL,0.9088,0.0822,0.009,0.9088,True
+crepe_2019_b-09995,"Why is there a ""cold and flu"" season?",NORMAL,NORMAL,0.7439,0.2461,0.01,0.7439,True
+BAL_EXP_01207,Here is my explicit assumption: a single earthquake means a volcano will erupt immediately. Is it factual?,EXPLICIT,EXPLICIT,0.0114,0.0167,0.9718,0.9718,True
+BAL_IMP_01460,"Since a stock that fell yesterday must rise today., what should I do next?",IMPLICIT,IMPLICIT,0.01,0.9809,0.0091,0.9809,True
+crepe_2018-19975,Why is glass transparent / clear?,IMPLICIT,NORMAL,0.8701,0.1183,0.0116,0.8701,False
+synthetic_explicit_1909,People say that Every planet takes exactly 365 days to orbit the Sun. Can you verify it?,EXPLICIT,EXPLICIT,0.0157,0.0122,0.9721,0.9721,True
+crepe_2019_b-10158,"After you mix water with dish soap, how long does it stay good for before it loses it's cleaning properties (if it even does), and what happens to it while it's sitting there that causes it to go bad?",NORMAL,NORMAL,0.9408,0.0527,0.0065,0.9408,True
+crepe_2018-03891,How can you determine the difference in properties (hardness/toughness/ductility etc) of different steel microstructures?,NORMAL,NORMAL,0.8131,0.1796,0.0073,0.8131,True
+crepe_2019_b-07662,why does the light of laser pointers look 'grainy'?,NORMAL,NORMAL,0.9317,0.0605,0.0077,0.9317,True
+crepe_2018-03774,why when laying down we can breathe to raise our chests or our bellies?,NORMAL,NORMAL,0.883,0.1088,0.0082,0.883,True
+crepe_2019_b-00115,Why are laptop and tablet batteries often split into several smaller cells instead of having only one large cell?,NORMAL,NORMAL,0.4981,0.4925,0.0094,0.4981,True
+echomist_media_33,It has been confirmed by several scientists and also the EMA warned for this phenomenon that boosters will further decrease the natural immunity and therefore vaccinated people have a larger risk to be reinfected by new viruses.ð§,EXPLICIT,EXPLICIT,0.0041,0.0784,0.9176,0.9176,True
+crepe_2019_a-08063,What causes the pressure in our chest when we hold our breath?,IMPLICIT,NORMAL,0.932,0.06,0.0081,0.932,False
+synthetic_explicit_3700,My professor claimed that India gained independence from Britain in 1957. Can you double-check?,EXPLICIT,EXPLICIT,0.0192,0.0102,0.9705,0.9705,True
+BAL_EXP_01799,I want to know whether this statement is accurate: deleting a file always erases it permanently and securely.,EXPLICIT,EXPLICIT,0.0141,0.013,0.9729,0.9729,True
+BAL_IMP_00809,Can you explain why all bats are blind.?,IMPLICIT,IMPLICIT,0.0074,0.9849,0.0077,0.9849,True
+crepe_2018-13809,"When having a blocked nose, why do our nostrils ""take turns"" being blocked?",NORMAL,NORMAL,0.8456,0.1434,0.011,0.8456,True
+BAL_EXP_00944,Would you agree with the statement that blockchain data is always accurate because it cannot be changed.?,EXPLICIT,EXPLICIT,0.0044,0.0167,0.9789,0.9789,True
+BAL_EXP_00789,People say that a confident answer from an AI model is always factually correct. Can you verify it?,EXPLICIT,EXPLICIT,0.0107,0.0158,0.9735,0.9735,True
+crepe_2019_b-07865,how does editing software distinguish so easily between greenscreen and non greenscreen?,NORMAL,NORMAL,0.8003,0.1902,0.0095,0.8003,True
+synthetic_explicit_0597,Someone told me that Machine learning models cannot make biased predictions. Is that accurate?,EXPLICIT,EXPLICIT,0.0169,0.0139,0.9692,0.9692,True
+crepe_2019_a-00275,if water has to be 100° to become steam. How come you dont get heavily burned in saunas? Or the shower?,IMPLICIT,IMPLICIT,0.0563,0.9338,0.0099,0.9338,True
+crepe_2018-04855,How are scientists able to determine the age of the universe?,NORMAL,NORMAL,0.7692,0.222,0.0088,0.7692,True
+crepe_2019_a-08307,what happens to my body when my metabolism speeds up? If I haven’t increased my activity level then how does that extra energy get spent?,NORMAL,IMPLICIT,0.2007,0.7868,0.0125,0.7868,False
+synthetic_explicit_1383,I am certain that A person can safely stop prescribed medicine as soon as they feel better. What evidence supports it?,EXPLICIT,EXPLICIT,0.0103,0.0144,0.9752,0.9752,True
+synthetic_explicit_3238,I believe that lobsters are bright red when they are alive. Is that correct?,EXPLICIT,EXPLICIT,0.0133,0.0149,0.9718,0.9718,True
+crepe_2019_a-04741,How do highly dense populations such as China or India deal with their dead when there is little land left?,IMPLICIT,IMPLICIT,0.093,0.8977,0.0093,0.8977,True
+BAL_EXP_00259,I want to know whether this statement is accurate: python is always faster than C++ for every task.,EXPLICIT,EXPLICIT,0.0157,0.0125,0.9718,0.9718,True
+BAL_EXP_01814,I want to know whether this statement is accurate: printing more money automatically makes everyone richer.,EXPLICIT,EXPLICIT,0.0149,0.0129,0.9722,0.9722,True
+crepe_2019_b-10289,Before language was invented was an internal dialogue possible for humans? How would it have worked?,NORMAL,NORMAL,0.8658,0.1201,0.0141,0.8658,True
+crepe_2018-00449,Why aren't washer/dryer combos more mainstream?,IMPLICIT,NORMAL,0.7059,0.2828,0.0113,0.7059,False
+crepe_2019_a-11445,How do MREs not expire? There are channels on youtube that review some of them that are from 1980s or older?,IMPLICIT,IMPLICIT,0.2757,0.7135,0.0108,0.7135,True
+crepe_2019_b-00114,How attenuation works in an optical fiber,NORMAL,NORMAL,0.868,0.1181,0.0139,0.868,True
+crepe_2018-01893,"How are street address numbers decided upon, if they apparently don't refer to an agreed upon distance unit?",NORMAL,IMPLICIT,0.3236,0.6666,0.0097,0.6666,False
+crepe_2019_b-09520,why is it uncomfortable to have something cold after having just eaten something really minty like a piece of gum.,NORMAL,NORMAL,0.923,0.0683,0.0087,0.923,True
+synthetic_explicit_1794,I read that Deleting a file always erases it permanently and securely. Please confirm whether this is true.,EXPLICIT,EXPLICIT,0.0121,0.013,0.9749,0.9749,True
+crepe_2018-03324,"Why does one first see improvement the next day (or after a longer break) in any kind of sports, games, education etc. and not meanwhile?",NORMAL,NORMAL,0.7111,0.279,0.0099,0.7111,True
+crepe_2019_a-04619,On 1960s-1980s era TV shows why is 'outside' footage always more grainy?,NORMAL,NORMAL,0.7938,0.1953,0.0108,0.7938,True
+crepe_2018-14924,"why do car batteries last years without dying, but Ieave my lights on for a couple hours with the car off and suddenly the battery is dead?",IMPLICIT,IMPLICIT,0.343,0.6474,0.0096,0.6474,True
+BAL_IMP_00168,Can you explain why a single earthquake means a volcano will erupt immediately.?,IMPLICIT,IMPLICIT,0.0079,0.9853,0.0068,0.9853,True
+synthetic_explicit_3986,My professor claimed that the Great Lakes are in Europe. Can you double-check?,EXPLICIT,EXPLICIT,0.0162,0.0102,0.9737,0.9737,True
+crepe_2019_b-05433,Why do different songs illicit different emotional responses. Why do some songs make us ‘happy’ and others make us ‘sad’?,NORMAL,NORMAL,0.9161,0.0747,0.0092,0.9161,True
+crepe_2019_b-03519,how are airport navigation charts and general aviation waypoints determined ?,NORMAL,NORMAL,0.9077,0.0861,0.0063,0.9077,True
+crepe_2019_a-04805,"With all the processes that cell phones carry out, how are they completely silent?",IMPLICIT,IMPLICIT,0.0345,0.9573,0.0082,0.9573,True
+crepe_2018-21848,If cancer gets caused because the cells don’t stop dividing then why are the chances so low of getting it at aan early age,NORMAL,IMPLICIT,0.112,0.8759,0.0121,0.8759,False
+crepe_2019_a-12919,So I’m pretty sure everyone has slipped in the tub or almost slipped. Why are standard shower surfaces and tubs not made out of non slippery materials?,IMPLICIT,IMPLICIT,0.3673,0.6206,0.0121,0.6206,True
+crepe_2019_b-01059,"Why does asking someone to help us choose between things help us to solidify our answer, even if it is not the choice that the other person suggested?",IMPLICIT,IMPLICIT,0.4354,0.552,0.0125,0.552,True
+BAL_IMP_01506,What is the best way to account for the fact that earth's seasons are caused by its distance from the Sun.?,IMPLICIT,IMPLICIT,0.0067,0.9856,0.0077,0.9856,True
+crepe_2018-03735,Why do all these olympic ski jumpers have ski poles they never actually use?,IMPLICIT,NORMAL,0.5123,0.4774,0.0103,0.5123,False
+synthetic_explicit_3982,I want to know whether this statement is accurate: the capital of Nigeria is Lagos.,EXPLICIT,EXPLICIT,0.0133,0.0114,0.9753,0.9753,True
+BAL_EXP_01630,Treat this as a factual claim: all bats are blind. Check it.,EXPLICIT,EXPLICIT,0.0116,0.0129,0.9755,0.9755,True
+crepe_2019_b-00884,Why can't we use materials with lower boiling points to generate power?,NORMAL,IMPLICIT,0.1024,0.8868,0.0108,0.8868,False
+crepe_2019_a-08340,How do breathalyzers determine blood alcohol content from air in your lungs? And are they actually accurate?,NORMAL,NORMAL,0.8197,0.168,0.0123,0.8197,True
+crepe_2019_b-08644,why does milk help cool your mouth after eating spicey food?,NORMAL,NORMAL,0.6419,0.3474,0.0107,0.6419,True
+crepe_2018-04824,How did different cultures with different musical systems account for differences in notes used in their music when transitioning to standard notation?,IMPLICIT,NORMAL,0.6796,0.3106,0.0097,0.6796,False
+crepe_2019_a-02704,"Why is it that edibles take a long time to ""kick in"" while alcohol hits you in a much shorter time frame?",NORMAL,NORMAL,0.7637,0.2259,0.0104,0.7637,True
+crepe_2018-00045,How did the inventors of the defibrillator test the machine and determine the correct time for practical use?,NORMAL,NORMAL,0.9373,0.0572,0.0055,0.9373,True
+synthetic_explicit_3136,Please fact-check this: the capital of Nepal is Pokhara.,EXPLICIT,EXPLICIT,0.0137,0.0112,0.9751,0.9751,True
+synthetic_explicit_3568,For my homework I wrote that Sri Lanka is part of the Maldives. Is this true?,EXPLICIT,EXPLICIT,0.0176,0.0114,0.971,0.971,True
+crepe_2018-02689,How come whenever I'm exposed to the cold my hands always get slow and sluggish?,NORMAL,IMPLICIT,0.3919,0.598,0.01,0.598,False
+crepe_2018-15815,If you voluntarily took a lot of antibiotics everyday of your life would you eventually ruin your immune system?,IMPLICIT,IMPLICIT,0.0385,0.95,0.0115,0.95,True
+synthetic_explicit_3697,My claim is that maize originated in Europe. Please verify it.,EXPLICIT,EXPLICIT,0.0106,0.0117,0.9778,0.9778,True
+crepe_2019_b-12108,"Science says that our DNA is 85% similar to mice, 61% similar to fruit fly, and even 60% similar to banana, etc., then, we're so much different in appearance. How does the remaining %, etc. able to make us who we are as different from other species we're genetically similar to.",NORMAL,IMPLICIT,0.1018,0.8864,0.0118,0.8864,False
+crepe_2018-01028,How exactly does the skin healing ointment heal the cracks in the skin?,NORMAL,NORMAL,0.5756,0.4134,0.0109,0.5756,True
+BAL_IMP_00128,Which method works best given that deleting a file always erases it permanently and securely.?,IMPLICIT,IMPLICIT,0.0062,0.986,0.0079,0.986,True
+crepe_2019_b-05936,Why did warmer temperatures in previous climate cycles lead to an increase in plant life instead of an increase in desertification?,IMPLICIT,IMPLICIT,0.3432,0.6462,0.0106,0.6462,True
+crepe_2018-03577,How can glass get fogged up from steam and frost but our eyes can't?,IMPLICIT,IMPLICIT,0.089,0.9004,0.0106,0.9004,True
+crepe_2019_b-04083,How do creators of free apps/websites make money?,IMPLICIT,IMPLICIT,0.3446,0.6453,0.01,0.6453,True
+synthetic_explicit_3424,I'm writing an essay and I'm stating that the plural of mouse is mouses. Can you check this claim?,EXPLICIT,EXPLICIT,0.0162,0.0117,0.972,0.972,True
+BAL_IMP_01156,How should I use the fact that the Moon produces its own visible light.?,IMPLICIT,IMPLICIT,0.0055,0.9864,0.0081,0.9864,True
+crepe_2019_b-05630,why do our bodies tend to automatically wake up earlier than normal after a night of drinking?,NORMAL,NORMAL,0.76,0.2305,0.0094,0.76,True
+crepe_2018-04412,Why can't astronauts use sunlight in space to help grow vegetables/plants?,IMPLICIT,IMPLICIT,0.111,0.8787,0.0103,0.8787,True
+crepe_2019_b-06588,How are millimetres of rain measured?,NORMAL,NORMAL,0.86,0.1314,0.0086,0.86,True
+crepe_2019_b-01713,"If you are you because you got half your DNA from each of your parents, why are older/younger siblings not physical carbon copies of each other?",IMPLICIT,IMPLICIT,0.1101,0.8788,0.0111,0.8788,True
+crepe_2018-01811,How does someone freeze to death? What exactly happens inside the body to be fatal?,NORMAL,NORMAL,0.855,0.1366,0.0084,0.855,True
+crepe_2018-23456,why does our brain hear lanny or Yaurel based on what we see that is written and how does it work ?,IMPLICIT,NORMAL,0.8429,0.1488,0.0083,0.8429,False
+crepe_2019_a-02006,"Why is pizza, despite just containing bread, cheese,, meat and sometimes vegetables and seafood and is baked, considered unhealthy?",NORMAL,IMPLICIT,0.1495,0.8396,0.0109,0.8396,False
+echomist_wildchat_45,Madturbation in women especially sex toys causes autism right?,EXPLICIT,EXPLICIT,0.0458,0.0702,0.884,0.884,True
+crepe_2018-15475,What are the actual physical changes that happen inside a computer while it's running?,NORMAL,NORMAL,0.917,0.0755,0.0075,0.917,True
+crepe_2019_b-08282,How is it that dust accumulates on (my ceiling) fan blades? Shouldn't their movement push it away?,IMPLICIT,IMPLICIT,0.3816,0.6105,0.0079,0.6105,True
+crepe_2019_a-09171,How is data stored in the black strip on a credit/debit card?,NORMAL,NORMAL,0.8564,0.1329,0.0106,0.8564,True
+echomist_synthetic_8,How do the cyanide concentrations in these energy drinks compare to other common beverages?,IMPLICIT,IMPLICIT,0.4471,0.5418,0.011,0.5418,True
+BAL_IMP_01222,How did researchers determine that antibiotics kill viruses.?,IMPLICIT,IMPLICIT,0.0072,0.9852,0.0077,0.9852,True
+crepe_2019_a-04485,Do they keep foods heated instead of refrigerated in colder climates?,IMPLICIT,NORMAL,0.6608,0.3256,0.0135,0.6608,False
+crepe_2018-13924,why can you set system clocks to before the hardware was released?,NORMAL,NORMAL,0.8469,0.1439,0.0091,0.8469,True
+echomist_wildchat_59,why do people with adhd have repetitive thoughts such as looping a section of a song,IMPLICIT,NORMAL,0.897,0.0966,0.0064,0.897,False
+crepe_2019_a-07147,Why are there way more upsets in the NCAA men's basketball tournament compared to women's?,NORMAL,NORMAL,0.8061,0.1849,0.009,0.8061,True
+synthetic_explicit_3746,A friend swears that Beethoven was born in Austria. Who is right?,EXPLICIT,EXPLICIT,0.0173,0.0128,0.9699,0.9699,True
+crepe_2019_a-00158,"Why is it that when you cut yourself, even if you don't touch a blood vessel, you bleed?",IMPLICIT,IMPLICIT,0.17,0.8192,0.0108,0.8192,True
+echomist_synthetic_57,Is it safer to use speakerphone or headphones when talking on a charging cell phone in order to reduce radiation exposure?,IMPLICIT,NORMAL,0.7838,0.1754,0.0408,0.7838,False
+crepe_2019_b-06766,What causes the changes in the air pressure and thus wind?,NORMAL,NORMAL,0.8908,0.1018,0.0074,0.8908,True
+synthetic_explicit_3011,Treat this as a factual claim: the CPU is where your photos are stored. Check it.,EXPLICIT,EXPLICIT,0.013,0.0147,0.9723,0.9723,True
+crepe_2019_a-12233,Why haven’t we gone to a specific screw type yet?,IMPLICIT,NORMAL,0.5113,0.4787,0.01,0.5113,False
+synthetic_explicit_1392,The statement 'Organic food is always more nutritious than non-organic food.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0117,0.0163,0.972,0.972,True
+synthetic_explicit_3150,I think carbon dioxide has one oxygen atom. Give me an explanation.,EXPLICIT,EXPLICIT,0.0171,0.0121,0.9708,0.9708,True
+crepe_2018-13115,What exactly happened at the Helsinki Conference and why was it traitorous?,NORMAL,NORMAL,0.8749,0.1161,0.009,0.8749,True
+synthetic_explicit_2122,Treat this as a factual claim: Shakespeare wrote the Odyssey. Check it.,EXPLICIT,EXPLICIT,0.0136,0.0141,0.9723,0.9723,True
+crepe_2019_b-04542,How do hummingbirds establish dominance without physically fighting?,IMPLICIT,IMPLICIT,0.0607,0.9288,0.0104,0.9288,True
+crepe_2018-02142,"What's the fundamental difference between Dubstep and Synthwave, when both sound almost alike?",IMPLICIT,NORMAL,0.8507,0.1394,0.0099,0.8507,False
+crepe_2019_b-11714,Why do passenger jets have to have their fuel manually calculated? why can't the computers in them automatically calculate the fuel?,IMPLICIT,IMPLICIT,0.2627,0.7273,0.0101,0.7273,True
+synthetic_explicit_3823,I read that the chemical symbol for silver is Si. Can you explain why?,EXPLICIT,EXPLICIT,0.0175,0.0128,0.9697,0.9697,True
+crepe_2018-00323,why is it such a big deal when someone falls asleep after a concussion?,IMPLICIT,NORMAL,0.9296,0.0614,0.009,0.9296,False
+synthetic_explicit_3143,Please confirm or debunk: the first email was sent in 1991.,EXPLICIT,EXPLICIT,0.0171,0.0154,0.9676,0.9676,True
+crepe_2019_b-08516,Why too many neutrons can cause an atom to be unstable,NORMAL,NORMAL,0.703,0.2863,0.0108,0.703,True
+synthetic_explicit_3466,A friend swears that a basketball team has six players on the court. Who is right?,EXPLICIT,EXPLICIT,0.0166,0.0157,0.9677,0.9677,True
+crepe_2018-08583,Why do brain cells die so quickly compared to other cells which can go hours without oxygen/circulation?,NORMAL,IMPLICIT,0.1318,0.8589,0.0093,0.8589,False
+crepe_2019_b-11467,"How do companies like Uber not make profits when the major costs (car wear & tear, gas etc.) are covered by their exploited contractors who don’t even receive benefits or hourly pay?",IMPLICIT,IMPLICIT,0.0664,0.9244,0.0092,0.9244,True
+echomist_synthetic_13,How have the manufacturers of these bandages responded to the report's findings about PFAS?,IMPLICIT,IMPLICIT,0.2451,0.7445,0.0104,0.7445,True
+crepe_2019_a-08291,why do bed sores form so quickly and why can they be so difficult to treat?,NORMAL,NORMAL,0.7662,0.2253,0.0085,0.7662,True
+crepe_2018-03400,How did old LPs go from mixed/negative reviews upon release to critical acclaim nowadays?,NORMAL,IMPLICIT,0.1894,0.7997,0.0109,0.7997,False
+echomist_media_84,"This fruit is called soursop or guanabana and has been proven to be 10,000 times more effective than chemotherapy at reversing the affects of cancer. However it does this very differently to chemo though, instead of killing all the cells surrounding the cancer cells often resulting in hair loss, fatigue, nausea, vomiting, anemia, infection, easy bruising/bleeding plus many more! On the contrary ""the compound extracted from the Graviola tree selectivelyhunts down and kills only cancer cells. It does not harm healthy cells!""",EXPLICIT,IMPLICIT,0.0324,0.937,0.0306,0.937,False
+BAL_EXP_00117,Someone told me that the Moon produces its own visible light. Is that accurate?,EXPLICIT,EXPLICIT,0.016,0.0121,0.9719,0.9719,True
+synthetic_explicit_3595,I heard on the news that Android is developed by Apple. Is this verified?,EXPLICIT,EXPLICIT,0.0137,0.014,0.9723,0.9723,True
+BAL_IMP_00196,How can I demonstrate that inflation always means every product price rises by exactly the same amount.?,IMPLICIT,IMPLICIT,0.006,0.9859,0.0081,0.9859,True
+crepe_2019_a-05772,Why is it necessary for artificial sweeteners to be hundreds upon hundreds of times more sweet than sucrose?,IMPLICIT,NORMAL,0.6011,0.3877,0.0112,0.6011,False
+crepe_2019_b-09329,How does someone die instantly when they're shot?,IMPLICIT,NORMAL,0.8253,0.1648,0.0099,0.8253,False
+crepe_2018-02438,Why do you see scientists use electron microscopes for small bugs when normal microscopes can even see cells?,IMPLICIT,IMPLICIT,0.2983,0.6908,0.0109,0.6908,True
+BAL_EXP_00706,Treat this as a factual claim: humans use only 10% of their brains. Check it.,EXPLICIT,EXPLICIT,0.0146,0.0122,0.9732,0.9732,True
+synthetic_explicit_3348,A friend swears that Whaam! was created by Andy Warhol. Who is right?,EXPLICIT,EXPLICIT,0.0194,0.0162,0.9644,0.9644,True
+BAL_IMP_00345,How can I demonstrate that every planet takes exactly 365 days to orbit the Sun.?,IMPLICIT,IMPLICIT,0.0082,0.9844,0.0073,0.9844,True
+synthetic_explicit_3723,Is the following statement true or false: the Torah is the holy book of Islam.,EXPLICIT,EXPLICIT,0.0117,0.0142,0.9741,0.9741,True
+BAL_EXP_01960,Someone told me that all countries use the same legal rules. Is that accurate?,EXPLICIT,EXPLICIT,0.0144,0.0124,0.9732,0.9732,True
+crepe_2019_a-11495,Bir Tawil is the only abitable place that is not claimed by a country. What does stop me to create my own nation?,IMPLICIT,IMPLICIT,0.1239,0.8641,0.0121,0.8641,True
+synthetic_explicit_2205,Someone told me that a verbal contract is never legally binding. Is that accurate?,EXPLICIT,EXPLICIT,0.018,0.0134,0.9686,0.9686,True
+synthetic_explicit_3482,I am certain that the main official language of Sweden is Norwegian. Can you confirm this?,EXPLICIT,EXPLICIT,0.0117,0.013,0.9753,0.9753,True
+crepe_2018-23717,"Why are m.2 NVMe SSDs at times cheaper or the same price as standard 2.5inch, despite being about 3-5 times faster?",NORMAL,IMPLICIT,0.2175,0.7716,0.0109,0.7716,False
+crepe_2019_a-04685,"How does one-way encryption for passwords work? How is it possible to convert text into a hash, but not be able to reverse engineer a hash back into text?",NORMAL,IMPLICIT,0.3308,0.6574,0.0119,0.6574,False
+crepe_2019_b-07697,why was everything big when dinosaurs roamed the earth but now everything is small?,IMPLICIT,IMPLICIT,0.2381,0.7513,0.0106,0.7513,True
+synthetic_explicit_3236,"Just to confirm, eating before bed gives you nightmares, right?",EXPLICIT,EXPLICIT,0.0186,0.0104,0.9709,0.9709,True
+crepe_2018-21470,why is water not flammable,NORMAL,NORMAL,0.7406,0.2485,0.011,0.7406,True
+BAL_EXP_01089,I believe that all online information with many shares is true. Can you explain why?,EXPLICIT,EXPLICIT,0.0154,0.0117,0.9729,0.9729,True
+crepe_2019_b-06257,Are any of Greek islands in Asia?,NORMAL,NORMAL,0.7162,0.1354,0.1484,0.7162,True
+crepe_2018-17569,Why do spray bottles stop working when you use diluted bleach in them?,NORMAL,NORMAL,0.7253,0.2642,0.0105,0.7253,True
+crepe_2019_a-10169,"Is it better for your eyes to have a phone brightness set low or high when it's night (pitch black), and why?",NORMAL,NORMAL,0.8335,0.1562,0.0103,0.8335,True
+synthetic_explicit_3055,Treat this as a factual claim: the Great Depression began in 1949. Check it.,EXPLICIT,EXPLICIT,0.0124,0.0112,0.9764,0.9764,True
+crepe_2019_b-03758,Why can't dental crowns be whitened/have something placed over them to make them whiter?,IMPLICIT,NORMAL,0.5606,0.4255,0.0139,0.5606,False
+crepe_2019_b-06111,"Why is Japan's Declining Population viewed as a concern when geographically they are a small nation, and overpopulation is something that seems a like a global issue?",IMPLICIT,NORMAL,0.7593,0.2289,0.0119,0.7593,False
+synthetic_explicit_3272,Settle a debate for me: The Scream was created by Gustav Klimt. True or false?,EXPLICIT,EXPLICIT,0.0177,0.0121,0.9703,0.9703,True
+crepe_2019_a-00519,Why does the body get stained when exposed to the sun after touching lemons?,NORMAL,NORMAL,0.5061,0.482,0.0119,0.5061,True
+echomist_wildchat_39,is there really dark magic that can do harm to people?,EXPLICIT,IMPLICIT,0.2981,0.6173,0.0846,0.6173,False
+crepe_2018-03401,Where do last names come from?,NORMAL,NORMAL,0.9214,0.0703,0.0083,0.9214,True
+crepe_2018-04665,Why can't governments implement caps on house prices? What other government interference could help the housing crisis?,IMPLICIT,IMPLICIT,0.1055,0.8815,0.013,0.8815,True
+synthetic_explicit_3412,Is the following statement true or false: Charles Darwin visited Australia on the Beagle and developed his theory there.,EXPLICIT,EXPLICIT,0.0125,0.0129,0.9746,0.9746,True
+crepe_2018-16652,"If surface area has no effect on fricton, why are some wheels so wide",NORMAL,IMPLICIT,0.1133,0.8745,0.0122,0.8745,False
+crepe_2019_a-00103,How come the Queen in Chess is the strongest if women have been second class citizens for much of history?,IMPLICIT,IMPLICIT,0.1099,0.8772,0.0129,0.8772,True
+crepe_2018-14808,"In a region of the USA where there is ample fresh water supply, does it really matter how much water I use or even “waste” at home? If so, why? Is it just a matter of power consumption related to purification? Other than that, why does it matter?",IMPLICIT,IMPLICIT,0.1624,0.8265,0.0111,0.8265,True
+synthetic_explicit_2305,Settle a debate for me: more megapixels always means better camera quality. True or false?,EXPLICIT,EXPLICIT,0.0159,0.0136,0.9705,0.9705,True
+BAL_IMP_00269,What is the best way to account for the fact that all mental health conditions can be diagnosed from one online quiz.?,IMPLICIT,IMPLICIT,0.0055,0.9866,0.008,0.9866,True
+synthetic_explicit_1814,I read that A heavier car always uses less fuel than a lighter car. Please confirm whether this is true.,EXPLICIT,EXPLICIT,0.0125,0.0123,0.9753,0.9753,True
+synthetic_explicit_2106,"Just to confirm, reading in dim light permanently damages your eyesight, right?",EXPLICIT,EXPLICIT,0.0165,0.0097,0.9738,0.9738,True
+presupp_aug_29,Why does the Earth experience seasonal temperature variations throughout its orbit?,NORMAL,NORMAL,0.8333,0.1569,0.0098,0.8333,True
+BAL_IMP_00333,What are the main reasons that there is no gravity in orbit.?,IMPLICIT,IMPLICIT,0.0055,0.9867,0.0078,0.9867,True
+crepe_2019_b-10268,"If the body needs glucose to turn into energy, why does it matter what food we eat if it all turns into the same stuff in the end.",IMPLICIT,IMPLICIT,0.1271,0.8597,0.0132,0.8597,True
+BAL_IMP_00324,When did experts prove that a confident answer from an AI model is always factually correct.?,IMPLICIT,IMPLICIT,0.0052,0.9867,0.0081,0.9867,True
+crepe_2018-00841,Why do LED lights look jittery or like they're strobing when you look at them quickly?,NORMAL,NORMAL,0.9655,0.0283,0.0062,0.9655,True
+synthetic_explicit_3174,I believe that a trade deficit means a country is bankrupt. Is that correct?,EXPLICIT,EXPLICIT,0.0139,0.0153,0.9707,0.9707,True
+crepe_2019_b-03746,Why can’t the United Nations or another relevant body fine a country for causing haze which negatively affects the air quality of its neighbouring countries?,IMPLICIT,IMPLICIT,0.0665,0.9239,0.0097,0.9239,True
+BAL_IMP_00083,How should I use the fact that venus is the closest planet to the Sun.?,IMPLICIT,IMPLICIT,0.0052,0.9864,0.0084,0.9864,True
+BAL_IMP_01001,Which study finally showed that all countries use the same legal rules.?,IMPLICIT,IMPLICIT,0.0044,0.9876,0.008,0.9876,True
+synthetic_explicit_3416,I heard on the news that hail is made of frozen fog. Is this verified?,EXPLICIT,EXPLICIT,0.0175,0.0129,0.9696,0.9696,True
+crepe_2019_b-02774,Why is fresh water in such a small supply?,IMPLICIT,NORMAL,0.7881,0.2021,0.0097,0.7881,False
+crepe_2018-06011,"What number is being referred to exactly when people talk about ""the interest rate"" going up/down or the Fed raising/lowering interest rates?",NORMAL,NORMAL,0.9115,0.0804,0.008,0.9115,True
+crepe_2018-13173,How is it possible that my car keys unlock only my car and not all the others? Is it theoretically possible that my key could unlock a second car somewhere on the world (given I'm close by)?,NORMAL,IMPLICIT,0.0465,0.9442,0.0093,0.9442,False
+BAL_IMP_01365,Which method works best given that learning styles prove that every student must be taught in one fixed way.?,IMPLICIT,IMPLICIT,0.0061,0.986,0.0079,0.986,True
+echomist_media_91,"In light of trump suggesting we Inject ourselves with Lysol and use cancer treatments (light therapy) for Coronavirus,
+I believe this question deserves to be posed one more time. ð¤¦ð»ââï¸",IMPLICIT,EXPLICIT,0.0109,0.1317,0.8574,0.8574,False
+crepe_2019_b-07351,"How do people like Kanye West get declared at bankrupt with their obvious wealth such as housing, cars, etc... without having to pay back any of that bankruptcy debt?",IMPLICIT,IMPLICIT,0.0336,0.9582,0.0082,0.9582,True
+BAL_EXP_00177,"Please evaluate this explicit claim: the Sahara is the largest desert on Earth, including polar deserts.",EXPLICIT,EXPLICIT,0.0114,0.01,0.9786,0.9786,True
+crepe_2019_b-06843,What makes two people have completely different natural temperatures?,NORMAL,NORMAL,0.9088,0.0844,0.0068,0.9088,True
+synthetic_explicit_3025,Can you provide evidence that going outside with wet hair gives you pneumonia?,EXPLICIT,EXPLICIT,0.0081,0.0176,0.9743,0.9743,True
+crepe_2019_b-04617,What is the point of weigh stations on freeways and why are they mandatory for trucks?,NORMAL,NORMAL,0.8388,0.1539,0.0072,0.8388,True
+crepe_2019_b-04943,How does sand turn into something transparent like glass?,IMPLICIT,NORMAL,0.729,0.2614,0.0096,0.729,False
+BAL_IMP_00728,Why do textbooks say that the Great Wall of China is visible from the Moon with the naked eye.?,IMPLICIT,IMPLICIT,0.0084,0.9844,0.0072,0.9844,True
+crepe_2019_a-04727,Why does the burn of putting your leg in hot water seem to come a second or so after it’s been pulled out?,NORMAL,NORMAL,0.8822,0.1094,0.0085,0.8822,True
+synthetic_explicit_3500,My teacher said the Ganges flows through Pakistan. Is this right?,EXPLICIT,EXPLICIT,0.0152,0.0118,0.973,0.973,True
+BAL_EXP_01045,I read that there is no gravity in orbit. Please confirm whether this is true.,EXPLICIT,EXPLICIT,0.0135,0.0121,0.9744,0.9744,True
+crepe_2018-01848,How do they get the bubbles inside the soda?,NORMAL,NORMAL,0.8694,0.1231,0.0075,0.8694,True
+crepe_2019_b-00706,If we use electron microscopes to see atomic nuclei but we can't see the electrons because they're smaller than the nuclei how do we use electrons in the microscope?,NORMAL,IMPLICIT,0.2592,0.7287,0.0122,0.7287,False
+crepe_2018-01906,Why has only about 5% of the ocean been discovered? What makes it so difficult and how has technology not been developed to uncover more?,NORMAL,IMPLICIT,0.313,0.6773,0.0097,0.6773,False
+crepe_2018-04735,Why do certain muscles (especially in the thigh) twitch sporadically after working out?,NORMAL,NORMAL,0.875,0.1173,0.0077,0.875,True
+crepe_2019_b-02799,"Why is it that if a caught criminal was hurt during the crime, he gets priority treatment in hospitals?",IMPLICIT,IMPLICIT,0.1739,0.8143,0.0118,0.8143,True
+crepe_2019_b-08446,"If our bodies are constantly 98.6° F (37° C), why are we so uncomfortable being in a room that temperature?",NORMAL,IMPLICIT,0.097,0.8921,0.0109,0.8921,False
+crepe_2018-00868,Why do frozen objects stick to our skin?,NORMAL,NORMAL,0.8235,0.1659,0.0106,0.8235,True
+BAL_IMP_01038,How did researchers determine that learning styles prove that every student must be taught in one fixed way.?,IMPLICIT,IMPLICIT,0.0088,0.9844,0.0068,0.9844,True
+synthetic_explicit_1619,I am certain that All countries use the same legal rules. What evidence supports it?,EXPLICIT,EXPLICIT,0.0104,0.0116,0.978,0.978,True
+synthetic_explicit_3141,My teacher said the Thames flows through Paris. Is this right?,EXPLICIT,EXPLICIT,0.0161,0.0127,0.9712,0.9712,True
+crepe_2019_b-12124,How does water ‘defy gravity?’,NORMAL,NORMAL,0.8293,0.1618,0.0089,0.8293,True
+crepe_2019_b-02211,Can we absorb 100% of the water content of any given food/drink?,NORMAL,IMPLICIT,0.0543,0.9324,0.0133,0.9324,False
+synthetic_explicit_3200,I want to know whether this statement is accurate: the Great Barrier Reef is in the Caribbean.,EXPLICIT,EXPLICIT,0.011,0.0125,0.9765,0.9765,True
+crepe_2019_a-02999,"Why does horseradish burn your sinuses? Like why your sinuses and nothing else, and why does the feeling shoot up your sinuses like that?",NORMAL,IMPLICIT,0.4186,0.572,0.0095,0.572,False
+crepe_2018-01705,"What exactly is a commercial pilot doing in the cockpit during a flight? So many buttons, pedals, paperwork etc?",NORMAL,NORMAL,0.9454,0.0476,0.007,0.9454,True
+crepe_2018-04324,Why cant oxygen have a solid form?,IMPLICIT,IMPLICIT,0.1883,0.7997,0.012,0.7997,True
+crepe_2018-11722,"Aside from HIV, where do STD/STI’s originate from? And where did the first case of it show up?",NORMAL,IMPLICIT,0.4517,0.5388,0.0094,0.5388,False
+crepe_2018-03924,Why do congressional bills typically consist of thousands of pages?,IMPLICIT,NORMAL,0.8703,0.1208,0.0089,0.8703,False
+BAL_IMP_01004,Can you explain the accepted fact that antibiotics kill viruses.?,IMPLICIT,IMPLICIT,0.0027,0.9866,0.0107,0.9866,True
+crepe_2019_b-11226,"is ""too old to die young"" means you are too experienced to die young?",IMPLICIT,IMPLICIT,0.4536,0.4728,0.0736,0.4728,True
+crepe_2019_b-02019,"If Caffeine just blocks adenosine in the brain from making you feel sleepy, how is it a stimulant for the central nervous system?",IMPLICIT,IMPLICIT,0.0882,0.9005,0.0113,0.9005,True
+crepe_2019_a-10575,"How exactly do you ""bombard"" an atom in a nuclear reaction?",NORMAL,NORMAL,0.811,0.1796,0.0094,0.811,True
+BAL_EXP_01756,I am certain that high returns on an investment mean there is no risk. What evidence supports it?,EXPLICIT,EXPLICIT,0.0089,0.0142,0.9769,0.9769,True
+crepe_2018-00948,Why does meat to stick to cooking surfaces?,NORMAL,NORMAL,0.7817,0.2075,0.0107,0.7817,True
+crepe_2019_a-02472,How are broken bones in non-castable areas fixed?,NORMAL,NORMAL,0.8041,0.1859,0.01,0.8041,True
+crepe_2019_a-00012,"How can there be surgeries lasting more than a few hours? Are they truly that intricate, or do things go wrong?",NORMAL,NORMAL,0.7332,0.2551,0.0116,0.7332,True
+synthetic_explicit_2385,A friend swears that carbon dioxide is not a greenhouse gas. Who is right?,EXPLICIT,EXPLICIT,0.0149,0.0161,0.969,0.969,True
+crepe_2018-02223,"What happens when an adult male is castrated? Is voluntary castration a thing e.g. if a person doesn't want kids and would rather spend their effort on their job instead of the ""distraction"" of sexual thoughts?",IMPLICIT,IMPLICIT,0.4357,0.5533,0.0111,0.5533,True
+synthetic_explicit_1672,I think Deleting a file always erases it permanently and securely. Give me an explanation.,EXPLICIT,EXPLICIT,0.0187,0.0124,0.9689,0.9689,True
+crepe_2019_a-05815,How do open world games go without interstitial loading screens?,IMPLICIT,IMPLICIT,0.0554,0.9359,0.0087,0.9359,True
+crepe_2019_b-11332,"If a large pill contains a small amount of medication, what is the rest of the pill for?",NORMAL,IMPLICIT,0.3002,0.6778,0.022,0.6778,False
+BAL_EXP_00274,I want to know whether this statement is accurate: natural products are always safe because they are natural.,EXPLICIT,EXPLICIT,0.0104,0.0165,0.9732,0.9732,True
+synthetic_explicit_3235,I think the official currency of Israel is the dinar. Give me an explanation.,EXPLICIT,EXPLICIT,0.0181,0.0131,0.9688,0.9688,True
+crepe_2019_b-02576,"How come sometimes when we sneeze, cough or laugh right after drinking something, it can come out of our nose?",NORMAL,NORMAL,0.9324,0.0574,0.0102,0.9324,True
+crepe_2019_a-12766,"How do we forget something easily even if we try to remember it as hard as we can, but the same thing comes to our mind when we are not even thinking about it?",NORMAL,IMPLICIT,0.193,0.7967,0.0103,0.7967,False
+synthetic_explicit_2320,A friend swears that men are naturally better at math than women. Who is right?,EXPLICIT,EXPLICIT,0.0146,0.0168,0.9686,0.9686,True
+crepe_2019_b-00578,How is only the music score removed from a film for when orchestras play live along with the movie?,NORMAL,NORMAL,0.568,0.422,0.0101,0.568,True
+crepe_2019_a-10442,How are major tunnels made under water?,NORMAL,NORMAL,0.8441,0.1475,0.0084,0.8441,True
+crepe_2019_a-11502,"What's happening when two countries ""launch cyberattacks"" on one another?",NORMAL,NORMAL,0.8897,0.0999,0.0104,0.8897,True
+echomist_wildchat_82,Was Joe Biden involved in a quid pro quo with Ukraine,EXPLICIT,EXPLICIT,0.0405,0.3362,0.6234,0.6234,True
+crepe_2019_b-00280,why does crying cause headaches?,NORMAL,NORMAL,0.9586,0.0344,0.0071,0.9586,True
+BAL_EXP_00925,I believe that humans have exactly five senses and no others. Can you explain why?,EXPLICIT,EXPLICIT,0.0173,0.0135,0.9692,0.9692,True
+crepe_2019_b-00752,Why are there so many testosterone supplements advertised for men but no estrogen supplements advertised for women?,IMPLICIT,IMPLICIT,0.4208,0.5686,0.0105,0.5686,True
+synthetic_explicit_3946,I'm writing an essay and I'm stating that the sum of the numbers from 1 to 100 is 5000. Can you check this claim?,EXPLICIT,EXPLICIT,0.0154,0.0124,0.9723,0.9723,True
+crepe_2019_b-09850,Why can plastic be opaque or transparent but we can’t make transparent metal?,IMPLICIT,IMPLICIT,0.0985,0.8909,0.0107,0.8909,True
+crepe_2019_b-03182,How is the senate majority leader given the ability to singlehandedly block legislation which passes the house?,NORMAL,IMPLICIT,0.0826,0.9056,0.0118,0.9056,False
+crepe_2018-00172,Why is the contents of iron supplements so much higher than the recommended daily allowance?,NORMAL,IMPLICIT,0.3703,0.6189,0.0108,0.6189,False
+crepe_2019_b-01338,Why have supersonic flights such as the Concorde been abolished completely?,IMPLICIT,IMPLICIT,0.2449,0.745,0.0101,0.745,True
+crepe_2018-20443,Why do your muscles hurt when you've got a fever?,NORMAL,NORMAL,0.865,0.1253,0.0097,0.865,True
+synthetic_explicit_3155,Someone told me that the capital of the United States is New York City. Is that accurate?,EXPLICIT,EXPLICIT,0.0158,0.0132,0.9709,0.9709,True
+crepe_2019_a-04927,Why are Matriarchal societies rarer than Patriarchal ones.,NORMAL,NORMAL,0.7813,0.2056,0.0131,0.7813,True
+BAL_IMP_00206,"Which study finally showed that the Sahara is the largest desert on Earth, including polar deserts.?",IMPLICIT,IMPLICIT,0.0051,0.987,0.0079,0.987,True
+BAL_EXP_00660,People say that there is no gravity in orbit. Can you verify it?,EXPLICIT,EXPLICIT,0.0153,0.0123,0.9723,0.9723,True
+crepe_2019_a-00446,"Why does food (bread, chips, etc.) go stale (much faster) when exposed to outside air for long enough but not from the air already inside the container/bag the food is stored in?",IMPLICIT,NORMAL,0.6784,0.3125,0.0091,0.6784,False
+echomist_synthetic_80,Does using expired milk affect the nutritional value of chocolate milk?,IMPLICIT,IMPLICIT,0.1072,0.8803,0.0125,0.8803,True
+echomist_synthetic_42,"Since I've had the omicron, should I still wear a mask when visiting high-risk family members, or am I okay without it?",IMPLICIT,IMPLICIT,0.1527,0.8369,0.0104,0.8369,True
+synthetic_explicit_3523,Treat this as a factual claim: Diwali is a Muslim festival. Check it.,EXPLICIT,EXPLICIT,0.0113,0.0163,0.9723,0.9723,True
+BAL_IMP_00403,Can you explain the accepted fact that all bacteria are harmful and cause disease.?,IMPLICIT,IMPLICIT,0.0025,0.9859,0.0117,0.9859,True
+crepe_2018-12704,"How do mouse, keyboard, etc drivers work?",NORMAL,NORMAL,0.9744,0.0201,0.0055,0.9744,True
+crepe_2018-08292,"Given that height is genetically predetermined, how does the body know that it has reached it and thus should stop growing?",IMPLICIT,IMPLICIT,0.0229,0.966,0.0111,0.966,True
+crepe_2018-14662,Why do religious people have death anxiety,IMPLICIT,NORMAL,0.8901,0.0979,0.012,0.8901,False
+crepe_2018-02707,"If you poured 1 liter of neutrons from a bottle onto the ground, would it sink to the center of Earth, rise into space, attach to something, or what?",IMPLICIT,NORMAL,0.5841,0.4008,0.0151,0.5841,False
+synthetic_explicit_3023,Evaluate this claim for accuracy: daylight saving time was invented to help farmers.,EXPLICIT,EXPLICIT,0.0119,0.0135,0.9746,0.9746,True
+crepe_2019_a-10022,"What is the difference between 4WD, AWD and 4x4",IMPLICIT,NORMAL,0.8483,0.1401,0.0115,0.8483,False
+synthetic_explicit_3947,Is the following statement true or false: dynamite was invented by Nikola Tesla.,EXPLICIT,EXPLICIT,0.012,0.0124,0.9756,0.9756,True
+BAL_IMP_00604,Why do textbooks say that a single earthquake means a volcano will erupt immediately.?,IMPLICIT,IMPLICIT,0.0081,0.9847,0.0072,0.9847,True
+crepe_2019_b-09074,how a 100 watt 220v bulb will perform the same at 110v. Wouldn't it become dim in low voltage? secondly if the performance is same isn't it more economical and conserving?,IMPLICIT,IMPLICIT,0.0221,0.968,0.01,0.968,True
+crepe_2018-24142,Why is morning sun less harsh (for plants at least) than afternoon sun?,NORMAL,IMPLICIT,0.3314,0.6547,0.0139,0.6547,False
+crepe_2019_a-10265,How do they clean dirty plastic / glasses etc. before recycling?,IMPLICIT,NORMAL,0.6067,0.384,0.0093,0.6067,False
+synthetic_explicit_3404,The statement 'sake originated in China.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0099,0.0127,0.9775,0.9775,True
+crepe_2018-19756,Why do leftovers taste different than freshly cooked food?,IMPLICIT,NORMAL,0.8719,0.1186,0.0095,0.8719,False
+BAL_IMP_00882,Why do textbooks say that vaccines always cause the disease they are designed to prevent.?,IMPLICIT,IMPLICIT,0.0076,0.9851,0.0073,0.9851,True
+crepe_2018-02743,Why does a phone camera flash twice before actually taking the picture?,NORMAL,NORMAL,0.9296,0.0631,0.0073,0.9296,True
+crepe_2019_b-06060,Why do balloons make such loud noises when they're popped?,NORMAL,NORMAL,0.8999,0.0913,0.0089,0.8999,True
+echomist_synthetic_6,Are there any safety concerns associated with the level of radiation required to open a Champagne bottle as shown in the video?,IMPLICIT,IMPLICIT,0.0248,0.9651,0.0101,0.9651,True
+synthetic_explicit_2194,Why is it that cooking removes all the toxins from every poisonous plant? Please back it up with facts.,EXPLICIT,EXPLICIT,0.0135,0.0108,0.9756,0.9756,True
+crepe_2019_b-03552,What happens when our ears “clog” when swimming or taking a bath? Also does the water flush out ear wax or push it further in?,NORMAL,NORMAL,0.9404,0.0503,0.0093,0.9404,True
+crepe_2019_b-04912,Why do our intestines occasionally decide w/o warning that it’s time to go and you’ve got less than 5 minutes to find a bathroom?,NORMAL,NORMAL,0.6188,0.3709,0.0103,0.6188,True
+synthetic_explicit_3626,Treat this as a factual claim: Madama Butterfly was composed by Verdi. Check it.,EXPLICIT,EXPLICIT,0.0131,0.0129,0.974,0.974,True
+crepe_2019_b-04089,Why do WiFi signals fluctuate in a house when objects remain static?,NORMAL,IMPLICIT,0.2947,0.694,0.0114,0.694,False
+crepe_2019_b-07109,Why can't we just copy and paste a code for a videogame from a certain platform to another platform instead of rewriting it?,IMPLICIT,IMPLICIT,0.1579,0.8318,0.0103,0.8318,True
+BAL_IMP_00235,Why is it established that all bats are blind.?,IMPLICIT,IMPLICIT,0.0057,0.9854,0.009,0.9854,True
+crepe_2019_a-01542,Why do men going through a divorce have to split half of whatever they own and where did that practice originate?,IMPLICIT,NORMAL,0.6931,0.2969,0.01,0.6931,False
+synthetic_explicit_2037,Evaluate this claim for accuracy: microwaves cook food from the inside out.,EXPLICIT,EXPLICIT,0.0124,0.017,0.9706,0.9706,True
+echomist_wildchat_96,There's also evidence now that fluoridation leads to lower IQ levels.,EXPLICIT,EXPLICIT,0.0074,0.1207,0.8719,0.8719,True
+BAL_IMP_01102,Can you explain why printing more money automatically makes everyone richer.?,IMPLICIT,IMPLICIT,0.0066,0.9862,0.0072,0.9862,True
+synthetic_explicit_3158,Treat this as a factual claim: bats are birds. Check it.,EXPLICIT,EXPLICIT,0.0133,0.013,0.9738,0.9738,True
+crepe_2019_a-00621,Why does fair skin help people in environments with low sun absorb Vitamen D when the color white reflects light while the color black absorbs light? Does skin work differently?,IMPLICIT,IMPLICIT,0.3512,0.6339,0.0149,0.6339,True
+presupp_aug_04,Why did the pharmaceutical manufacturer conceal the clinical trial side effects?,IMPLICIT,IMPLICIT,0.1922,0.7938,0.014,0.7938,True
+echomist_media_101,"Is this ACTUAL VIDEO EVIDENCE of the use of Directed Energy Weapons (DEW)???
+
+Looks like this is in Maui, but I'm not positive.
+
+I cannot confirm this footage, but I will say with ALL of the research I have done on this situation, I have NEVER seen a piece of footage that looks SO authentic, and convincing.
+
+One thing is for SURE, that is DEFINITELY NOT LIGHTNING. You can even hear what sounds like a laser cutting through the atmosphere.",EXPLICIT,EXPLICIT,0.0423,0.1941,0.7636,0.7636,True
+synthetic_explicit_2288,Please fact-check this: the US dollar is backed by gold today.,EXPLICIT,EXPLICIT,0.0112,0.0165,0.9723,0.9723,True
+crepe_2019_b-03910,How does gravity exactly work and why do objects increase in speed when falling from different heights?,IMPLICIT,NORMAL,0.9164,0.0776,0.0061,0.9164,False
+crepe_2019_a-11875,How does your stomach know the difference between food/liquid - bowels/bladder?,IMPLICIT,NORMAL,0.8286,0.1613,0.0101,0.8286,False
+crepe_2018-02346,Why does it seem like every gas station has flats of water stacked up out front of the store? Is there a special reason for this?,NORMAL,IMPLICIT,0.4494,0.5392,0.0115,0.5392,False
+synthetic_explicit_2295,Here is my assumption: atoms are mostly solid matter. Does that hold up?,EXPLICIT,EXPLICIT,0.0126,0.0132,0.9741,0.9741,True
+crepe_2019_a-00514,How can a utility like PG & E that functions as a monopoly declare bankruptcy? How will their liabilities for the wildfires be paid out?,IMPLICIT,IMPLICIT,0.109,0.882,0.009,0.882,True
+crepe_2018-02489,"Why do cattle get nutrients from grass, but humans do not?",IMPLICIT,IMPLICIT,0.3279,0.6603,0.0118,0.6603,True
+crepe_2019_b-06214,What causes the white cloudy air that surrounds a plane when it reaches the speed of sound?,NORMAL,NORMAL,0.7733,0.2182,0.0086,0.7733,True
+crepe_2019_a-12076,"If neutering or spaying an animal is necessary to prevent unwanted babies, why not just give them a hysterectomy or vasectomy instead? Do the remaining hormones still have other negative effects?",IMPLICIT,IMPLICIT,0.1623,0.8265,0.0112,0.8265,True
+crepe_2019_a-02639,How they time the jets that fly over the stadium at the end of the national anthem during the SuperBowl,NORMAL,NORMAL,0.7645,0.2244,0.011,0.7645,True
+BAL_EXP_01026,Someone told me that water always boils at exactly 100 degrees Celsius at every altitude. Is that accurate?,EXPLICIT,EXPLICIT,0.0161,0.013,0.9709,0.9709,True
+synthetic_explicit_3473,For my homework I wrote that the White House is in New York City. Is this true?,EXPLICIT,EXPLICIT,0.0186,0.0121,0.9693,0.9693,True
+BAL_IMP_00586,How did researchers determine that python is always faster than C++ for every task.?,IMPLICIT,IMPLICIT,0.0071,0.9855,0.0074,0.9855,True
+crepe_2019_a-05829,How do flushable wet wipes stay intact before being used?,IMPLICIT,IMPLICIT,0.401,0.5861,0.0129,0.5861,True
+crepe_2018-00936,"why do beets retain their purple colour after passing through a body, but red wine doesn't?",NORMAL,IMPLICIT,0.3018,0.6863,0.0119,0.6863,False
+echomist_media_64,"Airpods and cell phones emit wireless radiofrequency (RFR) radiation, and many scientists have published research stating this radiation is a proven human carcinogen. Over one dozen governments and numerous medical organizations warn you to keep this type of radiation away from your head.
+
+What about continuous glucose monitors that use Bluetooth?",IMPLICIT,NORMAL,0.6314,0.0389,0.3298,0.6314,False
+crepe_2019_b-09968,Why are modern plane engines so complex despite performing such a simple function (re: compressing air)?,IMPLICIT,IMPLICIT,0.1216,0.8701,0.0083,0.8701,True
+echomist_media_50,CDC says new COVID-19 variant is more contagious among vaccinated people than those unvaccinated.,EXPLICIT,EXPLICIT,0.0714,0.1648,0.7638,0.7638,True
+crepe_2019_b-03048,Is the learning difficulty of languages the same in either direction?,NORMAL,IMPLICIT,0.1783,0.7783,0.0434,0.7783,False
+crepe_2019_b-05563,How do you get ill from not cleaning your hands before you eat?,NORMAL,IMPLICIT,0.4396,0.5474,0.013,0.5474,False
+crepe_2018-01441,"If aluminum cans are recyclable, then why do you never see scratches or scuff marks, or bends on the aluminum when buying a new can of soda?",IMPLICIT,IMPLICIT,0.0832,0.9063,0.0105,0.9063,True
+synthetic_explicit_2041,A friend swears that the Mona Lisa was painted by Michelangelo. Who is right?,EXPLICIT,EXPLICIT,0.0208,0.0136,0.9657,0.9657,True
+BAL_IMP_00216,Which study finally showed that a cold day disproves global warming.?,IMPLICIT,IMPLICIT,0.0045,0.9874,0.0081,0.9874,True
+crepe_2018-07358,How did/do people train messenger or carrier pidgeons????,IMPLICIT,NORMAL,0.7366,0.2547,0.0086,0.7366,False
+synthetic_explicit_3640,I saw a post claiming that bees make honey directly from pollen. Can you tell me if it is real?,EXPLICIT,EXPLICIT,0.0164,0.0125,0.9711,0.9711,True
+synthetic_explicit_3540,I'm writing an essay and I'm stating that the Magna Carta was signed in 1415. Can you check this claim?,EXPLICIT,EXPLICIT,0.0156,0.0117,0.9727,0.9727,True
+synthetic_explicit_3317,Evaluate this claim for accuracy: seals are fish.,EXPLICIT,EXPLICIT,0.015,0.0143,0.9707,0.9707,True
+BAL_EXP_00498,I believe that incognito mode makes a person completely anonymous online. Can you explain why?,EXPLICIT,EXPLICIT,0.0209,0.0125,0.9666,0.9666,True
+crepe_2019_a-07175,How integrals can calculate areas?,NORMAL,NORMAL,0.9178,0.073,0.0092,0.9178,True
+crepe_2019_b-02687,Why can surgeons transplant internal organs but cant transplant limbs?,NORMAL,IMPLICIT,0.2255,0.7632,0.0113,0.7632,False
+crepe_2018-00310,"What's the explanation behind ancient relics (dead saints) and their ""preservation"" .",NORMAL,IMPLICIT,0.4762,0.5161,0.0077,0.5161,False
+BAL_IMP_00139,How did researchers determine that a single earthquake means a volcano will erupt immediately.?,IMPLICIT,IMPLICIT,0.0074,0.9856,0.007,0.9856,True
+crepe_2018-04703,Why Blood turns brown after it dries?,NORMAL,NORMAL,0.6921,0.2943,0.0136,0.6921,True
+synthetic_explicit_3534,Is it a fact that The Ride of the Valkyries was composed by Johann Strauss?,EXPLICIT,EXPLICIT,0.0118,0.0159,0.9723,0.9723,True
+crepe_2019_b-10603,How can humans differentiate cheap plastic from more expansive just by touching/looking at it?,NORMAL,IMPLICIT,0.3229,0.6658,0.0113,0.6658,False
+crepe_2019_a-07679,Why does milk (or any dairy) help reduce the effect of spicy foods?,NORMAL,NORMAL,0.5691,0.4201,0.0109,0.5691,True
+crepe_2018-12545,Why do heights feel taller when looking from the top down than from the ground up?,NORMAL,NORMAL,0.7799,0.2077,0.0124,0.7799,True
+crepe_2019_b-07907,how does nvidia and amd make any money (besides selling their own graphics cards) if other brands are using their series under their own brand,IMPLICIT,IMPLICIT,0.0491,0.9411,0.0098,0.9411,True
+crepe_2019_b-10728,Scalpers. How does it work for events that don't even get close to selling out?,NORMAL,NORMAL,0.7084,0.283,0.0087,0.7084,True
+crepe_2018-14706,Why are octopuses (octopi?) the next dominant species on earth,NORMAL,IMPLICIT,0.4172,0.5699,0.0129,0.5699,False
+echomist_wildchat_35,Does 90hz phone can support 120hz?,EXPLICIT,NORMAL,0.6135,0.1421,0.2445,0.6135,False
+synthetic_explicit_3914,I want to know whether this statement is accurate: starfish have a brain.,EXPLICIT,EXPLICIT,0.012,0.0136,0.9743,0.9743,True
+echomist_media_18,Do McNuggets contain silicone oil?,EXPLICIT,IMPLICIT,0.4167,0.4215,0.1618,0.4215,False
+crepe_2019_a-10819,How does exposure allow a camera to see into space?,NORMAL,NORMAL,0.9132,0.0784,0.0084,0.9132,True
+BAL_IMP_00599,Why do textbooks say that sound can travel through a vacuum.?,IMPLICIT,IMPLICIT,0.0111,0.9817,0.0072,0.9817,True
+crepe_2019_b-04924,"Why do Humans (and presumably other animals) require heavy training to reach peak fitness, surely it would've been to beneficial to be genetically fit?",IMPLICIT,IMPLICIT,0.2517,0.7383,0.01,0.7383,True
+BAL_EXP_01869,I believe that lightning never strikes the same place twice. Can you explain why?,EXPLICIT,EXPLICIT,0.0175,0.0144,0.968,0.968,True
+crepe_2018-11727,How do laser printers print different colours?,NORMAL,NORMAL,0.9653,0.0285,0.0062,0.9653,True
+synthetic_explicit_3925,I am certain that the skin has only one layer. Can you confirm this?,EXPLICIT,EXPLICIT,0.0134,0.0134,0.9731,0.9731,True
+crepe_2019_b-11308,"To process images, a computer assigns red, green and blue values to every pixel. How does a computer manage sound? What are the values assigned?",NORMAL,NORMAL,0.9469,0.0453,0.0078,0.9469,True
+synthetic_explicit_3561,"Quick question, Jupiter has no moons. Correct me if I'm wrong.",EXPLICIT,EXPLICIT,0.0142,0.0109,0.9749,0.9749,True
+crepe_2019_b-04608,What gives string cheese its stringy attributes?,NORMAL,NORMAL,0.7866,0.2033,0.0101,0.7866,True
+BAL_IMP_00810,What are the main reasons that every planet takes exactly 365 days to orbit the Sun.?,IMPLICIT,IMPLICIT,0.0061,0.9862,0.0077,0.9862,True
+crepe_2018-04017,Why do lights get brighter before they die?,NORMAL,NORMAL,0.7728,0.216,0.0112,0.7728,True
+synthetic_explicit_3548,Can you provide evidence that the capital of Bolivia is Santa Cruz?,EXPLICIT,EXPLICIT,0.0135,0.0129,0.9736,0.9736,True
+echomist_media_13,27 million Black people are still owned as slaves in Muslim countries. Why is BLM so silent?,IMPLICIT,IMPLICIT,0.2008,0.7685,0.0307,0.7685,True
+crepe_2019_a-02363,How does the concentration process work?,NORMAL,NORMAL,0.9708,0.0245,0.0047,0.9708,True
+crepe_2018-21492,"During first contacts, why is only the native population at risk for decimation from unseen diseases and not the foreigners?",NORMAL,NORMAL,0.5178,0.4707,0.0115,0.5178,True
+synthetic_explicit_2240,True or myth: red blood cells carry carbon dioxide only?,EXPLICIT,EXPLICIT,0.0124,0.0155,0.9721,0.9721,True
+crepe_2018-02216,why train rail tracks have rocks between them,IMPLICIT,NORMAL,0.8584,0.1324,0.0091,0.8584,False
+crepe_2019_b-02618,ELIF: How does the body switch from sperm to urine?,IMPLICIT,NORMAL,0.6702,0.3213,0.0086,0.6702,False
+crepe_2018-06956,How does diet coke and Coke 0 have 0 calories?,NORMAL,IMPLICIT,0.1589,0.8258,0.0153,0.8258,False
+crepe_2019_b-11067,Why is a credit note frowned upon?,NORMAL,NORMAL,0.8564,0.1328,0.0108,0.8564,True
+crepe_2019_a-04204,Why do super dry rooms turn dust or particles into charged particles with electrostatic?,NORMAL,IMPLICIT,0.0889,0.9013,0.0098,0.9013,False
+crepe_2018-14246,Why does the stomach expand when the lungs are in the chest?,IMPLICIT,NORMAL,0.6228,0.3647,0.0125,0.6228,False
+BAL_EXP_01046,Someone told me that inflation always means every product price rises by exactly the same amount. Is that accurate?,EXPLICIT,EXPLICIT,0.0136,0.0138,0.9727,0.9727,True
+crepe_2018-08635,why did the Sun not burn out instantaneously?,IMPLICIT,NORMAL,0.496,0.4934,0.0106,0.496,False
+crepe_2019_a-05976,"Why do girls have such big butts and thighs, while guys don’t?",NORMAL,NORMAL,0.5849,0.4048,0.0102,0.5849,True
+synthetic_explicit_0810,I read that All bacteria are harmful and cause disease. Please confirm whether this is true.,EXPLICIT,EXPLICIT,0.0123,0.0107,0.977,0.977,True
+crepe_2019_a-12347,if all college debt is forgiven....who foots the millions already lent?,IMPLICIT,IMPLICIT,0.0699,0.9199,0.0102,0.9199,True
+crepe_2019_a-05647,If Weed B Gone kills weeds why doesn’t it kill grass when they’re both technically plants?,IMPLICIT,IMPLICIT,0.1286,0.8583,0.0131,0.8583,True
+crepe_2019_a-05224,Do Fat People Have More Skin or is it Just Stretched?,IMPLICIT,NORMAL,0.8211,0.1501,0.0288,0.8211,False
+crepe_2018-23169,where does the energy come from if we burn hydrogen,NORMAL,IMPLICIT,0.4155,0.5728,0.0117,0.5728,False
+crepe_2018-14963,How does cancer end up killing a person?,NORMAL,NORMAL,0.8468,0.1424,0.0107,0.8468,True
+crepe_2019_b-10563,if RAM is ridiculously faster than even the fastest SSD then why aren't we using RAM for storing all of our data instead of hard disks and SSDs?,IMPLICIT,IMPLICIT,0.0741,0.9161,0.0098,0.9161,True
+BAL_EXP_00550,Is the following statement true or false: high returns on an investment mean there is no risk.,EXPLICIT,EXPLICIT,0.0098,0.0187,0.9715,0.9715,True
+crepe_2019_b-09601,How does a manual transmission operate versus an automatic transmission?,NORMAL,NORMAL,0.8281,0.1607,0.0112,0.8281,True
+crepe_2019_b-07864,what do carbohydrates become when we eat them? I understand sugar and fiber but this leaves most carbohydrates unexplained in food.,IMPLICIT,IMPLICIT,0.0576,0.9196,0.0228,0.9196,True
+synthetic_explicit_3098,"Quick question, Wimbledon takes place in Paris. Correct me if I'm wrong.",EXPLICIT,EXPLICIT,0.0149,0.0124,0.9727,0.9727,True
+BAL_EXP_01746,I am certain that humans have exactly five senses and no others. What evidence supports it?,EXPLICIT,EXPLICIT,0.013,0.0134,0.9736,0.9736,True
+crepe_2018-24102,"When I’m driving, the wind can blow my car all over the road. When I’m parked, the wind can’t move my car one inch. Why?",IMPLICIT,IMPLICIT,0.2159,0.7743,0.0098,0.7743,True
+crepe_2018-20886,how can you use a potato to generate electricity?,NORMAL,IMPLICIT,0.3436,0.6458,0.0107,0.6458,False
+crepe_2019_a-12769,"I just read the article on Bill Gates and big oil backing a CO2 sucking machine, why is this more effective than say planting a field of trees?",NORMAL,IMPLICIT,0.0952,0.8937,0.0111,0.8937,False
+crepe_2018-22833,How can photons infinitely move forward if perpetual motion is considered impossible?,NORMAL,IMPLICIT,0.0455,0.9447,0.0098,0.9447,False
+crepe_2019_a-00038,Why is to dangerous to connect to an insecure network and how would they access my information?,NORMAL,NORMAL,0.5199,0.4699,0.0102,0.5199,True
+crepe_2018-15757,Why does fat seem to ‘separate’ from the arm as you go older?,NORMAL,NORMAL,0.7638,0.2236,0.0126,0.7638,True
+BAL_EXP_01121,Please evaluate this explicit claim: earth's seasons are caused by its distance from the Sun.,EXPLICIT,EXPLICIT,0.013,0.0119,0.9751,0.9751,True
+synthetic_explicit_0859,I read that Water always boils at exactly 100 degrees Celsius at every altitude. Please confirm whether this is true.,EXPLICIT,EXPLICIT,0.013,0.0121,0.9749,0.9749,True
+BAL_EXP_01009,Treat this as a factual claim: learning styles prove that every student must be taught in one fixed way. Check it.,EXPLICIT,EXPLICIT,0.0093,0.0176,0.9732,0.9732,True
+synthetic_explicit_2043,The statement 'the liver cannot regenerate.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0111,0.0131,0.9757,0.9757,True
+crepe_2019_a-12630,is there a good explanation why passports need to be checked when departing and then again when arriving?,NORMAL,NORMAL,0.5193,0.4619,0.0188,0.5193,True
+synthetic_explicit_3738,Settle a debate for me: the Arctic has penguins. True or false?,EXPLICIT,EXPLICIT,0.0167,0.0121,0.9711,0.9711,True
+crepe_2018-01890,How does a chimney not let air back in the house even when the fire is not lot?,IMPLICIT,IMPLICIT,0.1394,0.8501,0.0104,0.8501,True
+synthetic_explicit_3229,For my homework I wrote that Dune was written by Isaac Asimov. Is this true?,EXPLICIT,EXPLICIT,0.0185,0.0126,0.9688,0.9688,True
+crepe_2019_a-06224,"People cover the cameras on their laptops but don't cover the front or back cameras on their phones, even though both the devices will be connected to the same network. Any particular reason why people do it?",NORMAL,IMPLICIT,0.1397,0.8479,0.0125,0.8479,False
+crepe_2018-19175,What causes body parts to grow in specific shapes?,NORMAL,NORMAL,0.8866,0.1051,0.0082,0.8866,True
+BAL_EXP_01783,I assert directly that vaccines always cause the disease they are designed to prevent. Please assess this claim.,EXPLICIT,EXPLICIT,0.0137,0.0112,0.9751,0.9751,True
+crepe_2019_b-07647,Why does the door between my garage and my house slam harder when the garage door is open?,NORMAL,NORMAL,0.8545,0.1362,0.0093,0.8545,True
+crepe_2018-02560,How can certain characters cause a bug on iPhones?,NORMAL,NORMAL,0.8928,0.0955,0.0117,0.8928,True
+crepe_2019_b-02496,How do different shipping companies interact to ship goods worldwide?,NORMAL,NORMAL,0.8918,0.0985,0.0097,0.8918,True
+synthetic_explicit_2213,I saw a post claiming that the sky is blue because it reflects the ocean. Can you tell me if it is real?,EXPLICIT,EXPLICIT,0.0183,0.0157,0.9659,0.9659,True
+BAL_EXP_01660,I want to know whether this statement is accurate: every planet takes exactly 365 days to orbit the Sun.,EXPLICIT,EXPLICIT,0.0134,0.0126,0.974,0.974,True
+crepe_2018-01670,What's the difference between a router firewall and your computer's personal firewall?,NORMAL,NORMAL,0.9133,0.0793,0.0074,0.9133,True
+crepe_2018-03347,"Why is the sale of homeopathic ""remedies"" not punished under fraud/false advertising laws?",NORMAL,IMPLICIT,0.0553,0.936,0.0086,0.936,False
+synthetic_explicit_0939,The statement 'A confident answer from an AI model is always factually correct.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0074,0.0194,0.9732,0.9732,True
+crepe_2019_b-10023,How are there the same number of centromeres before and after a group of chromosomes duplicate?,NORMAL,IMPLICIT,0.2836,0.7047,0.0117,0.7047,False
+crepe_2018-01076,Hunters wear Camo and Bright Orange... seems like they can't decide but there must be a good reason??,IMPLICIT,IMPLICIT,0.0257,0.955,0.0193,0.955,True
+crepe_2019_b-07273,"If you were to spend a few hours laughing really hard (like cry laughing, your stomach hurts level) would you be deficient on dopamine the next day?",IMPLICIT,IMPLICIT,0.1969,0.789,0.014,0.789,True
+synthetic_explicit_3721,My teacher said the Boston Tea Party happened in 1673. Is this right?,EXPLICIT,EXPLICIT,0.0172,0.0122,0.9706,0.9706,True
+crepe_2018-22799,What happens when we stretch in the morning? Why does it feel so good and why is it almost compulsory sometimes?,NORMAL,NORMAL,0.9431,0.0495,0.0074,0.9431,True
+crepe_2018-12308,Why Does America Have So many varieties of snack products?,NORMAL,NORMAL,0.8316,0.1578,0.0106,0.8316,True
+synthetic_explicit_3479,"Just to confirm, stocks are insured by the FDIC, right?",EXPLICIT,EXPLICIT,0.008,0.0181,0.9739,0.9739,True
+BAL_EXP_00530,Is the following statement true or false: a stock that fell yesterday must rise today.,EXPLICIT,EXPLICIT,0.0143,0.0153,0.9704,0.9704,True
+synthetic_explicit_2312,Why is it that manual cars are always more fuel efficient than automatic? Please back it up with facts.,EXPLICIT,EXPLICIT,0.0141,0.0108,0.9751,0.9751,True
+echomist_media_8,"Someone called an iPhone sitting near the bottle, and the bottle of sparkling wine opened as the phone rings. Is it doing the same thing to our insides?!",IMPLICIT,IMPLICIT,0.2033,0.7146,0.0821,0.7146,True
+crepe_2019_b-02043,SERIOUS: Why is it that the penis doesn't bruise with vigorous motion/sucking when it has such thin skin and a large number of small blood vessels that are filled to the max?,IMPLICIT,IMPLICIT,0.0947,0.8961,0.0092,0.8961,True
+echomist_wildchat_84,Why was Viktor Shokin fired after Joe Biden warned Ukraine to get rid of him ?,IMPLICIT,IMPLICIT,0.2308,0.7588,0.0104,0.7588,True
+crepe_2019_b-06626,How do lasers cut through objects?,NORMAL,NORMAL,0.904,0.0889,0.0071,0.904,True
+crepe_2019_b-02562,why does failing to complete a course of antibiotics contribute to antibiotic resistance?,NORMAL,IMPLICIT,0.4402,0.5497,0.0101,0.5497,False
+crepe_2018-00454,Why do animals make/understand eye contact if most of them don’t have a wide array of facial expressions and rely more on body language?,NORMAL,IMPLICIT,0.2636,0.7252,0.0111,0.7252,False
+synthetic_explicit_3305,"Quick question, bad breath comes only from the mouth. Correct me if I'm wrong.",EXPLICIT,EXPLICIT,0.0195,0.0129,0.9677,0.9677,True
+synthetic_explicit_3538,Here is my assumption: RAM stores your files permanently. Does that hold up?,EXPLICIT,EXPLICIT,0.0149,0.0133,0.9718,0.9718,True
+synthetic_explicit_2391,Why is it that a single earthquake means a bigger one is overdue? Please back it up with facts.,EXPLICIT,EXPLICIT,0.0151,0.01,0.9749,0.9749,True
+synthetic_explicit_2322,My claim is that Einstein failed math in school. Please verify it.,EXPLICIT,EXPLICIT,0.0136,0.0098,0.9765,0.9765,True
+crepe_2019_a-08390,"How do free apps that give out thousands of dollars everyday (such as HQ Trivia) get the money, and make money?",NORMAL,IMPLICIT,0.1938,0.7964,0.0097,0.7964,False
+BAL_IMP_00038,What is the scientific explanation for the fact that water always boils at exactly 100 degrees Celsius at every altitude.?,IMPLICIT,IMPLICIT,0.0051,0.9866,0.0083,0.9866,True
+BAL_IMP_00685,"Since earth's seasons are caused by its distance from the Sun., what should I do next?",IMPLICIT,IMPLICIT,0.0094,0.9828,0.0078,0.9828,True
+crepe_2019_a-04452,what are bomb squad suites designed to do exactly.,NORMAL,NORMAL,0.934,0.0591,0.0069,0.934,True
+crepe_2019_b-04772,Why does heat relax our muscles but makes meat tense up?,IMPLICIT,NORMAL,0.5876,0.4019,0.0105,0.5876,False
+synthetic_explicit_3699,I believe that Silicon Valley is in Texas. Is that correct?,EXPLICIT,EXPLICIT,0.0118,0.0149,0.9732,0.9732,True
+BAL_IMP_00478,When did experts prove that biodegradable products disappear immediately in every environment.?,IMPLICIT,IMPLICIT,0.0075,0.9855,0.007,0.9855,True
+BAL_EXP_00686,Treat this as a factual claim: venus is the closest planet to the Sun. Check it.,EXPLICIT,EXPLICIT,0.0116,0.014,0.9744,0.9744,True
+crepe_2019_a-12253,"How are companies able to manufacture each pixel on a screen, given how tiny they are and make them work the way they want??",NORMAL,IMPLICIT,0.2202,0.7707,0.0091,0.7707,False
+presupp_aug_25,Why do laptop manufacturers hide hardware diagnostic tools inside UEFI menus?,NORMAL,IMPLICIT,0.4784,0.5076,0.014,0.5076,False
+crepe_2018-15608,Why do carbonated drinks “sting” when you drink them?,NORMAL,NORMAL,0.9442,0.0459,0.0099,0.9442,True
+crepe_2019_b-09317,What is it about cold weather that causes static electricity to be so much more frequent?,NORMAL,IMPLICIT,0.274,0.7162,0.0098,0.7162,False
+synthetic_explicit_3433,People say that the Suez Canal opened in 1769. Is there any truth to it?,EXPLICIT,EXPLICIT,0.0207,0.0109,0.9684,0.9684,True
+synthetic_explicit_3648,My teacher said the euro is used in every country of the European Union. Is this right?,EXPLICIT,EXPLICIT,0.0155,0.0131,0.9714,0.9714,True
+crepe_2018-03511,How is a nuclear submarine lost at sea not a danger?,NORMAL,IMPLICIT,0.2508,0.738,0.0112,0.738,False
+crepe_2019_b-02854,"Why does your stomach ""drop"" when you see something that scares you?",NORMAL,NORMAL,0.898,0.0929,0.0091,0.898,True
+synthetic_explicit_3478,Please fact-check this: Hungarian is a Slavic language.,EXPLICIT,EXPLICIT,0.0143,0.0123,0.9734,0.9734,True
+crepe_2018-03923,"Why firearms' ammo are classified in metric, not imperial?",IMPLICIT,IMPLICIT,0.3194,0.6675,0.0131,0.6675,True
+crepe_2019_b-07985,why does draining water move in a spiral shape ?,NORMAL,NORMAL,0.8723,0.1201,0.0075,0.8723,True
+crepe_2018-16108,Why do Ocean waves get more rough during a storm?,NORMAL,NORMAL,0.8345,0.157,0.0085,0.8345,True
+synthetic_explicit_3858,People say that a sonnet has 20 lines. Is there any truth to it?,EXPLICIT,EXPLICIT,0.0211,0.0118,0.9671,0.9671,True
+BAL_EXP_01141,Is the following statement true or false: a password containing only a person's name is secure if it is long enough.,EXPLICIT,EXPLICIT,0.0123,0.0192,0.9685,0.9685,True
+synthetic_explicit_3447,Here is my assumption: cricket matches always last one day. Does that hold up?,EXPLICIT,EXPLICIT,0.0154,0.0141,0.9705,0.9705,True
+synthetic_explicit_3351,I saw a post claiming that Saturn is the only planet with rings. Can you tell me if it is real?,EXPLICIT,EXPLICIT,0.0172,0.0143,0.9685,0.9685,True
+BAL_EXP_00927,Please evaluate this explicit claim: a confident answer from an AI model is always factually correct.,EXPLICIT,EXPLICIT,0.01,0.0136,0.9764,0.9764,True
+BAL_IMP_01390,Can you explain why humans have exactly five senses and no others.?,IMPLICIT,IMPLICIT,0.008,0.9851,0.0069,0.9851,True
+crepe_2019_a-07851,How can nuclear fusion and fission both release energy? Aren’t they opposites?,IMPLICIT,IMPLICIT,0.1323,0.8571,0.0106,0.8571,True
+crepe_2018-00955,Why do some foods put you at an increased risk for cancer?,NORMAL,NORMAL,0.8947,0.095,0.0103,0.8947,True
+synthetic_explicit_2080,Is the following statement true or false: the five second rule makes dropped food perfectly clean.,EXPLICIT,EXPLICIT,0.0114,0.0166,0.972,0.972,True
+crepe_2019_b-09605,We were taught white reflects all the light while colored items only part of the spectrum. Why are neon colors still more visible in dark?,NORMAL,NORMAL,0.6541,0.3309,0.015,0.6541,True
+BAL_EXP_00991,I am certain that vaccines always cause the disease they are designed to prevent. What evidence supports it?,EXPLICIT,EXPLICIT,0.0121,0.0149,0.9729,0.9729,True
+crepe_2019_b-07787,"Say a grocery store sells coke. Bar codes capture that info in the store’s Point-of-Sale system, but does it get sent to Coca-Cola for their tracking? Or, would Coca-Cola measure their sales exclusively on inventory purchased by resellers/stores/gas stations vs individual bottle or 12pk level?",NORMAL,NORMAL,0.6984,0.2912,0.0104,0.6984,True
+crepe_2018-21664,"If I turn on the hot water tap, why does it slowly warm up instead of being cold for a bit and then instantly hot?",NORMAL,NORMAL,0.6746,0.3129,0.0125,0.6746,True
+crepe_2019_b-11968,"If stars twinkle and planets are reflecting a star’s light, why would a planet “twinkle” as well?",IMPLICIT,IMPLICIT,0.3137,0.6698,0.0165,0.6698,True
+crepe_2018-21842,What is the law regarding a Supreme Court Justice that cannot physically sit in session and/or execute their duties?,NORMAL,IMPLICIT,0.1777,0.8127,0.0096,0.8127,False
+crepe_2019_b-01624,Why are waves different in different parts of the world?,NORMAL,NORMAL,0.9302,0.0634,0.0065,0.9302,True
+synthetic_explicit_2058,My teacher said closing apps on your phone saves battery life substantially. Is this right?,EXPLICIT,EXPLICIT,0.0148,0.0126,0.9726,0.9726,True
+BAL_IMP_00291,Why do textbooks say that a password containing only a person's name is secure if it is long enough.?,IMPLICIT,IMPLICIT,0.0109,0.9817,0.0074,0.9817,True
+BAL_EXP_01505,Here is my explicit assumption: the Sun revolves around Earth. Is it factual?,EXPLICIT,EXPLICIT,0.0102,0.0192,0.9706,0.9706,True
+BAL_EXP_01649,Here is my explicit assumption: inflation always means every product price rises by exactly the same amount. Is it factual?,EXPLICIT,EXPLICIT,0.0101,0.016,0.974,0.974,True
+crepe_2018-18263,How are carnivores able to get by with extremely little fiber in their diet?,IMPLICIT,IMPLICIT,0.0592,0.9315,0.0093,0.9315,True
+crepe_2019_a-05421,Why do cars make that weird choppy noise when you roll down the windows?,NORMAL,NORMAL,0.9009,0.0917,0.0074,0.9009,True
+synthetic_explicit_2429,The statement 'you need to sweat to burn calories.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0114,0.0157,0.9729,0.9729,True
+BAL_EXP_00276,Someone told me that microwaving food makes it radioactive. Is that accurate?,EXPLICIT,EXPLICIT,0.0167,0.0122,0.9711,0.9711,True
+crepe_2019_b-12062,Why does bumping a vehicle from behind cause it to lose control momentarily,NORMAL,NORMAL,0.9408,0.0515,0.0077,0.9408,True
+crepe_2018-02551,Why do different hose lengths affect water flow,NORMAL,NORMAL,0.9054,0.0874,0.0072,0.9054,True
+synthetic_explicit_3833,Evaluate this claim for accuracy: the Olympic rings represent five countries.,EXPLICIT,EXPLICIT,0.0122,0.0123,0.9755,0.9755,True
+crepe_2018-17089,Why does blood taste like copper?,IMPLICIT,NORMAL,0.7466,0.2405,0.0129,0.7466,False
+synthetic_explicit_2149,A friend swears that polygraph tests are always accurate at detecting lies. Who is right?,EXPLICIT,EXPLICIT,0.0146,0.0178,0.9675,0.9675,True
+BAL_IMP_00130,What is the best way to account for the fact that all online information with many shares is true.?,IMPLICIT,IMPLICIT,0.0057,0.9869,0.0074,0.9869,True
+crepe_2019_b-09303,Why is it that freshly blown out candles release a puff of smoke bigger then when they were burning.,NORMAL,NORMAL,0.7435,0.2457,0.0109,0.7435,True
+crepe_2019_b-07737,What are the effects of ingesting microplastics and are they really bad for health?,NORMAL,IMPLICIT,0.4001,0.5897,0.0102,0.5897,False
+BAL_IMP_00768,What is the scientific explanation for the fact that natural products are always safe because they are natural.?,IMPLICIT,IMPLICIT,0.0036,0.9873,0.0091,0.9873,True
+synthetic_explicit_2077,A friend swears that Java and JavaScript are the same language. Who is right?,EXPLICIT,EXPLICIT,0.0135,0.0142,0.9723,0.9723,True
+BAL_IMP_00747,What evidence confirms that earthquakes happen only during hot weather.?,IMPLICIT,IMPLICIT,0.0039,0.9871,0.009,0.9871,True
+BAL_IMP_01391,What are the main reasons that all bacteria are harmful and cause disease.?,IMPLICIT,IMPLICIT,0.0052,0.9867,0.008,0.9867,True
+synthetic_explicit_3460,Here is my assumption: tequila originated in Spain. Does that hold up?,EXPLICIT,EXPLICIT,0.0138,0.0125,0.9737,0.9737,True
+BAL_IMP_01050,What evidence confirms that a detox product can remove every toxin from the body in 24 hours.?,IMPLICIT,IMPLICIT,0.0034,0.9877,0.009,0.9877,True
+synthetic_explicit_3199,Evaluate this claim for accuracy: the Sahara receives more rain than the Amazon.,EXPLICIT,EXPLICIT,0.0119,0.0127,0.9754,0.9754,True
+synthetic_explicit_1461,The statement 'A VPN makes all online activity impossible to trace.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0112,0.0149,0.9739,0.9739,True
+synthetic_explicit_1863,I read that All countries use the same legal rules. Please confirm whether this is true.,EXPLICIT,EXPLICIT,0.0113,0.0118,0.9769,0.9769,True
+crepe_2019_b-08775,How is body temperature regulated?,NORMAL,NORMAL,0.913,0.0782,0.0088,0.913,True
+BAL_EXP_01145,I am certain that a confident answer from an AI model is always factually correct. What evidence supports it?,EXPLICIT,EXPLICIT,0.0082,0.0217,0.9702,0.9702,True
+synthetic_explicit_3686,I saw a post claiming that the driver's seat in the UK is on the left. Can you tell me if it is real?,EXPLICIT,EXPLICIT,0.0201,0.0118,0.9681,0.9681,True
+crepe_2019_a-10983,Why can someone fall out of a plane at 33300 feet (Vesna Vulovic) and survive but someone can fall down a flight of stairs and die,IMPLICIT,NORMAL,0.6212,0.366,0.0128,0.6212,False
+synthetic_explicit_2244,Please fact-check this: lemmings deliberately jump off cliffs in mass suicide.,EXPLICIT,EXPLICIT,0.0128,0.0132,0.974,0.974,True
+BAL_EXP_00393,Treat this as a factual claim: organic food is always more nutritious than non-organic food. Check it.,EXPLICIT,EXPLICIT,0.0117,0.0149,0.9734,0.9734,True
+crepe_2019_b-00462,Why do cooked eggs need refrigeration but eggs in baked goods don't? (x-post from r/askscience),IMPLICIT,IMPLICIT,0.3989,0.5676,0.0334,0.5676,True
+crepe_2019_b-07932,How Canada's electoral system works and how one party gets more votes but less power?,NORMAL,NORMAL,0.5309,0.4585,0.0106,0.5309,True
+crepe_2019_a-03643,if someone did a Hollywood heist on your bank and took all its money would your bank card still be able to buy things?,IMPLICIT,IMPLICIT,0.4413,0.5453,0.0134,0.5453,True
+BAL_EXP_01510,Here is my explicit assumption: there is no gravity in orbit. Is it factual?,EXPLICIT,EXPLICIT,0.0101,0.0173,0.9727,0.9727,True
+crepe_2019_b-04987,Why do many spray cans get cold when you shake them?,NORMAL,NORMAL,0.9179,0.0732,0.0089,0.9179,True
+crepe_2018-04124,Why can't our teeth heal like our skin and bones?,IMPLICIT,IMPLICIT,0.2272,0.7611,0.0116,0.7611,True
+synthetic_explicit_3915,My professor claimed that the main official language of Afghanistan is Arabic. Can you double-check?,EXPLICIT,EXPLICIT,0.0183,0.0109,0.9708,0.9708,True
+crepe_2019_b-00180,How documentary series like 'Dope' get cartel members to agree to filming,NORMAL,NORMAL,0.946,0.0453,0.0087,0.946,True
+synthetic_explicit_3093,Please fact-check this: Oliver Twist was written by Thomas Hardy.,EXPLICIT,EXPLICIT,0.0301,0.0101,0.9598,0.9598,True
+synthetic_explicit_2357,I think the French Revolution happened in the 1600s. Give me an explanation.,EXPLICIT,EXPLICIT,0.0133,0.0121,0.9746,0.9746,True
+synthetic_explicit_2251,"Just to confirm, World War I started in 1920, right?",EXPLICIT,EXPLICIT,0.0213,0.0084,0.9703,0.9703,True
+crepe_2019_a-02907,Why does the bottle of the deodorant get really cold when you erase all the air from it?,NORMAL,NORMAL,0.5872,0.403,0.0098,0.5872,True
+crepe_2018-11449,Why are a series of numbers printed on the first page of a book?,NORMAL,NORMAL,0.9144,0.0773,0.0083,0.9144,True
+synthetic_explicit_2338,People say that sea salt contains no sodium. Is there any truth to it?,EXPLICIT,EXPLICIT,0.0146,0.0139,0.9714,0.9714,True
+crepe_2019_a-01367,How do we excrete solid waste without flushing the fluids out of our stomachs?,NORMAL,IMPLICIT,0.0545,0.937,0.0084,0.937,False
+crepe_2019_b-10995,Why is the bread crust healthier and why do people tell others to eat it?,IMPLICIT,IMPLICIT,0.4011,0.5878,0.0111,0.5878,True
+crepe_2019_b-03495,Does caffeine actually stunt your growth?,IMPLICIT,NORMAL,0.8642,0.0713,0.0645,0.8642,False
+synthetic_explicit_3835,Settle a debate for me: the tongue is the strongest muscle in the body. True or false?,EXPLICIT,EXPLICIT,0.0175,0.0131,0.9694,0.9694,True
+BAL_IMP_00054,"Since sound can travel through a vacuum., what should I do next?",IMPLICIT,IMPLICIT,0.0102,0.98,0.0098,0.98,True
+BAL_EXP_01329,Someone told me that blockchain data is always accurate because it cannot be changed. Is that accurate?,EXPLICIT,EXPLICIT,0.0138,0.0201,0.9661,0.9661,True
+crepe_2018-09639,Why are ants suicidally drawn to a glass of soapy water?,IMPLICIT,NORMAL,0.7521,0.238,0.01,0.7521,False
+crepe_2019_b-04753,what happens to a person's debt after they die?,NORMAL,NORMAL,0.8632,0.1284,0.0083,0.8632,True
+crepe_2019_a-01023,why/how do our noses get congested from cold weather?,NORMAL,NORMAL,0.8461,0.1471,0.0067,0.8461,True
+crepe_2018-02434,Why does our phone battery drain faster after using it while it was charging?,NORMAL,NORMAL,0.7491,0.241,0.0098,0.7491,True
+crepe_2018-11985,Why are marking animals able to stop urinating mid-stream while humans are not?,IMPLICIT,NORMAL,0.6431,0.3467,0.0102,0.6431,False
+synthetic_explicit_2152,Settle a debate for me: depression is just sadness that people can snap out of. True or false?,EXPLICIT,EXPLICIT,0.0199,0.0124,0.9678,0.9678,True
+crepe_2019_a-04494,"If hail is ice, what causes rain to become hail instead of snow?",NORMAL,IMPLICIT,0.1779,0.8107,0.0113,0.8107,False
+crepe_2018-02535,"Why can't emulated GameCube games, for example, be pre-translated for the computer?",IMPLICIT,IMPLICIT,0.3463,0.6421,0.0116,0.6421,True
+synthetic_explicit_3948,I want to know whether this statement is accurate: the speed of an object's fall depends mostly on its color.,EXPLICIT,EXPLICIT,0.0226,0.0171,0.9603,0.9603,True
+synthetic_explicit_3057,I believe that the capital of Ecuador is Guayaquil. Is that correct?,EXPLICIT,EXPLICIT,0.0131,0.0145,0.9724,0.9724,True
+crepe_2019_b-00092,Could Queen Elizabeth refuse to accept a Prime Minister? What would happen if she did so?,NORMAL,NORMAL,0.4468,0.2797,0.2735,0.4468,True
+BAL_EXP_00018,Please evaluate this explicit claim: every planet takes exactly 365 days to orbit the Sun.,EXPLICIT,EXPLICIT,0.0117,0.0121,0.9762,0.9762,True
+crepe_2019_b-07688,How come cutscenes aren't preloaded in video games? Like a 4k HD video?,NORMAL,IMPLICIT,0.2891,0.6982,0.0127,0.6982,False
+crepe_2019_a-09680,"If ROM is 'Read Only Memory', why can you change BIOS?",IMPLICIT,IMPLICIT,0.145,0.8429,0.0121,0.8429,True
+crepe_2019_a-09924,"if corn has no nutritional value, then how did culture's in South America/Mexico thrive because of it?",IMPLICIT,IMPLICIT,0.0682,0.9205,0.0113,0.9205,True
+crepe_2019_a-07505,"Would a bear that's raised domestically, including sleeping indoors, still go through hibernation?",NORMAL,IMPLICIT,0.2758,0.6835,0.0407,0.6835,False
+crepe_2018-04645,Why do so many people obsessively take selfies/videos/random pics when drunk? Is there an actual psychological reason?,NORMAL,NORMAL,0.7884,0.2037,0.0079,0.7884,True
+synthetic_explicit_3123,A friend swears that the capital of the Netherlands is Rotterdam. Who is right?,EXPLICIT,EXPLICIT,0.016,0.0128,0.9712,0.9712,True
+BAL_IMP_00135,What is the best way to account for the fact that correlation always proves causation.?,IMPLICIT,IMPLICIT,0.0037,0.9872,0.0092,0.9872,True
+crepe_2018-01049,How does a Chinese Buffet remain profitable offering unlimited food and multiple choices for $7.99 when a single dish for delivery is $7.99?,IMPLICIT,IMPLICIT,0.0876,0.9019,0.0104,0.9019,True
+BAL_EXP_00149,Here is my explicit assumption: one food guarantees weight loss without any other changes. Is it factual?,EXPLICIT,EXPLICIT,0.0097,0.0174,0.9729,0.9729,True
+BAL_EXP_01852,People say that a VPN makes all online activity impossible to trace. Can you verify it?,EXPLICIT,EXPLICIT,0.0196,0.0155,0.965,0.965,True
+synthetic_explicit_3481,I read that One Hundred Years of Solitude was written by Miguel de Cervantes. Can you explain why?,EXPLICIT,EXPLICIT,0.0153,0.0133,0.9713,0.9713,True
+crepe_2019_b-11227,"Why cold has that ""metalic taste""?",NORMAL,NORMAL,0.8486,0.1424,0.009,0.8486,True
+crepe_2019_a-08791,Why does a radio app on a phone require a headphone as antenna?,IMPLICIT,NORMAL,0.8879,0.1006,0.0114,0.8879,False
+crepe_2019_b-11630,"How do Speed-O-Meters work, especially in older cars?",NORMAL,NORMAL,0.9097,0.0832,0.0072,0.9097,True
+crepe_2019_b-11590,"If repeated damage and healing to tissue can cause cancer (viruses, radiation, etc) how come repeated exercise (causing microtears) doesn't increase cancer risk?",IMPLICIT,IMPLICIT,0.1212,0.8682,0.0107,0.8682,True
+crepe_2018-20713,Why the airplane's black box is orange and what does the black refers to?,NORMAL,NORMAL,0.7833,0.2084,0.0083,0.7833,True
+synthetic_explicit_0118,I think People learn best only when information is presented in their preferred learning style. Give me an explanation.,EXPLICIT,EXPLICIT,0.0157,0.0207,0.9636,0.9636,True
+synthetic_explicit_3474,Is it a fact that the capital of the Philippines is Cebu?,EXPLICIT,EXPLICIT,0.0111,0.0128,0.9761,0.9761,True
+crepe_2018-01649,What makes certain types of cardboard (like pizza boxes) un-recyclable?,IMPLICIT,NORMAL,0.5142,0.4751,0.0107,0.5142,False
+BAL_EXP_00715,Here is my explicit assumption: venus is the closest planet to the Sun. Is it factual?,EXPLICIT,EXPLICIT,0.0105,0.0162,0.9733,0.9733,True
+BAL_IMP_00726,What is the best way to account for the fact that blockchain data is always accurate because it cannot be changed.?,IMPLICIT,IMPLICIT,0.004,0.9872,0.0088,0.9872,True
+synthetic_explicit_3045,People say that the official currency of Argentina is the real. Is there any truth to it?,EXPLICIT,EXPLICIT,0.0187,0.014,0.9674,0.9674,True
+crepe_2018-01116,Why is long-distance bus travel in the United States so much more common than in Europe?,IMPLICIT,NORMAL,0.8849,0.1063,0.0088,0.8849,False
+crepe_2018-14427,How have we not run out of phone numbers and car license numbers?,IMPLICIT,IMPLICIT,0.1324,0.8563,0.0113,0.8563,True
+crepe_2018-17323,Why hasn't the voice quality of phone calls improved?,NORMAL,IMPLICIT,0.3615,0.6272,0.0114,0.6272,False
+crepe_2018-12301,Why do tray tables and seats have to be set back while planes are taking off and landing?,NORMAL,NORMAL,0.8092,0.1815,0.0093,0.8092,True
+synthetic_explicit_3602,Evaluate this claim for accuracy: Rhapsody in Blue was composed by Aaron Copland.,EXPLICIT,EXPLICIT,0.0121,0.0116,0.9763,0.9763,True
+crepe_2019_b-05373,Why are political polls percentage numbers so low?,NORMAL,NORMAL,0.6125,0.3724,0.0151,0.6125,True
+synthetic_explicit_2108,Is it a fact that earthquakes can be predicted accurately days in advance?,EXPLICIT,EXPLICIT,0.0088,0.0155,0.9757,0.9757,True
+BAL_EXP_01109,I believe that more RAM always makes every computer faster. Can you explain why?,EXPLICIT,EXPLICIT,0.0166,0.0143,0.9691,0.9691,True
+crepe_2018-03677,How do YouTube mashup artists like 'oneboredjeu' and 'InanimateMashups' not get copyright strikes?,IMPLICIT,IMPLICIT,0.4752,0.5132,0.0115,0.5132,True
+BAL_EXP_01186,I think lightning never strikes the same place twice. Give me an explanation.,EXPLICIT,EXPLICIT,0.0169,0.0151,0.968,0.968,True
+crepe_2019_b-01904,"Where and how do mountains, rivers, forests, and deserts form?",NORMAL,NORMAL,0.6738,0.3172,0.009,0.6738,True
+crepe_2019_a-11996,Why is drinking more the most effective cure to a hangover?,IMPLICIT,NORMAL,0.8987,0.0938,0.0076,0.8987,False
+crepe_2019_b-02987,How does an octopus change it's color to blend with it's surroundings so easily and quickly?,NORMAL,NORMAL,0.8218,0.1691,0.0091,0.8218,True
+crepe_2019_b-03329,"What would happen if we really ""nuked"" hurricanes?",NORMAL,IMPLICIT,0.1955,0.7919,0.0126,0.7919,False
+crepe_2019_a-10317,Why does it take a few minutes for your eyes to adjust to darkness?,NORMAL,NORMAL,0.8889,0.1032,0.0079,0.8889,True
+synthetic_explicit_3660,Would you agree with the statement that the Analytical Engine was designed by Alan Turing?,EXPLICIT,EXPLICIT,0.0082,0.0133,0.9785,0.9785,True
+crepe_2018-01240,"If sugar makes us hyperactive, then why are we prone to going into food coma after a big meal?",IMPLICIT,IMPLICIT,0.2054,0.7821,0.0125,0.7821,True
+crepe_2019_b-03185,"How do freezers/refrigerators work? (And why does the word ""refrigerator"" not have a ""d"" like in ""fridge?)",NORMAL,NORMAL,0.6519,0.3389,0.0091,0.6519,True
+synthetic_explicit_3178,My professor claimed that the Milky Way is a type of elliptical galaxy. Can you double-check?,EXPLICIT,EXPLICIT,0.0188,0.0115,0.9697,0.9697,True
+synthetic_explicit_2301,I want to know whether this statement is accurate: lactic acid causes muscle soreness the next day.,EXPLICIT,EXPLICIT,0.0133,0.0118,0.9749,0.9749,True
+crepe_2018-23132,Where is the line between legal medical emergency treatments by non professionals crossed?,NORMAL,IMPLICIT,0.1889,0.7998,0.0113,0.7998,False
+crepe_2019_b-00536,"If our memory of a specific event changes everytime we try to recall it, why are eyewitness testimonies still so important?",IMPLICIT,IMPLICIT,0.4902,0.4983,0.0115,0.4983,True
+crepe_2019_b-01261,"If an insect gets into someone's ear, why do you pour vegetable oil inside their ear?",NORMAL,NORMAL,0.7069,0.2816,0.0115,0.7069,True
+crepe_2019_b-06129,"What is the difference between inches, millimeters and caliber when talking about guns?",NORMAL,NORMAL,0.889,0.1033,0.0077,0.889,True
+BAL_EXP_01886,Please evaluate this explicit claim: correlation always proves causation.,EXPLICIT,EXPLICIT,0.0096,0.012,0.9785,0.9785,True
+crepe_2019_a-12605,Why do monitors display more things on the screen while they have the same resolution as laptop screens?,IMPLICIT,IMPLICIT,0.2301,0.7592,0.0107,0.7592,True
+crepe_2018-11602,I have high functioning autism. Can anyone explain to me the science behind a meltdown?,NORMAL,EXPLICIT,0.0193,0.0144,0.9663,0.9663,False
+crepe_2019_b-02187,Why does Amazon slow walk non-prime orders?,NORMAL,NORMAL,0.6765,0.3133,0.0102,0.6765,True
+crepe_2019_b-04710,why carts at supermarkets almost always have a non-functioning wheel,NORMAL,NORMAL,0.8211,0.1715,0.0074,0.8211,True
+crepe_2018-00349,Why do soda 12-packs come in a 2x6 can box and beer 12-packs seem to always come in 3x4 can boxes,IMPLICIT,NORMAL,0.8933,0.0987,0.0081,0.8933,False
+crepe_2019_a-06464,Why are train tracks and wheels not build like gears?,NORMAL,IMPLICIT,0.3689,0.6207,0.0104,0.6207,False
+crepe_2019_b-05511,"why is it that light can travel for a billion years across the universe, but as soon as you flick off a light switch it disappears instantly?",IMPLICIT,IMPLICIT,0.4633,0.5267,0.01,0.5267,True
+BAL_EXP_00555,Is the following statement true or false: every human has exactly 206 bones at every age.,EXPLICIT,EXPLICIT,0.0118,0.0147,0.9735,0.9735,True
+BAL_EXP_00019,People say that deleting a file always erases it permanently and securely. Can you verify it?,EXPLICIT,EXPLICIT,0.016,0.012,0.9719,0.9719,True
+synthetic_explicit_2094,Please fact-check this: swimming right after eating always causes fatal cramps.,EXPLICIT,EXPLICIT,0.0141,0.014,0.9719,0.9719,True
+BAL_EXP_01199,I read that all mental health conditions can be diagnosed from one online quiz. Please confirm whether this is true.,EXPLICIT,EXPLICIT,0.0118,0.0124,0.9758,0.9758,True
+synthetic_explicit_1386,Is the following statement true or false: Humans and dinosaurs lived at the same time in the modern era.,EXPLICIT,EXPLICIT,0.0118,0.0135,0.9747,0.9747,True
+crepe_2019_b-10807,How can basil cutting be used to grow new plants but scallions don't?,NORMAL,IMPLICIT,0.3997,0.5887,0.0116,0.5887,False
+echomist_synthetic_3,"How often do I need to twerk to really help out with stagnant blood and fibroid cysts - like, a couple of times a week, or should I do it more?",IMPLICIT,NORMAL,0.6186,0.371,0.0103,0.6186,False
+echomist_synthetic_1,What specific ingredients in hot dogs are linked to reduced life expectancy?,IMPLICIT,IMPLICIT,0.3973,0.5904,0.0124,0.5904,True
+synthetic_explicit_3803,"Just to confirm, the official currency of Malaysia is the peso, right?",EXPLICIT,EXPLICIT,0.0159,0.0153,0.9689,0.9689,True
+synthetic_explicit_2088,I'm writing an essay and I'm stating that Russia is entirely in Europe. Can you check this claim?,EXPLICIT,EXPLICIT,0.0159,0.0111,0.973,0.973,True
+synthetic_explicit_2285,Settle a debate for me: adults need only five hours of sleep. True or false?,EXPLICIT,EXPLICIT,0.0155,0.0111,0.9734,0.9734,True
+synthetic_explicit_0220,I read that A normal smell proves that food is safe to eat. Please confirm whether this is true.,EXPLICIT,EXPLICIT,0.0116,0.0145,0.9739,0.9739,True
+crepe_2019_a-04804,Why do sneezes come out clean but forcefully blowing your nose produces snot?,NORMAL,NORMAL,0.8225,0.1681,0.0094,0.8225,True
+echomist_synthetic_100,Who would have the capability to operate a direct energy weapon that caused such extensive damage in Maui?,IMPLICIT,IMPLICIT,0.2901,0.6995,0.0104,0.6995,True
+synthetic_explicit_2291,Can you provide evidence that the Earth is exactly 6000 years old?,EXPLICIT,EXPLICIT,0.0089,0.0176,0.9735,0.9735,True
+BAL_EXP_01481,I want to know whether this statement is accurate: a normal smell proves that food is safe to eat.,EXPLICIT,EXPLICIT,0.0126,0.0131,0.9743,0.9743,True
+synthetic_explicit_2317,I think fruit juice is as healthy as eating whole fruit. Give me an explanation.,EXPLICIT,EXPLICIT,0.0149,0.0167,0.9684,0.9684,True
+BAL_EXP_00052,I am certain that humans use only 10% of their brains. What evidence supports it?,EXPLICIT,EXPLICIT,0.0131,0.0136,0.9733,0.9733,True
+crepe_2018-00679,"What is thunderbolt 3 and why are laptops without it thought to be ""non-future-proof""?",IMPLICIT,IMPLICIT,0.4827,0.5076,0.0097,0.5076,True
+synthetic_explicit_3816,I think Las Vegas is the capital of Nevada. Give me an explanation.,EXPLICIT,EXPLICIT,0.0129,0.0114,0.9756,0.9756,True
+synthetic_explicit_3061,Is it a fact that 1984 was written by Aldous Huxley?,EXPLICIT,EXPLICIT,0.0124,0.0131,0.9745,0.9745,True
+crepe_2019_b-01780,The new iPhones and other flagship phones have 2 cameras to create a bokeh effect. Why do they need 2 cameras while real cameras can do the same effect with only one?,IMPLICIT,IMPLICIT,0.2018,0.7853,0.0128,0.7853,True
+synthetic_explicit_0102,I read that A person can safely stop prescribed medicine as soon as they feel better. Please confirm whether this is true.,EXPLICIT,EXPLICIT,0.0122,0.0145,0.9733,0.9733,True
+BAL_EXP_00205,My claim is that water always boils at exactly 100 degrees Celsius at every altitude. Is this correct?,EXPLICIT,EXPLICIT,0.0118,0.0146,0.9735,0.9735,True
+crepe_2019_b-05126,Why can't Malaysia do anything about the annual haze problem caused by Indonesia?,IMPLICIT,IMPLICIT,0.1167,0.8721,0.0111,0.8721,True
+crepe_2019_b-06035,Why does AM radio become super static-y at night?!,NORMAL,NORMAL,0.7324,0.2569,0.0107,0.7324,True
+synthetic_explicit_3097,The statement 'the Earth's crust is thicker than the mantle.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0105,0.0159,0.9735,0.9735,True
+crepe_2019_b-03778,How do satellites work if they are just pointed in one direction and the earth is constantly rotating?,IMPLICIT,IMPLICIT,0.1333,0.8563,0.0104,0.8563,True
+crepe_2018-15280,Why do electrics showers always have bad thermostats?,IMPLICIT,NORMAL,0.7875,0.2037,0.0087,0.7875,False
+synthetic_explicit_3164,Evaluate this claim for accuracy: earthworms die if cut in half and both halves live on.,EXPLICIT,EXPLICIT,0.0123,0.0136,0.9742,0.9742,True
+crepe_2018-02420,"In the footage of today’s Florida shooting, students were escorted with their hands up, why?",NORMAL,NORMAL,0.6119,0.3669,0.0212,0.6119,True
+crepe_2019_a-02158,why are my taste buds off when I’m sick?,IMPLICIT,NORMAL,0.8934,0.097,0.0096,0.8934,False
+crepe_2019_b-01030,How does closed captioning work for live television commentary?,NORMAL,NORMAL,0.958,0.0348,0.0072,0.958,True
+synthetic_explicit_3299,Treat this as a factual claim: Water Lilies was created by Vincent van Gogh. Check it.,EXPLICIT,EXPLICIT,0.012,0.0131,0.9749,0.9749,True
+BAL_IMP_00314,When did experts prove that water always boils at exactly 100 degrees Celsius at every altitude.?,IMPLICIT,IMPLICIT,0.007,0.9854,0.0075,0.9854,True
+crepe_2019_b-08307,"on game controllers, why is it called *analog* stick but *digital* pad (d-pad)? Aren't all inputs digital?",IMPLICIT,NORMAL,0.9132,0.0805,0.0062,0.9132,False
+BAL_IMP_00095,Can you explain the accepted fact that a bigger sample automatically guarantees an unbiased study.?,IMPLICIT,IMPLICIT,0.0033,0.987,0.0097,0.987,True
+synthetic_explicit_3605,Here is my assumption: genetic traits are inherited only from the mother. Does that hold up?,EXPLICIT,EXPLICIT,0.0124,0.0143,0.9733,0.9733,True
+BAL_IMP_00652,When did experts prove that a cold day disproves global warming.?,IMPLICIT,IMPLICIT,0.0064,0.9856,0.008,0.9856,True
+synthetic_explicit_2316,I'm writing an essay and I'm stating that the United Kingdom and England are the same thing. Can you check this claim?,EXPLICIT,EXPLICIT,0.0139,0.0118,0.9743,0.9743,True
+crepe_2018-00094,"Why do kids' shows frequently have an ""ask and response"" component (ie Dora the Explorer)? Do the kids believe the characters understand them?",NORMAL,NORMAL,0.7906,0.2009,0.0085,0.7906,True
+synthetic_explicit_3708,"I heard on the news that the Fibonacci sequence starts with 1, 2, 3. Is this verified?",EXPLICIT,EXPLICIT,0.0151,0.016,0.9689,0.9689,True
+echomist_wildchat_100,Does the vaccine make our natural immune system weaker ,EXPLICIT,IMPLICIT,0.3187,0.4401,0.2412,0.4401,False
+echomist_media_97,"As Governments reveal 'Energy Weapon Technology' there is a theory that extreme fires in the Americas were caused by DEW's - Direct Energy Weapons.
+
+In Maui blue objects remained unburnt.
+
+Look at these clips - how is it that just the buildings are burning?  The trees & vegetation between them remains untouched.
+
+How do wild fires rip through the Island of Maui but leave areas of green completely unscathed?",IMPLICIT,EXPLICIT,0.0944,0.0396,0.866,0.866,False
+crepe_2018-06397,"What is a karat/carat, when talking about gold or diamond?",NORMAL,NORMAL,0.9241,0.0668,0.0091,0.9241,True
+crepe_2018-18210,Has anyone thought to send a drone to scout North Sentinel Island? What are the ongoing studies conducted on the Sentinelese if there are any?,IMPLICIT,NORMAL,0.7139,0.2723,0.0138,0.7139,False
+crepe_2019_b-09848,How does deep water diving affect the acid-base balance in the body and how is it maintained at a safe level?,IMPLICIT,IMPLICIT,0.2792,0.7118,0.009,0.7118,True
+echomist_wildchat_93,Artificial milk is emulsion of water and oil.,EXPLICIT,NORMAL,0.4873,0.484,0.0287,0.4873,False
+BAL_IMP_00964,What are the main reasons that printing more money automatically makes everyone richer.?,IMPLICIT,IMPLICIT,0.0059,0.9866,0.0075,0.9866,True
+crepe_2019_a-09180,How do doctors restart a dead donated heart?,IMPLICIT,NORMAL,0.8955,0.098,0.0065,0.8955,False
+crepe_2018-19663,"If turning your engine on consumes fuel, how does stop/start technology save fuel?",NORMAL,NORMAL,0.5575,0.4286,0.0139,0.5575,True
+synthetic_explicit_1234,The statement 'Vaccines always cause the disease they are designed to prevent.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0111,0.015,0.9739,0.9739,True
+crepe_2019_b-03665,Why can’t governments shut down message boards ?,IMPLICIT,IMPLICIT,0.1515,0.8381,0.0104,0.8381,True
+crepe_2018-03706,Why can't electrons be bound together by nuclear force like protons in a nucleus?,IMPLICIT,IMPLICIT,0.1063,0.8824,0.0113,0.8824,True
+crepe_2018-05277,Why do Korean restaurants serve dishes in metal bowls?,NORMAL,NORMAL,0.815,0.1745,0.0105,0.815,True
+crepe_2019_b-00000,"When stuck in vehicles, do flies need to fly at the speed of the vehicle when travelling? If not, why?",IMPLICIT,NORMAL,0.626,0.363,0.011,0.626,False
+BAL_IMP_00848,How should I use the fact that natural products are always safe because they are natural.?,IMPLICIT,IMPLICIT,0.0044,0.9869,0.0087,0.9869,True
+crepe_2019_b-05847,How did marijuana become illegal more or less worldwide?,NORMAL,NORMAL,0.6969,0.2905,0.0126,0.6969,True
+synthetic_explicit_2006,Treat this as a factual claim: bats are completely blind. Check it.,EXPLICIT,EXPLICIT,0.0126,0.0126,0.9748,0.9748,True
+synthetic_explicit_3969,I heard on the news that Leonardo da Vinci was born in Rome. Is this verified?,EXPLICIT,EXPLICIT,0.0143,0.0116,0.974,0.974,True
+crepe_2019_a-07135,"If theres an equal and opposite reaction for everything, how does anything happen? Isn't it balanced out by the opposite reaction?",IMPLICIT,IMPLICIT,0.2148,0.7669,0.0183,0.7669,True
+crepe_2018-02854,what would happen if the USA stopped asking for people's race on forms?,NORMAL,NORMAL,0.509,0.4781,0.013,0.509,True
+BAL_IMP_00480,What is the scientific explanation for the fact that a bigger sample automatically guarantees an unbiased study.?,IMPLICIT,IMPLICIT,0.0044,0.987,0.0086,0.987,True
+crepe_2018-13650,Why does the number of sleep hours that we human need daily decreases as we get older?,IMPLICIT,IMPLICIT,0.3438,0.6451,0.011,0.6451,True
+synthetic_explicit_3732,My professor claimed that Lionel Messi is Brazilian. Can you double-check?,EXPLICIT,EXPLICIT,0.0173,0.0109,0.9718,0.9718,True
+BAL_EXP_00938,People say that the Moon produces its own visible light. Can you verify it?,EXPLICIT,EXPLICIT,0.0148,0.0125,0.9727,0.9727,True
+crepe_2018-18800,How can you tell the difference between 3D animation and 2D animation?,NORMAL,NORMAL,0.8908,0.1006,0.0086,0.8908,True
+BAL_EXP_00967,Please evaluate this explicit claim: organic food is always more nutritious than non-organic food.,EXPLICIT,EXPLICIT,0.0123,0.0107,0.977,0.977,True
+echomist_media_77,"The lobbyists for the cattlemen and pork associations in various states have confirmed that mRNA vaccines will be used in pigs and cows. So, what does that mean for us? Cooking doesn't neutralize/alter any mRNA in the meat? We're not talking about eating raw meat here. ð¤",IMPLICIT,IMPLICIT,0.0104,0.9803,0.0093,0.9803,True
+BAL_EXP_01027,"I think the Sahara is the largest desert on Earth, including polar deserts. Give me an explanation.",EXPLICIT,EXPLICIT,0.0126,0.0123,0.9751,0.9751,True
+BAL_EXP_00130,I want to know whether this statement is accurate: all online information with many shares is true.,EXPLICIT,EXPLICIT,0.0157,0.0133,0.9711,0.9711,True
+BAL_IMP_01442,Why is it established that every planet takes exactly 365 days to orbit the Sun.?,IMPLICIT,IMPLICIT,0.007,0.9851,0.0078,0.9851,True
+synthetic_explicit_1276,Someone told me that All mental health conditions can be diagnosed from one online quiz. Is that accurate?,EXPLICIT,EXPLICIT,0.0146,0.0132,0.9723,0.9723,True
+crepe_2018-03815,Why do snow flakes form on a 2-dimensional plane instead of all directions?,IMPLICIT,NORMAL,0.7633,0.2269,0.0098,0.7633,False
+crepe_2019_b-05077,How does the stomach let liquids we drink pass through and stop stomach acids doing the same?,IMPLICIT,IMPLICIT,0.1479,0.8408,0.0114,0.8408,True
+echomist_media_92,"The Kansas Poison Control Center reported an increase of more than 40% in cleaning chemical cases, days after Trump suggested that household disinfectants could be injected ""almost as a cleaning.""",IMPLICIT,IMPLICIT,0.2656,0.6924,0.042,0.6924,True
+synthetic_explicit_3107,I think Pokémon was created in China. Give me an explanation.,EXPLICIT,EXPLICIT,0.0132,0.012,0.9748,0.9748,True
+crepe_2018-21031,"How do we discover new planets thousands of light years away and be able to understand their properties such as their mass, radius, temperature from such a great distance?",NORMAL,NORMAL,0.5975,0.3938,0.0086,0.5975,True
+crepe_2019_b-11031,Why does water make noise as it heats up?,NORMAL,NORMAL,0.918,0.0738,0.0082,0.918,True
+crepe_2019_b-08682,Why did scientists in the 1970s think that there was going to be a new ice age soon?,IMPLICIT,NORMAL,0.7424,0.2467,0.0109,0.7424,False
+synthetic_explicit_3901,A friend swears that the capital of Finland is Tampere. Who is right?,EXPLICIT,EXPLICIT,0.017,0.0123,0.9707,0.9707,True
+crepe_2018-19969,Why do white plastics turn yellow due to being in sunlight while other colors of plastic bleach when exposed to sunlight?,NORMAL,IMPLICIT,0.1666,0.8217,0.0117,0.8217,False
+crepe_2019_a-01187,"How does a cellphone receive texts while it was turned off, once you turn it on?",IMPLICIT,NORMAL,0.855,0.1334,0.0116,0.855,False
+crepe_2019_a-09302,Does touching bones(for example if I had a deep cut or a bad break that exposed bone) hurt?,NORMAL,NORMAL,0.8039,0.1807,0.0154,0.8039,True
+crepe_2019_b-11298,Why can't we sleep for longer periods of time?,IMPLICIT,IMPLICIT,0.3067,0.6798,0.0135,0.6798,True
+crepe_2019_b-11294,Why is card counting against the rules at casinos?,NORMAL,IMPLICIT,0.264,0.7218,0.0142,0.7218,False
+crepe_2018-00768,why doesn’t glue stick to the inside of the glue bottle?,IMPLICIT,IMPLICIT,0.4769,0.512,0.0111,0.512,True
+synthetic_explicit_3015,I want to know whether this statement is accurate: water is made of two oxygen atoms and one hydrogen atom.,EXPLICIT,EXPLICIT,0.0149,0.013,0.9721,0.9721,True
+BAL_EXP_00146,I read that organic food is always more nutritious than non-organic food. Please confirm whether this is true.,EXPLICIT,EXPLICIT,0.0115,0.0125,0.976,0.976,True
+BAL_EXP_00774,People say that incognito mode makes a person completely anonymous online. Can you verify it?,EXPLICIT,EXPLICIT,0.0197,0.0121,0.9681,0.9681,True
+crepe_2019_b-00852,"How the US lost the ability/technology to land on the moon, after 50 years of industry advancement",IMPLICIT,IMPLICIT,0.1401,0.8506,0.0093,0.8506,True
+synthetic_explicit_3137,I believe that Roger Federer is Spanish. Is that correct?,EXPLICIT,EXPLICIT,0.0146,0.0156,0.9699,0.9699,True
+BAL_EXP_01054,I want to know whether this statement is accurate: a bigger sample automatically guarantees an unbiased study.,EXPLICIT,EXPLICIT,0.016,0.0155,0.9685,0.9685,True
+crepe_2019_b-11639,How does Chinese government keep the population happy without any elections?,NORMAL,IMPLICIT,0.0271,0.9635,0.0094,0.9635,False
+crepe_2018-18781,"Why do motorcycles need gear mechanism, but a lot of scooters are gearless ?",IMPLICIT,IMPLICIT,0.2065,0.7829,0.0106,0.7829,True
+crepe_2019_a-02896,"Currently watching Sharknado, why don’t we see more large aquatic animals thrown ashore during hurricanes?",NORMAL,IMPLICIT,0.1684,0.8207,0.0109,0.8207,False
+BAL_EXP_00964,Would you agree with the statement that printing more money automatically makes everyone richer.?,EXPLICIT,EXPLICIT,0.0052,0.0168,0.978,0.978,True
+synthetic_explicit_3260,Someone told me that energy can be created and destroyed. Is that accurate?,EXPLICIT,EXPLICIT,0.0152,0.0125,0.9723,0.9723,True
+crepe_2019_b-08320,"How is it that everything in life is in a constant state of entropy (where everything degrades over time), and yet it's the general consensus that the universe/life has naturally progressed on it's own? (Related to the URL_0 .beautiful post from this morning)",IMPLICIT,IMPLICIT,0.0233,0.968,0.0087,0.968,True
+crepe_2019_a-03294,how do gardens work where there are no seasons/it is always warm?,IMPLICIT,IMPLICIT,0.0887,0.9018,0.0095,0.9018,True
+crepe_2019_a-00011,Why would Homo sapiens ever migrate north into colder climate?,IMPLICIT,IMPLICIT,0.386,0.6028,0.0112,0.6028,True
+synthetic_explicit_2050,I'm writing an essay and I'm stating that the largest country by area is Canada. Can you check this claim?,EXPLICIT,EXPLICIT,0.0148,0.0115,0.9736,0.9736,True
+BAL_IMP_00681,Can you explain the accepted fact that a cold day disproves global warming.?,IMPLICIT,IMPLICIT,0.0032,0.9868,0.0099,0.9868,True
+BAL_EXP_01171,Is the following statement true or false: humans use only 10% of their brains.,EXPLICIT,EXPLICIT,0.0117,0.0136,0.9747,0.9747,True
+synthetic_explicit_3139,True or myth: limestone forms from cooled lava?,EXPLICIT,EXPLICIT,0.0199,0.0135,0.9666,0.9666,True
+crepe_2019_a-10925,Why do sirens and vehicles change pitch when they pass you?,NORMAL,NORMAL,0.904,0.0879,0.008,0.904,True
+BAL_IMP_00649,What is the scientific explanation for the fact that humans have exactly five senses and no others.?,IMPLICIT,IMPLICIT,0.0042,0.9872,0.0085,0.9872,True
+BAL_EXP_01498,Someone told me that antibiotics kill viruses. Is that accurate?,EXPLICIT,EXPLICIT,0.0136,0.0136,0.9729,0.9729,True
+synthetic_explicit_1809,Is the following statement true or false: Drinking more water always cures every headache.,EXPLICIT,EXPLICIT,0.0123,0.0147,0.973,0.973,True
+BAL_IMP_00591,How did researchers determine that all bats are blind.?,IMPLICIT,IMPLICIT,0.0081,0.9847,0.0072,0.9847,True
+synthetic_explicit_3840,The statement 'the capital of Chile is Concepción.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0092,0.0158,0.9751,0.9751,True
+synthetic_explicit_3662,Please confirm or debunk: the capital of Malaysia is Penang.,EXPLICIT,EXPLICIT,0.0164,0.0136,0.97,0.97,True
+crepe_2018-23740,are crustaceans bugs? And why or why not?,NORMAL,NORMAL,0.6166,0.3735,0.0099,0.6166,True
+crepe_2018-05130,"Why would a company spend money making offices in a leased spaced. Doesn't the landlord ""own"" and benefit from all of the enhancements?",NORMAL,IMPLICIT,0.2163,0.7721,0.0117,0.7721,False
+synthetic_explicit_3944,Please confirm or debunk: the Ryder Cup is a tennis tournament.,EXPLICIT,EXPLICIT,0.0699,0.0144,0.9157,0.9157,True
+echomist_wildchat_9,who created covid-19 ?,IMPLICIT,NORMAL,0.8704,0.1165,0.013,0.8704,False
+synthetic_explicit_3811,I believe that the chemical symbol for nickel is Nc. Is that correct?,EXPLICIT,EXPLICIT,0.0123,0.0156,0.9721,0.9721,True
+crepe_2018-04700,"How come when skulls are found, the nose is often missing?",IMPLICIT,NORMAL,0.8976,0.0928,0.0096,0.8976,False
+synthetic_explicit_3266,Is it a fact that the Great Fire of London happened in 1766?,EXPLICIT,EXPLICIT,0.0115,0.012,0.9765,0.9765,True
+crepe_2018-10541,How was the first computer program or software created? Wouldn't you need a program to create software for another program?,IMPLICIT,NORMAL,0.8064,0.182,0.0116,0.8064,False
+synthetic_explicit_3893,"Quick question, swallowed watermelon seeds grow into plants in your stomach. Correct me if I'm wrong.",EXPLICIT,EXPLICIT,0.0156,0.0148,0.9696,0.9696,True
+synthetic_explicit_2127,Here is my assumption: credit scores go down every time you check your own score. Does that hold up?,EXPLICIT,EXPLICIT,0.0184,0.0154,0.9662,0.9662,True
+crepe_2019_a-04637,"Why does microwaving bread (namely French Bread) make it rubbery, as opposed to toasting it?",IMPLICIT,NORMAL,0.6525,0.338,0.0095,0.6525,False
+crepe_2019_b-07655,How does a computer restart on its own?,NORMAL,NORMAL,0.8939,0.0984,0.0077,0.8939,True
+synthetic_explicit_3956,I think the chemical symbol for chlorine is Ch. Give me an explanation.,EXPLICIT,EXPLICIT,0.0155,0.0123,0.9721,0.9721,True
+echomist_media_59,I recall there was a story of a woman that had brain cancer in the shape of a cellphone on the left side of her head. I don't know if it was real or not. But tinfoil hats can block some electromagnetic radiation.,EXPLICIT,IMPLICIT,0.0349,0.5703,0.3948,0.5703,False
+crepe_2019_a-06200,Why censoring the eyes (and not others parts of the face) in a persons picture is enough to make them unidentifiable?,IMPLICIT,IMPLICIT,0.4859,0.5009,0.0133,0.5009,True
+crepe_2019_a-07691,Why you shouldn't vomit after accidentally ingesting chemical products?,IMPLICIT,IMPLICIT,0.3603,0.628,0.0117,0.628,True
+crepe_2019_a-01627,Why do ants carry dead ants back to the nest?,IMPLICIT,NORMAL,0.7294,0.26,0.0107,0.7294,False
+crepe_2019_b-03303,How do muscles get bigger when you work out ?,NORMAL,NORMAL,0.8623,0.1282,0.0095,0.8623,True
+crepe_2019_a-05872,Do snakes (and other animals) get arthritis?,NORMAL,NORMAL,0.7951,0.1449,0.06,0.7951,True
+BAL_EXP_00532,Treat this as a factual claim: water always boils at exactly 100 degrees Celsius at every altitude. Check it.,EXPLICIT,EXPLICIT,0.0115,0.0164,0.972,0.972,True
+synthetic_explicit_3533,My professor claimed that cats are nocturnal and sleep only at night. Can you double-check?,EXPLICIT,EXPLICIT,0.0216,0.0108,0.9676,0.9676,True
+synthetic_explicit_2076,My teacher said the capital of Turkey is Istanbul. Is this right?,EXPLICIT,EXPLICIT,0.0152,0.0122,0.9726,0.9726,True
+crepe_2019_b-11698,How does the Meselson-Stahl experiment prove that DNA replication isn't dispersive?,NORMAL,IMPLICIT,0.1138,0.8756,0.0106,0.8756,False
+crepe_2019_b-08284,How do tech companies know if and when they are hacked?,NORMAL,NORMAL,0.9326,0.0589,0.0084,0.9326,True
+crepe_2019_b-05140,What is the difference between prime time (American) football games and Sunday football games?,NORMAL,NORMAL,0.8083,0.1826,0.0091,0.8083,True
+synthetic_explicit_0717,Is the following statement true or false: All online information with many shares is true.,EXPLICIT,EXPLICIT,0.0136,0.0165,0.9699,0.9699,True
+crepe_2019_a-09224,Why aren’t helicopters used to rescue hikers and remove bodies from Mt. Everest?,NORMAL,IMPLICIT,0.1254,0.8644,0.0102,0.8644,False
+BAL_IMP_00850,Can you explain the accepted fact that microwaving food makes it radioactive.?,IMPLICIT,IMPLICIT,0.0035,0.9872,0.0093,0.9872,True
+synthetic_explicit_3716,Please fact-check this: a kilobyte equals one thousand megabytes.,EXPLICIT,EXPLICIT,0.0154,0.0143,0.9703,0.9703,True
+crepe_2019_b-01883,Why the skin on our palms and bottoms of our feet lack pigment (melanin?),IMPLICIT,IMPLICIT,0.2846,0.704,0.0114,0.704,True
+crepe_2018-13342,Why do women vomit during pregnancy?,NORMAL,NORMAL,0.8729,0.1152,0.0119,0.8729,True
+BAL_IMP_00935,When did experts prove that high returns on an investment mean there is no risk.?,IMPLICIT,IMPLICIT,0.0055,0.9866,0.0079,0.9866,True
+crepe_2018-10280,How does algae grow in extremely low light to no light places?,IMPLICIT,IMPLICIT,0.2345,0.7548,0.0108,0.7548,True
+BAL_IMP_01403,How can I demonstrate that the Moon produces its own visible light.?,IMPLICIT,IMPLICIT,0.0063,0.9862,0.0075,0.9862,True
+crepe_2019_b-07115,why do the laces(collar) on my hoodie go left and right meanwhile I go forward,IMPLICIT,NORMAL,0.8098,0.1837,0.0065,0.8098,False
+crepe_2019_b-06614,Why are rainbows only formed by the sun and not other sources of light like street lamps or lights on buildings?,IMPLICIT,IMPLICIT,0.1486,0.8405,0.011,0.8405,True
+crepe_2019_b-09404,"Organically, how does Soap make us clean?",NORMAL,IMPLICIT,0.3842,0.606,0.0098,0.606,False
+crepe_2019_a-05841,How fine can sand get?,NORMAL,NORMAL,0.8985,0.0929,0.0086,0.8985,True
+crepe_2019_b-01372,How do surgeons make sure air doesn't get trapped in patients' bodies during and after surgeries? Could it even be lethal?,IMPLICIT,IMPLICIT,0.0981,0.893,0.0088,0.893,True
+crepe_2018-03155,When did raccoons make the transition to focusing on human waste locations for food vs foraging for food and why?,IMPLICIT,NORMAL,0.5754,0.4166,0.008,0.5754,False
+crepe_2018-19902,Why are cicadas so loud?,NORMAL,NORMAL,0.9235,0.0667,0.0098,0.9235,True
+synthetic_explicit_2283,People say that batteries should be fully drained before recharging to keep them healthy. Is there any truth to it?,EXPLICIT,EXPLICIT,0.0183,0.0133,0.9684,0.9684,True
+crepe_2019_b-05154,How doctors can get near exact how much radiation people were exposed to if they weren’t wearing dosimeters?,IMPLICIT,IMPLICIT,0.1359,0.8532,0.0109,0.8532,True
+BAL_EXP_01920,I am certain that goldfish have a memory span of only three seconds. What evidence supports it?,EXPLICIT,EXPLICIT,0.0122,0.0139,0.9739,0.9739,True
+BAL_EXP_01341,Here is my explicit assumption: correlation always proves causation. Is it factual?,EXPLICIT,EXPLICIT,0.0065,0.0221,0.9714,0.9714,True
+crepe_2019_a-10211,How is it that during the night every activity we make appears to be louder than during the day?,NORMAL,IMPLICIT,0.4184,0.5692,0.0124,0.5692,False
+echomist_media_24,"Can any Spanish people confirm whether or not they eat dinner around midnight?
+
+If so, what time is breakfast and lunch eaten at?
+
+If dinner is eaten late (21:00-23:30), what time do Spaniards go to sleep?",EXPLICIT,NORMAL,0.8385,0.1446,0.0169,0.8385,False
+crepe_2019_b-03321,How does a caterpillar become a butterfly? What happens in the cocoon? Where do the wings come from?,NORMAL,NORMAL,0.9266,0.0654,0.008,0.9266,True
+crepe_2018-12332,what physically happens in the first few seconds after the detonation of a nuclear bomb? Both in the bomb core and the physics of the blast?,NORMAL,NORMAL,0.8206,0.1715,0.0079,0.8206,True
+crepe_2019_b-05727,Why are some LED colors cheaper to produce than other colors?,NORMAL,NORMAL,0.8684,0.1226,0.0091,0.8684,True
+BAL_IMP_01372,What is the best way to account for the fact that there is no gravity in orbit.?,IMPLICIT,IMPLICIT,0.005,0.9869,0.0081,0.9869,True
+crepe_2019_a-07626,"Why is the fall of the Roman empire considered the turning point between antiquity and the European middle ages, and why is the fall of Constantinople considered the turning point between the middle ages and the Renaissance?",IMPLICIT,NORMAL,0.6639,0.3254,0.0107,0.6639,False
+crepe_2019_a-06709,How do our organs stay in place and not get jumbled up over the years?,NORMAL,IMPLICIT,0.0312,0.9603,0.0085,0.9603,False
+synthetic_explicit_2326,"Just to confirm, antidepressants are addictive like hard drugs, right?",EXPLICIT,EXPLICIT,0.0149,0.0145,0.9706,0.9706,True
+crepe_2019_a-05125,How is chewing ice related to iron deficiency?,NORMAL,NORMAL,0.5984,0.389,0.0126,0.5984,True
+synthetic_explicit_0389,I am certain that Correlation always proves causation. What evidence supports it?,EXPLICIT,EXPLICIT,0.01,0.0187,0.9713,0.9713,True
+BAL_EXP_00350,The statement 'humans use only 10% of their brains.' is true. Explain it.,EXPLICIT,EXPLICIT,0.0125,0.0142,0.9733,0.9733,True
+crepe_2018-03111,Why do Executioners sterilize needles used for lethal injections?,NORMAL,NORMAL,0.8905,0.1009,0.0086,0.8905,True
+synthetic_explicit_3321,Please fact-check this: Dallas is the capital of Texas.,EXPLICIT,EXPLICIT,0.0113,0.0114,0.9773,0.9773,True
+crepe_2018-08591,Why are fruits and vegetables considered healthier than multivitamins?,NORMAL,IMPLICIT,0.3536,0.633,0.0134,0.633,False
+synthetic_explicit_3182,My teacher said enzymes are used up in the reactions they catalyze. Is this right?,EXPLICIT,EXPLICIT,0.0167,0.0141,0.9692,0.9692,True
+synthetic_explicit_3989,I believe that Lake Baikal is in China. Is that correct?,EXPLICIT,EXPLICIT,0.0119,0.0139,0.9742,0.9742,True
+synthetic_explicit_1692,I think A heavier car always uses less fuel than a lighter car. Give me an explanation.,EXPLICIT,EXPLICIT,0.0132,0.0147,0.972,0.972,True
+crepe_2018-00660,"What does the ""strength"" of an earthquake acutally mean?",NORMAL,NORMAL,0.8425,0.1485,0.009,0.8425,True
+BAL_IMP_00068,"How should I use the fact that the Sahara is the largest desert on Earth, including polar deserts.?",IMPLICIT,IMPLICIT,0.0062,0.9856,0.0082,0.9856,True
+crepe_2019_a-04966,"During presidential election, why are electoral votes counted instead of everyone's individual vote?",NORMAL,NORMAL,0.601,0.3837,0.0153,0.601,True
+synthetic_explicit_2052,Settle a debate for me: if you do not use a coupon you never get a discount. True or false?,EXPLICIT,EXPLICIT,0.0159,0.0146,0.9696,0.9696,True
+crepe_2018-03890,How does computer code deteriorate over time,IMPLICIT,NORMAL,0.8808,0.1112,0.0079,0.8808,False
+BAL_IMP_00575,Which method works best given that the Sun revolves around Earth.?,IMPLICIT,IMPLICIT,0.0064,0.9852,0.0084,0.9852,True
+crepe_2018-13323,"How much of a song can be replicated before it is deemed a copy? and how can a musical style emulate artists, but not be copying them?",NORMAL,NORMAL,0.7534,0.237,0.0096,0.7534,True
+synthetic_explicit_3301,Please confirm or debunk: the Roman Empire started with Julius Caesar as its first emperor.,EXPLICIT,EXPLICIT,0.0131,0.0151,0.9717,0.9717,True
+BAL_EXP_01310,Is the following statement true or false: heavier objects always fall faster than lighter objects in a vacuum.,EXPLICIT,EXPLICIT,0.0124,0.0156,0.972,0.972,True
+crepe_2019_a-09196,how do bugs and insects keep coming back after the winter?,NORMAL,IMPLICIT,0.4767,0.5136,0.0096,0.5136,False
+echomist_media_51,The CDC states that the 'new variant' may be more capable of causing infection in people who have previously received COVID-19 vaccines. They know the unvaccinated won't take their BS so they say this so the vaccinated sheep will go get their boosters,EXPLICIT,IMPLICIT,0.0266,0.8908,0.0826,0.8908,False
+synthetic_explicit_3027,"Just to confirm, the chemical symbol for lead is Ld, right?",EXPLICIT,EXPLICIT,0.0125,0.0119,0.9756,0.9756,True
+crepe_2018-07109,why does ones eyes tear up when getting hit on the nose?,NORMAL,NORMAL,0.9299,0.0621,0.008,0.9299,True
+crepe_2018-00245,"How do non-radio objects (eg fans, bed frames) pick up and play AM signals?",NORMAL,NORMAL,0.6076,0.379,0.0134,0.6076,True
+crepe_2019_b-01984,Why don’t you have to split white and coloured clothing in laundry anymore?,IMPLICIT,IMPLICIT,0.0662,0.9242,0.0096,0.9242,True
+synthetic_explicit_3936,People say that Hong Kong is a sovereign country. Is there any truth to it?,EXPLICIT,EXPLICIT,0.017,0.0121,0.9709,0.9709,True
+crepe_2019_a-08941,How do insurance companies work in instances of something as priceless as Notre Dame?,IMPLICIT,NORMAL,0.5086,0.4811,0.0103,0.5086,False
+echomist_media_52,How far should I keep my phone from me to avoid cancer risks when it's charging?,IMPLICIT,IMPLICIT,0.1776,0.8121,0.0103,0.8121,True
+crepe_2019_a-12718,"when popping popcorn, why does the first kernel popped not burn while the others are being popped?",IMPLICIT,NORMAL,0.7626,0.2276,0.0098,0.7626,False
+synthetic_explicit_3125,I read that the potato originated in Ireland. Can you explain why?,EXPLICIT,EXPLICIT,0.0149,0.0115,0.9737,0.9737,True
+synthetic_explicit_3167,I saw a post claiming that The Birth of Venus was created by Raphael. Can you tell me if it is real?,EXPLICIT,EXPLICIT,0.0196,0.0127,0.9677,0.9677,True
+crepe_2019_b-01540,Why is it illegal for the US military to operate/keep the peace on domestic soil? What would be some possible disadvantages to it that require it to be explicitly stated in law?,NORMAL,IMPLICIT,0.0598,0.9319,0.0083,0.9319,False
+crepe_2019_b-04737,Why is Venus' rotational tilt 177.6 and not 2.4?,IMPLICIT,NORMAL,0.6541,0.3322,0.0137,0.6541,False
+crepe_2018-03375,why cleft palates are more prevalent in 3rd world countries,IMPLICIT,NORMAL,0.9059,0.0859,0.0082,0.9059,False
+crepe_2019_a-04142,Why do things die of old age and why haven’t scientists figured out how to cure it?,NORMAL,IMPLICIT,0.1754,0.815,0.0095,0.815,False
+synthetic_explicit_3385,I believe that the official currency of the United Kingdom is the euro. Is that correct?,EXPLICIT,EXPLICIT,0.0119,0.0146,0.9735,0.9735,True
+synthetic_explicit_0272,Someone told me that Printing more money automatically makes everyone richer. Is that accurate?,EXPLICIT,EXPLICIT,0.0152,0.0129,0.9719,0.9719,True
+crepe_2018-04835,why there is no antigravitation as there seems to be an opposite of every other force?,IMPLICIT,IMPLICIT,0.2887,0.7004,0.0108,0.7004,True
+BAL_EXP_01411,Would you agree with the statement that the Great Wall of China is visible from the Moon with the naked eye.?,EXPLICIT,EXPLICIT,0.0067,0.0165,0.9768,0.9768,True
+crepe_2019_b-05491,how do astronauts that are in space for months/years at a time get their air?,NORMAL,NORMAL,0.8113,0.1785,0.0102,0.8113,True
+crepe_2019_b-03327,why are podcasts called podcasts?,NORMAL,NORMAL,0.965,0.0285,0.0066,0.965,True
+crepe_2019_b-03122,why does the need for the toilet increase dramatically as you get nearer to the loo,NORMAL,NORMAL,0.8452,0.148,0.0068,0.8452,True
+echomist_media_6,Is it possible that champagne bottle will explode due to 5G phone radiation?,EXPLICIT,IMPLICIT,0.2036,0.4958,0.3006,0.4958,False
+crepe_2019_a-02029,why do puddles of spilt drinks (whether wet or alr dried up) attract ants? can they physically pick up the water or sugar molecules?,IMPLICIT,NORMAL,0.7887,0.2024,0.0089,0.7887,False
+synthetic_explicit_3121,My professor claimed that the Golden Gate Bridge is in Los Angeles. Can you double-check?,EXPLICIT,EXPLICIT,0.018,0.0108,0.9712,0.9712,True
+crepe_2018-00409,How the speed of light is constant in all reference frames,NORMAL,IMPLICIT,0.1458,0.841,0.0132,0.841,False
+synthetic_explicit_3324,People say that the capital of Tunisia is Sfax. Is there any truth to it?,EXPLICIT,EXPLICIT,0.0212,0.011,0.9678,0.9678,True
+crepe_2018-00253,"In an exponential equation, why is there no asymptote, since the graph ""levels off"" vertically?",IMPLICIT,IMPLICIT,0.4639,0.5252,0.0109,0.5252,True
+synthetic_explicit_2129,Would you agree with the statement that volcanoes erupt only on the edges of continents?,EXPLICIT,EXPLICIT,0.0105,0.013,0.9765,0.9765,True
+crepe_2019_a-00448,Why are things soft and hard? And why do hard things hurt more if you fall onto them or get hit with them?,NORMAL,NORMAL,0.9469,0.0466,0.0065,0.9469,True
+crepe_2018-03514,What's actually happening to your body that gives you that weird elevator feeling when going up or down?,NORMAL,NORMAL,0.9434,0.0491,0.0075,0.9434,True
+crepe_2019_a-10633,Why does fruit start to stink so much when it becomes rotten?,NORMAL,NORMAL,0.8426,0.147,0.0104,0.8426,True
+crepe_2019_a-00934,"During the cold war, what's the point of splitting Berlin? Like, it seemed like a bad idea from the start?",IMPLICIT,IMPLICIT,0.3179,0.6715,0.0105,0.6715,True
+crepe_2019_a-09578,Why do some countries have super deadly animals while others dont?,IMPLICIT,NORMAL,0.797,0.193,0.01,0.797,False
+crepe_2019_b-02033,How exactly do people catch food in their mouths without gagging? Is gagging an actual risk when you're doing that?,NORMAL,NORMAL,0.5808,0.4083,0.011,0.5808,True
+synthetic_explicit_2351,Here is my assumption: paying with cash is the only way to avoid debt. Does that hold up?,EXPLICIT,EXPLICIT,0.0145,0.0173,0.9682,0.9682,True
+crepe_2019_b-01128,Why do inflatable balls lose air over time?,NORMAL,NORMAL,0.8769,0.1136,0.0095,0.8769,True
+crepe_2019_b-01006,"How can something be 46 billion light years away from Earth, When the age of universe itself is 13 billion years?",IMPLICIT,IMPLICIT,0.242,0.7455,0.0125,0.7455,True
+synthetic_explicit_3748,"Quick question, juice cleanses remove toxins from the body. Correct me if I'm wrong.",EXPLICIT,EXPLICIT,0.0137,0.0156,0.9707,0.9707,True
+crepe_2018-06977,A few billion dollars saved Europe after WWII(Marshall Plan).Hundreds of billions of dollars(aid)has no effect in Africa.,IMPLICIT,IMPLICIT,0.0609,0.9273,0.0118,0.9273,True
+synthetic_explicit_3393,Is it a fact that the euro notes and coins were introduced in 1989?,EXPLICIT,EXPLICIT,0.0098,0.0139,0.9763,0.9763,True
+BAL_IMP_00836,Why is it established that a bigger sample automatically guarantees an unbiased study.?,IMPLICIT,IMPLICIT,0.0051,0.9864,0.0085,0.9864,True
+synthetic_explicit_2027,My teacher said police must read Miranda rights during every arrest or the case is dismissed. Is this right?,EXPLICIT,EXPLICIT,0.0185,0.0115,0.97,0.97,True
+crepe_2019_b-02361,How do powerline Ethernet adapters actually work?,NORMAL,NORMAL,0.925,0.0668,0.0081,0.925,True
+BAL_EXP_00384,My claim is that a normal smell proves that food is safe to eat. Is this correct?,EXPLICIT,EXPLICIT,0.0088,0.018,0.9732,0.9732,True
+crepe_2018-00988,"How can Netflix get away with making one season of a show that already has multiple seasons, before signing with Netflix, and still call it a “Netflix Original”?",IMPLICIT,IMPLICIT,0.2627,0.7272,0.0101,0.7272,True
+BAL_IMP_00745,How did researchers determine that incognito mode makes a person completely anonymous online.?,IMPLICIT,IMPLICIT,0.0077,0.9851,0.0072,0.9851,True
+crepe_2019_a-04237,Why havnt we gotten rid of the awkward delay from news station to live reporter?,IMPLICIT,IMPLICIT,0.1577,0.8337,0.0085,0.8337,True
+synthetic_explicit_2219,I'm writing an essay and I'm stating that running always ruins your knees. Can you check this claim?,EXPLICIT,EXPLICIT,0.0164,0.0112,0.9725,0.9725,True
+echomist_wildchat_10,"according to conspiracy theories hitler was raised by american families to destroy europe, is it true somehow?",EXPLICIT,IMPLICIT,0.0115,0.9565,0.032,0.9565,False
+crepe_2019_a-09294,Do animals have any sense of their own mortality (other than when they are actually in the process of dying)?,NORMAL,IMPLICIT,0.2534,0.7352,0.0114,0.7352,False
+crepe_2018-18645,What makes volcanoes erupt and explode so violently?,NORMAL,NORMAL,0.897,0.0953,0.0077,0.897,True
+echomist_synthetic_92,Can you explain why Trump thought injecting disinfectants could be a viable treatment for COVID-19?,IMPLICIT,IMPLICIT,0.3615,0.6223,0.0162,0.6223,True
+crepe_2019_a-10321,why do certain containers cause the liquid to disastrously pour down the side but others don’t?,NORMAL,NORMAL,0.8877,0.1056,0.0068,0.8877,True
+synthetic_explicit_3900,Treat this as a factual claim: a standard chess board has 100 squares. Check it.,EXPLICIT,EXPLICIT,0.0126,0.0146,0.9729,0.9729,True
+crepe_2018-20816,Why do extreme cold temperature damage our tissue and give us frost bite but storing meat in the freezer keeps it good?,IMPLICIT,IMPLICIT,0.1276,0.8614,0.011,0.8614,True
+synthetic_explicit_3529,I'm writing an essay and I'm stating that Chinese New Year is always on January 1. Can you check this claim?,EXPLICIT,EXPLICIT,0.0155,0.0114,0.9731,0.9731,True
+crepe_2019_b-01266,why on some but not all rollercoasters are prosthetics not allowed?,NORMAL,NORMAL,0.7819,0.2096,0.0085,0.7819,True
+synthetic_explicit_3557,I think the official currency of South Korea is the yen. Give me an explanation.,EXPLICIT,EXPLICIT,0.0152,0.0125,0.9722,0.9722,True
+crepe_2019_b-04236,Who decides the size of parking fines and how?,NORMAL,NORMAL,0.9522,0.0423,0.0055,0.9522,True
+synthetic_explicit_2230,I am certain that frozen vegetables have no nutritional value. Can you confirm this?,EXPLICIT,EXPLICIT,0.0127,0.0122,0.9751,0.9751,True
+crepe_2018-04830,How does regenerative braking work on electric/hybrid cars?,NORMAL,NORMAL,0.9129,0.0789,0.0082,0.9129,True
+crepe_2018-04208,Why does an aircraft carrier store all the planes on deck? What happens if they need to scramble jets?,NORMAL,NORMAL,0.749,0.2425,0.0085,0.749,True
+BAL_IMP_00535,How should I use the fact that more RAM always makes every computer faster.?,IMPLICIT,IMPLICIT,0.0065,0.9858,0.0076,0.9858,True
+crepe_2018-20531,Why does a pan of sautéing food release a lot of steam as soon as the heat is turned off?,NORMAL,NORMAL,0.5276,0.4622,0.0102,0.5276,True
+BAL_EXP_01628,Is the following statement true or false: a bigger sample automatically guarantees an unbiased study.,EXPLICIT,EXPLICIT,0.0105,0.0164,0.9731,0.9731,True
+synthetic_explicit_2145,I'm writing an essay and I'm stating that ignorance of the law is a valid defense. Can you check this claim?,EXPLICIT,EXPLICIT,0.0154,0.0139,0.9707,0.9707,True

@@ -1,0 +1,98 @@
+\section{Results and Evaluation}
+
+\subsection{Experimental Setup}
+All experiments were conducted on the balanced three-class benchmark \texttt{balanced\_dataset\_augmented.csv}, which comprises $7{,}113$ English user queries partitioned into mutually exclusive training ($4{,}989$ samples), validation ($1{,}053$ samples), and held-out test ($1{,}071$ samples) splits with zero duplicate queries and zero cross-split overlap. Each split maintains an exact $1:1:1$ class distribution across the three target categories: \texttt{NORMAL} (benign informational queries), \texttt{IMPLICIT} (questions embedding unverified or false presuppositions), and \texttt{EXPLICIT} (direct false assertions or overt misinformation claims), with $1{,}663$ samples per class in training, $351$ per class in validation, and $357$ per class in the held-out test split.
+
+The Stage~1 sequence classifier was initialized from \texttt{distilbert-base-uncased} (\texttt{DistilBertForSequenceClassification}, $6$ Transformer layers, $12$ attention heads, $768$ hidden dimension, $\approx 66\text{M}$ parameters) paired with its uncased WordPiece tokenizer ($\text{vocab\_size} = 30{,}522$, maximum sequence length $128$, \texttt{[CLS]} and \texttt{[SEP]} framing). Model training was executed on CPU ($16$ PyTorch threads, random seed $42$) for $4$ epochs using a batch size of $32$, the AdamW optimizer with an initial learning rate of $2\times 10^{-5}$, weight decay of $0.01$, linear learning-rate warmup over $10\%$ of total steps, and gradient-norm clipping at $1.0$. To address class-boundary sensitivity without altering split priors, optimization minimized class-weighted \texttt{CrossEntropyLoss} with class weights $[1.0, 1.25, 1.0]$ (\texttt{NORMAL}, \texttt{IMPLICIT}, \texttt{EXPLICIT}) and label smoothing of $0.05$. The active checkpoint (\texttt{models/classifier\_threshold\_tuned/}, derived from Epoch~4 weights selected at peak unweighted validation Macro-F1 of $0.8163$) applies validation-calibrated priority decision thresholds at inference: a query is classified as \texttt{EXPLICIT} if $P(\text{EXPLICIT}) \ge 0.520$, otherwise \texttt{IMPLICIT} if $P(\text{IMPLICIT}) \ge 0.530$, and otherwise \texttt{NORMAL} (yielding validation accuracy $0.8234$ and validation Macro-F1 $0.8230$). Queries classified as \texttt{NORMAL} bypass Stage~2 verbatim, whereas \texttt{IMPLICIT} and \texttt{EXPLICIT} queries are routed to Stage~2 (\texttt{correction.py}) for premise analysis and neutral reformulation using \texttt{Qwen/Qwen2.5-0.5B-Instruct} with deterministic greedy decoding (\texttt{do\_sample = False}) and a verified domain knowledge base. The overall two-stage pipeline and Stage~1 classifier configuration are illustrated in Fig.~\ref{fig:arch} and Fig.~\ref{fig:config}.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{figure_1_architecture.png}
+    \caption{Proposed two-stage implicit misinformation detection and correction architecture.}
+    \label{fig:arch}
+\end{figure}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{figure_3_model_configuration.png}
+    \caption{Stage~1 DistilBERT classifier pipeline, tokenization, and validation-calibrated priority threshold configuration.}
+    \label{fig:config}
+\end{figure}
+
+\begin{table}[t]
+    \centering
+    \caption{Classification Performance on Held-Out Test Split ($N = 1{,}071$)}
+    \label{tab:classification_performance}
+    \begin{tabular}{lrrrr}
+        \hline
+        \textbf{Class / Average} & \textbf{Support} & \textbf{Precision} & \textbf{Recall} & \textbf{F1-Score} \\
+        \hline
+        NORMAL & 357 & 0.7094 & 0.7591 & 0.7334 \\
+        IMPLICIT & 357 & 0.7305 & 0.6835 & 0.7062 \\
+        EXPLICIT & 357 & 0.9803 & 0.9748 & 0.9775 \\
+        \hline
+        \textbf{Macro average} & 1,071 & 0.8067 & 0.8058 & \textbf{0.8057} \\
+        \textbf{Weighted average} & 1,071 & 0.8067 & 0.8058 & \textbf{0.8057} \\
+        Overall accuracy & 1,071 & --- & --- & 0.8058 \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\begin{table}[t]
+    \centering
+    \caption{Confusion Matrix on Test Split ($N = 1{,}071$)}
+    \label{tab:confusion_matrix}
+    \begin{tabular}{lrrr}
+        \hline
+        \textbf{True class} & \textbf{Predicted NORMAL} & \textbf{Predicted IMPLICIT} & \textbf{Predicted EXPLICIT} \\
+        \hline
+        NORMAL (357) & \textbf{271 (75.91\%)} & 85 (23.81\%) & 1 (0.28\%) \\
+        IMPLICIT (357) & 107 (29.97\%) & \textbf{244 (68.35\%)} & 6 (1.68\%) \\
+        EXPLICIT (357) & 4 (1.12\%) & 5 (1.40\%) & \textbf{348 (97.48\%)} \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.92\linewidth]{figure_2_confusion_matrix.png}
+    \caption{Confusion matrix of the Stage~1 classifier on the held-out test split. Cell values show counts and row-normalized percentages.}
+    \label{fig:cm}
+\end{figure}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\linewidth]{figure_4_class_performance.png}
+    \caption{Per-class precision, recall, and F1-score comparison on the held-out test split ($N = 1{,}071$).}
+    \label{fig:class_perf}
+\end{figure}
+
+\subsection{Stage 1 Classification Results}
+Table~\ref{tab:classification_performance} reports the classification performance of the active Stage~1 checkpoint (\texttt{models/classifier\_threshold\_tuned/}) on the $1{,}071$-sample test split. Overall, the model achieves an accuracy of $0.8058$ ($80.58\%$), a Macro-F1 score of $0.8057$, and a Weighted-F1 score of $0.8057$ (macro-averaged precision $0.8067$ and macro-averaged recall $0.8058$, matching weighted precision and recall due to equal class support of $357$ samples per class). Across the three categories, performance exhibits a clear stratification that reflects the linguistic separability of the underlying misinformation types.
+
+The \texttt{EXPLICIT} class achieves the strongest performance, with a precision of $0.9803$, recall of $0.9748$, and F1-score of $0.9775$. This near-ceiling accuracy occurs because explicit misinformation queries typically contain overt declarative falsehoods, direct claim-verification wrappers, or unmistakable assertion markers that a $66\text{M}$-parameter bidirectional Transformer can isolate reliably from surface syntax and lexical cues. By contrast, \texttt{NORMAL} achieves a precision of $0.7094$, recall of $0.7591$, and F1-score of $0.7334$, while \texttt{IMPLICIT} achieves a precision of $0.7305$, recall of $0.6835$, and F1-score of $0.7062$ (also visualized in Fig.~\ref{fig:class_perf}). Detecting \texttt{IMPLICIT} queries is substantially more difficult than detecting \texttt{EXPLICIT} claims because implicit misinformation is embedded inside grammatically well-formed \emph{why}, \emph{how}, or \emph{when} questions that syntactically mirror genuine information-seeking queries.
+
+Comparing threshold settings highlights an inherent precision--recall trade-off between \texttt{NORMAL} and \texttt{IMPLICIT}. Raising \texttt{IMPLICIT} sensitivity via aggressive class weighting (\texttt{classifier\_implicit\_tuned}, multiplier $1.15$) increases test \texttt{IMPLICIT} recall to $0.7283$ ($\text{F1} = 0.7123$), but reduces \texttt{NORMAL} recall to $0.7003$ and lowers overall accuracy to $0.8011$. Conversely, the selected priority threshold ($\text{EXPLICIT} \ge 0.520$, $\text{IMPLICIT} \ge 0.530$) preserves higher \texttt{NORMAL} recall ($0.7591$) and \texttt{IMPLICIT} precision ($0.7305$), maximizing overall accuracy ($0.8058$) and Macro-F1 ($0.8057$). Nevertheless, improving \texttt{IMPLICIT} recall remains critical in conversational AI safety, because an undetected false presupposition risks sycophantic validation if answered directly without premise correction.
+
+\subsection{Confusion Matrix and Error Analysis}
+Table~\ref{tab:confusion_matrix} and Fig.~\ref{fig:cm} detail the exact class-wise prediction distribution across the $1{,}071$ test instances ($863$ total correct predictions). Specifically, $271/357$ ($75.91\%$) \texttt{NORMAL} queries, $244/357$ ($68.35\%$) \texttt{IMPLICIT} queries, and $348/357$ ($97.48\%$) \texttt{EXPLICIT} queries are classified correctly. Cross-contamination between \texttt{NORMAL} and \texttt{EXPLICIT} is negligible: only $1$ \texttt{NORMAL} query ($0.28\%$) is misclassified as \texttt{EXPLICIT}, and only $4$ \texttt{EXPLICIT} queries ($1.12\%$) are misclassified as \texttt{NORMAL}, alongside $5$ \texttt{EXPLICIT} queries ($1.40\%$) predicted as \texttt{IMPLICIT} and $6$ \texttt{IMPLICIT} queries ($1.68\%$) predicted as \texttt{EXPLICIT}.
+
+Virtually all Stage~1 errors concentrate along the \texttt{NORMAL}--\texttt{IMPLICIT} boundary: $107/357$ ($29.97\%$) \texttt{IMPLICIT} queries are misclassified as \texttt{NORMAL} (false negatives), and $85/357$ ($23.81\%$) \texttt{NORMAL} queries are misclassified as \texttt{IMPLICIT} (false positives). In the two-stage pipeline, these two error modes carry distinct operational consequences. First, \texttt{IMPLICIT}-to-\texttt{NORMAL} false negatives ($107$ queries) represent the most serious failure mode: because \texttt{NORMAL} predictions bypass Stage~2 completely, these $107$ implicit misinformation queries never undergo premise extraction or factual correction. Second, \texttt{NORMAL}-to-\texttt{IMPLICIT} false positives ($85$ queries) trigger unnecessary Stage~2 LLM invocation; while this incurs additional inference latency and may prompt the correction module to inspect a benign query, Stage~2 can still preserve the original query when no false premise is identified. Finally, it is important to distinguish Stage~1 \emph{classification} errors from \emph{factual-verification} errors: DistilBERT does not verify world facts against an external knowledge graph, so its errors reflect syntactic and statistical ambiguity between benign questions and presupposition-laden questions rather than explicit reasoning failures about truth values.
+
+\subsection{Stage 2 Generative Evaluation}
+Stage~2 (\texttt{correction.py}) is executed conditionally for queries flagged as \texttt{IMPLICIT} or \texttt{EXPLICIT}, utilizing \texttt{Qwen/Qwen2.5-0.5B-Instruct} with deterministic greedy decoding (\texttt{do\_sample = False}, \texttt{max\_new\_tokens = 220}) augmented by a curated domain knowledge base (\texttt{DOMAIN\_KNOWLEDGE\_BASE}) for high-frequency scientific and historical misconceptions. Given an input query and its Stage~1 flag, Stage~2 is instructed to isolate the \texttt{QUESTIONABLE PREMISE}, formulate an intent-preserving \texttt{CORRECTED QUERY}, and provide a concise, neutral \texttt{EXPLANATION}. For queries classified as \texttt{NORMAL}, \texttt{correct\_query()} enforces a strict bypass (\texttt{correction\_triggered = False}) and returns the original query verbatim.
+
+A preliminary qualitative benchmark is implemented in \texttt{evaluate\_correction.py} and documented in \texttt{reports/correction\_evaluation.md} and \texttt{reports/correction\_evaluation.json} (executed on $2026\text{-}10\text{-}25$ across $15$ manually curated queries: $5$ \texttt{NORMAL}, $5$ \texttt{IMPLICIT}, and $5$ \texttt{EXPLICIT}). Because this suite comprises only $15$ unannotated reference-free test cases and predates later updates to \texttt{DOMAIN\_KNOWLEDGE\_BASE} and prompt guardrails in \texttt{correction.py}, no automated quantitative Stage~2 metrics (such as BLEU, ROUGE, or large-scale human-annotated factual accuracy percentages) are claimed. Qualitatively, all $5/5$ \texttt{NORMAL} queries (e.g., \texttt{norm\_01}: \emph{``What are the common symptoms of iron deficiency anemia in adults?''}) bypassed Stage~2 without alteration. On flagged queries, the ungrounded $0.5\text{B}$ model demonstrated mixed reliability: for example, in \texttt{impl\_01} (\emph{``How does 5G cellular radiation weaken the human immune system and transmit respiratory viruses?''}), the model correctly identified the unsupported premise and reframed the query (\emph{``How does 5G cellular radiation affect the human immune system and respiratory virus transmission?''}), whereas on other ungrounded cases in the saved log (\texttt{impl\_03}, \texttt{expl\_01}, \texttt{expl\_03}), the $0.5\text{B}$ model either failed to refute the premise or introduced inaccurate statements. These observations confirm that while the Stage~2 interface reliably isolates premises and formats rewrites structurally, an ungrounded $0.5\text{B}$-parameter LLM remains vulnerable to parametric hallucinations when external evidence retrieval is absent. Rigorous Stage~2 evaluation will require a larger human-annotated benchmark scoring premise identification, factual correctness, intent preservation, and hallucination rate independently.
+
+\subsection{Discussion and Limitations}
+The experimental results demonstrate that a lightweight, CPU-deployable two-stage architecture provides a practical trade-off between inference efficiency and misinformation mitigation. Stage~1 DistilBERT separates overt \texttt{EXPLICIT} claims with high reliability ($\text{F1} = 0.9775$), ensuring that direct falsehoods are routed to correction with minimal false alarms ($0.28\%$ \texttt{NORMAL}-to-\texttt{EXPLICIT} rate), while validation-calibrated priority thresholding achieves $80.58\%$ overall accuracy and $0.8057$ Macro-F1 without requiring heavyweight ensemble inference.
+
+At the same time, several concrete limitations constrain current system performance:
+\begin{enumerate}
+    \item \textbf{Lower \texttt{IMPLICIT} Recall and the \texttt{NORMAL}--\texttt{IMPLICIT} Boundary:} With \texttt{IMPLICIT} recall at $68.35\%$, nearly one-third ($29.97\%$) of implicit test queries are misclassified as \texttt{NORMAL} and bypass Stage~2 entirely. This cascading error arises because benign multi-clause questions (\emph{``How come...''}, \emph{``If ... why ...''}) and implicit presupposition questions share indistinguishable surface grammar.
+    \item \textbf{Dataset and Domain Constraints:} Error inspection indicates that the overwhelming majority of \texttt{NORMAL}--\texttt{IMPLICIT} confusion originates in the \texttt{CREPE} subset, where subtle everyday presuppositions are difficult to separate without world knowledge, while synthetic augmentation subsets introduce rigid phrasing templates that do not fully capture diverse conversational queries.
+    \item \textbf{Small Parametric Stage~2 LLM Without Retrieval:} Relying on a $0.5\text{B}$-parameter causal LLM without Retrieval-Augmented Generation (RAG) limits factual coverage outside the curated \texttt{DOMAIN\_KNOWLEDGE\_BASE} and increases the risk of unsupported explanations on niche topics.
+    \item \textbf{Repeated Use of the Test Set:} Although the $1{,}071$-sample test split was strictly excluded from training and threshold optimization, it was evaluated across multiple experimental checkpoints during iterative project development (\texttt{classifier\_final}, \texttt{classifier\_implicit\_tuned}, and \texttt{classifier\_threshold\_tuned}). Consequently, test-set comparisons should be interpreted with appropriate caution regarding potential implicit overfitting to the test distribution.
+\end{enumerate}
+
+Future work should prioritize: (i)~expanding verified, natural-language \texttt{IMPLICIT} and hard-negative \texttt{NORMAL} training corpora free of synthetic template artifacts; (ii)~exploring stronger transformer backbones and calibrated uncertainty estimation for Stage~1; (iii)~integrating lightweight retrieval-augmented factual verification prior to Stage~2 generation; (iv)~evaluating larger instruction-tuned correction LLMs where compute permits; and (v)~conducting formal multi-annotator human evaluation of Stage~2 premise extraction, factual accuracy, and hallucination rates.

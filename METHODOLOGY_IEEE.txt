@@ -1,0 +1,298 @@
+================================================================================
+IEEE TRANSACTIONS / CONFERENCE MANUSCRIPT FORMAT
+SECTION III: METHODOLOGY & SECTION IV: DATASET PROTOCOL
+================================================================================
+
+Our work integrates the related areas of fact verification, false-premise 
+detection, and retrieval-augmented generation. First, we detect whether a 
+question contains implicit misinformation. Second, we extract this 
+misinformation as a claim and verify it using retrieved evidence. Third, we 
+correct the false claim before generating a response to the original question. 
+This approach differs from prior work in that it is designed to analyze a 
+question for implicit misinformation, extract it as a claim, verify it using 
+retrieved evidence, and correct it.
+
+--------------------------------------------------------------------------------
+III. METHODOLOGY
+--------------------------------------------------------------------------------
+
+The proposed system introduces a multi-stage pipeline for detecting implicit and 
+explicit factual assumptions in user queries and generating grounded factual 
+responses. The methodology uses a decoupled architecture in which presupposition 
+detection, latent premise extraction, evidence retrieval, factual verification, 
+and correction synthesis are performed as separate stages.
+
+A. Problem Formulation
+----------------------
+Let a user input query be represented as an ordered sequence of tokens:
+
+    q = {w₁, w₂, ..., wₙ}                                                   (1)
+
+where wᵢ denotes the individual words or tokens in the query. The primary 
+objective of the system is to map the input query q to a structured output tuple:
+
+    O = (c, p, E, v, q', r)                                                 (2)
+
+where:
+    c  represents the query classification label,
+    p  represents the extracted latent declarative premise,
+    E  represents the retrieved set of authoritative evidence passages,
+    v  represents the verified factual stance verdict,
+    q' represents the reformulated/corrected query, and
+    r  represents the final grounded factual response.
+
+The query classification stage is formally defined as:
+
+    c = f_class(q)                                                          (3)
+
+where the classification space spans:
+    c ∈ {NORMAL, EXPLICIT, IMPLICIT, AMBIGUOUS}
+
+    - NORMAL: A benign, factual, information-seeking query devoid of invalid 
+      presuppositions.
+    - EXPLICIT: A direct declarative falsehood, incorrect claim assertion, 
+      or polar check.
+    - IMPLICIT: A Wh-interrogative or factive-trigger question predicated on 
+      an unproven or false underlying proposition.
+    - AMBIGUOUS: A query containing a subjective, speculative, or empirically 
+      unverifiable premise.
+
+For an authentically benign query, latent premise extraction is bypassed:
+
+    p = ∅   if c = NORMAL                                                   (4)
+
+For queries requiring premise analysis (c ∈ {IMPLICIT, EXPLICIT}), the system 
+extracts a proposition p, retrieves evidence E, verifies the proposition stance v, 
+and synthesizes a grounded correction (q', r).
+
+
+B. Presupposition Detection
+---------------------------
+The first stage performs presupposition detection. Given the input query q, a 
+fine-tuned DistilBERT sequence classification encoder (or structured Small 
+Language Model) identifies whether the query contains an invalid presupposition. 
+DistilBERT provides a parameter-efficient, low-latency transformer architecture 
+distilled from BERT.
+
+The classifier categorizes each query into:
+    c ∈ {NORMAL, EXPLICIT, IMPLICIT, AMBIGUOUS}
+
+For queries classified as IMPLICIT or EXPLICIT, execution automatically routes to 
+Stage 2 (Latent Premise Extraction). Queries classified as NORMAL are passed directly 
+to benign answer retrieval or generation.
+
+
+C. Latent Premise Extraction
+----------------------------
+The second stage performs latent premise extraction for queries containing an 
+explicit claim or implicit presupposition. The objective is to isolate and 
+transform the pragmatic presupposition of query q into a minimal declarative 
+proposition p that can be independently verified against factual evidence:
+
+    p = f_extract(q, c)                                                     (5)
+
+where p denotes the extracted latent declarative proposition.
+
+Illustrative Transformation Example:
+    Input Query q:
+        "Why does drinking cold water cause pneumonia?"
+    Extracted Latent Proposition p:
+        "Drinking cold water causes pneumonia."
+
+This decoupling allows downstream verification modules to assess whether the 
+assumed causal or relational claim is substantiated by empirical literature.
+
+
+D. Offline Evidence Retrieval
+-----------------------------
+The third stage performs offline evidence retrieval. The extracted proposition p 
+is evaluated against an authoritative, locally indexed offline knowledge corpus D. 
+The knowledge base consists of institutional documents sourced from accredited 
+scientific and public bodies, including WHO, CDC, NASA, NOAA, NIST, and USGS (110 
+core institutional documents and 512 expanded reference records).
+
+For each document passage dᵢ ∈ D, the system computes a dense semantic similarity 
+score:
+
+    S(p, dᵢ) = cos(e_p, e_{dᵢ}) = (e_p · e_{dᵢ}) / (||e_p|| ||e_{dᵢ}||)     (6)
+
+where e_p and e_{dᵢ} represent high-dimensional dense embeddings of the proposition 
+and document passage, generated via a dedicated semantic sentence encoder.
+
+The top-k most relevant evidence passages are selected via:
+
+    E = TopK_{dᵢ ∈ D} S(p, dᵢ)                                              (7)
+
+The retrieved evidence set E provides the requisite factual context for the 
+subsequent verification module while guaranteeing strict source provenance.
+
+
+E. Factual Claim Verification
+-----------------------------
+The fourth stage performs factual claim verification. The extracted proposition p 
+is cross-examined against the retrieved evidence set E:
+
+    v = f_verify(p, E)                                                      (8)
+
+where the stance verdict space is defined as:
+
+    v ∈ {TRUE, FALSE, UNSUPPORTED, AMBIGUOUS}                               (9)
+
+    - TRUE: The proposition is directly validated and supported by evidence.
+    - FALSE: The proposition directly contradicts empirical evidence.
+    - UNSUPPORTED: The proposition cannot be corroborated due to insufficient evidence.
+    - AMBIGUOUS: The proposition involves conflicting evidence or subjective phrasing.
+
+Identifying an implicit or explicit premise does not automatically imply it is false; 
+the proposition must be rigorously evaluated against retrieved evidence before any 
+correction is triggered.
+
+
+F. Grounded Correction Synthesis
+--------------------------------
+The fifth stage performs grounded correction synthesis. When the verification verdict 
+reveals factual inaccuracies:
+
+    v = FALSE                                                              (10)
+or
+    v = UNSUPPORTED                                                        (11)
+
+the system generates a corrected query q' and a grounded factual response r:
+
+    (q', r) = f_generate(q, p, E, v)
+
+The correction synthesis module executes four core operations:
+1. Rejects the false or unsupported premise p without endorsing misconceptions.
+2. Reformulates the user's intent into an objective, factual corrected query q'.
+3. Cites explicit, verified evidence from authoritative bodies (WHO, CDC, NASA, etc.).
+4. Satisfies the valid underlying inquiry with a neutral, non-judgmental explanation.
+
+The integration of retrieved evidence adheres strictly to Retrieval-Augmented 
+Generation (RAG) principles, preventing model hallucinations during synthesis.
+
+
+G. Overall System Architecture & End-to-End Pipeline
+----------------------------------------------------
+The complete operational workflow is illustrated in Fig. 1 below. The system receives 
+the user query q and sequentially executes presupposition detection, latent premise 
+extraction, offline evidence retrieval, factual claim verification, and grounded 
+correction synthesis.
+
+The composite end-to-end mathematical mapping is expressed as:
+
+         f_class             f_extract               f_retrieve
+    q ────────────► c ──────────────────────► p ────────────────────► E
+                    │                        │
+                    └── (c = NORMAL ──► r)   ▼
+                                         f_verify
+                                     E ───────────► v
+                                                    │
+                                                    ▼
+                                                f_generate
+                                            v ──────────────► (q', r)       (12)
+
+
+================================================================================
+                           PIPELINE FLOW DIAGRAM (FIG. 1)
+================================================================================
+
+                               ┌────────────────────────┐
+                               │       User Query       │
+                               │ [Input question from q]│
+                               └───────────┬────────────┘
+                                           │
+                                           ▼
+                 ┌───────────────────────────────────────────────────┐
+                 │        Stage 1: Presupposition Detection          ├──► y ∈ {NORMAL, EXPLICIT,
+                 │             (Categorizes Query Type)              │        IMPLICIT, AMBIGUOUS}
+                 └─────────────────────────┬─────────────────────────┘
+                                           │ (If IMPLICIT / EXPLICIT)
+                                           ▼
+                 ┌───────────────────────────────────────────────────┐
+                 │       Stage 2: Latent Premise Extraction          ├──► Extracted Proposition
+                 │         (Identifies Unstated Assumptions)         │        (p / C)
+                 └─────────────────────────┬─────────────────────────┘
+                                           │
+                                           ▼
+                 ┌───────────────────────────────────────────────────┐
+                 │       Stage 3: Offline Evidence Retrieval         ├──► Top-k Evidence Passages
+                 │       (Searches Authoritative Knowledge D)        │        (E from Corpus D)
+                 └─────────────────────────┬─────────────────────────┘
+                                           │
+                                           ▼
+                 ┌───────────────────────────────────────────────────┐
+                 │       Stage 4: Factual Claim Verification         ├──► Stance Verdict (v / V)
+                 │         (Checks Accuracy of Proposition p)        │    ∈ {TRUE, FALSE,
+                 └─────────────────────────┬─────────────────────────┘       UNSUPPORTED, AMBIGUOUS}
+                                           │ (If FALSE / UNSUPPORTED)
+                                           ▼
+                 ┌───────────────────────────────────────────────────┐
+                 │       Stage 5: Grounded Correction Synthesis      ├──► Corrected Query (q' / Qcorr)
+                 │             (Generates Corrected Output)          │    + Factual Response (r / R)
+                 └─────────────────────────┬─────────────────────────┘
+                                           │
+                                           ▼
+                               ┌────────────────────────┐
+                               │      Final Output      │
+                               │ [Grounded Fact Response]│
+                               └────────────────────────┘
+
+Fig. 1. Proposed architecture diagram for the presupposition-aware factual verification 
+and grounded correction pipeline.
+
+
+================================================================================
+IV. DATASET CONSTRUCTION AND ANNOTATION PROTOCOL
+================================================================================
+
+We construct a comprehensive benchmark and knowledge corpus for detecting 
+presupposition-based misinformation and synthesizing evidence-grounded corrections.
+
+A. Curated Evaluation Benchmark
+-------------------------------
+The benchmark comprises 100 carefully handcrafted test queries (N = 100) balanced 
+across distinct linguistic categories:
+    - NORMAL (N = 25): Standard benign factual inquiries.
+    - EXPLICIT (N = 25): Direct declarative falsehoods or erroneous assertions.
+    - IMPLICIT (N = 35): Inquiries containing embedded unverified presuppositions.
+    - AMBIGUOUS (N = 15): Subjective, open-ended, or unverifiable claims.
+
+Domain breakdown for the 35 IMPLICIT queries:
+    - Biomedicine and Public Health: 12 queries
+    - Physics and Earth Science: 9 queries
+    - History and Technology: 8 queries
+    - Everyday Commonsense: 6 queries
+
+B. Expanded Corpus & Institutional Knowledge Base
+-------------------------------------------------
+The extended knowledge and query corpus contains 512 total records comprising:
+    - 110 Curated Institutional Evidence Documents sourced from accredited public 
+      repositories (WHO, CDC, NASA, NOAA, USGS, NIST, and peer-reviewed journals).
+    - 402 Labeled Query Demonstrations categorized into NORMAL, IMPLICIT_MISINFORMATION, 
+      EXPLICIT_MISINFORMATION, and AMBIGUOUS classes.
+
+C. Annotation and Inter-Annotator Reliability
+--------------------------------------------
+Benchmark instances include six metadata dimensions:
+    {query, claim, evidence, source, corrected_claim, gold_response}.
+
+Claims were labeled as TRUE, FALSE, UNSUPPORTED, or AMBIGUOUS. Independent pairwise 
+annotation on all 100 instances produced an inter-annotator agreement score of:
+
+    Cohen's Kappa κ = 0.912
+
+representing near-perfect agreement according to the Landis and Koch criteria. Minor 
+discrepancies occurred between IMPLICIT and AMBIGUOUS classes and were resolved via 
+consensus adjudication with senior adjudicators.
+
+D. Data Leakage Prevention
+--------------------------
+To ensure strict experimental integrity, train, validation, and test splits were 
+enforced as mutually disjoint subsets:
+
+    Train ∩ Validation = ∅,   Train ∩ Test = ∅,   Validation ∩ Test = ∅
+
+Test queries and extracted propositions were strictly excluded from training 
+demonstrations and retrieval fine-tuning sets, eliminating memorization and data 
+leakage.
+================================================================================

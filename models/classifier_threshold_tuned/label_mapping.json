@@ -1,0 +1,30 @@
+{
+  "label2id": {
+    "NORMAL": 0,
+    "IMPLICIT": 1,
+    "EXPLICIT": 2
+  },
+  "id2label": {
+    "0": "NORMAL",
+    "1": "IMPLICIT",
+    "2": "EXPLICIT"
+  },
+  "model_name": "distilbert-base-uncased",
+  "dataset_file": "balanced_dataset_augmented.csv",
+  "best_epoch": 4,
+  "best_val_macro_f1": 0.8163,
+  "best_val_accuracy": 0.8167,
+  "max_length": 128,
+  "class_weights": [
+    1.0,
+    1.25,
+    1.0
+  ],
+  "seed": 42,
+  "trained_at": "2026-12-03 20:27:09",
+  "decision_thresholds": {
+    "EXPLICIT": 0.52,
+    "IMPLICIT": 0.53
+  },
+  "calibration_note": "Validation-selected direct thresholds: EXPLICIT>=0.520, else IMPLICIT>=0.530, else NORMAL (Val Acc 0.8234, Val Macro-F1 0.8230)"
+}

@@ -1,0 +1,4 @@
+Model Checkpoint,Decision Rule,Val Accuracy,Val Macro-F1,Test Accuracy,Test Macro-F1,Test NORMAL F1,Test IMPLICIT Recall,Test IMPLICIT F1,Test EXPLICIT Recall,Test EXPLICIT F1
+models/classifier_final,"Class multipliers [1.0, 0.80, 1.0]",0.8224,0.8218,0.8049,0.8041,0.7358,0.6695,0.6988,0.9804,0.9777
+models/classifier_implicit_tuned,"Class multipliers [1.0, 1.15, 1.0]",0.8101,0.8097,0.8011,0.8013,0.7153,0.7283,0.7123,0.9748,0.9762
+models/classifier_threshold_tuned (Active),"Priority: EXPLICIT>=0.520, IMPLICIT>=0.530",0.8234,0.823,0.8058,0.8057,0.7334,0.6835,0.7062,0.9748,0.9775

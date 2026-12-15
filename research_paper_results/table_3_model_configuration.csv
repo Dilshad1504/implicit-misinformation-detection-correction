@@ -1,0 +1,18 @@
+Parameter,Value
+Base Model,distilbert-base-uncased
+Architecture,"DistilBertForSequenceClassification (6 layers, 768 hidden, 12 heads)"
+Tokenizer,"DistilBERT WordPiece (BertTokenizer, do_lower_case=True, vocab_size=30522)"
+Number of Classes,"3 (NORMAL=0, IMPLICIT=1, EXPLICIT=2)"
+Maximum Sequence Length,128
+Batch Size,32
+Learning Rate,2e-05
+Epochs (Max / Selected),4 (Best Epoch: 4)
+Optimizer,AdamW with linear warmup (10% warmup steps) & grad norm clipping (1.0)
+Weight Decay,0.01
+Loss Function,Class-Weighted CrossEntropyLoss
+Class Weighting,"[NORMAL: 1.0, IMPLICIT: 1.25, EXPLICIT: 1.0]"
+Label Smoothing,0.05
+Classification Thresholds,"Priority: EXPLICIT >= 0.520, else IMPLICIT >= 0.530, else NORMAL"
+Training Device,CPU (16 PyTorch threads)
+Random Seed,42
+Dataset Split Sizes,"Train: 4,989 | Validation: 1,053 | Test: 1,071 (balanced_dataset_augmented.csv)"

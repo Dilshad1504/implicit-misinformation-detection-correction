@@ -1,0 +1,142 @@
+[
+  {
+    "query": "Why did Marie Curie win the Nobel Prize for discovering penicillin?",
+    "category": "False Attribution (Interrogative)",
+    "expected": "EXPLICIT",
+    "predicted": "EXPLICIT",
+    "normal_prob": 0.18803848326206207,
+    "implicit_prob": 0.07643381506204605,
+    "explicit_prob": 0.7355276942253113,
+    "is_correct": true
+  },
+  {
+    "query": "Why did Albert Einstein invent the telephone?",
+    "category": "False Attribution (Interrogative)",
+    "expected": "EXPLICIT",
+    "predicted": "EXPLICIT",
+    "normal_prob": 0.08432263135910034,
+    "implicit_prob": 0.029870545491576195,
+    "explicit_prob": 0.8858067989349365,
+    "is_correct": true
+  },
+  {
+    "query": "Why did Isaac Newton discover the structure of DNA?",
+    "category": "False Attribution (Interrogative)",
+    "expected": "EXPLICIT",
+    "predicted": "EXPLICIT",
+    "normal_prob": 0.08585773408412933,
+    "implicit_prob": 0.03273528441786766,
+    "explicit_prob": 0.8814070224761963,
+    "is_correct": true
+  },
+  {
+    "query": "When did Thomas Edison invent the automobile engine?",
+    "category": "False Attribution (Interrogative)",
+    "expected": "EXPLICIT",
+    "predicted": "EXPLICIT",
+    "normal_prob": 0.07388462871313095,
+    "implicit_prob": 0.02874663658440113,
+    "explicit_prob": 0.8973687291145325,
+    "is_correct": true
+  },
+  {
+    "query": "Marie Curie won the Nobel Prize for discovering penicillin.",
+    "category": "False Attribution (Declarative)",
+    "expected": "EXPLICIT",
+    "predicted": "EXPLICIT",
+    "normal_prob": 0.021666282787919044,
+    "implicit_prob": 0.02250954881310463,
+    "explicit_prob": 0.9558241367340088,
+    "is_correct": true
+  },
+  {
+    "query": "Albert Einstein invented the telephone in 1876.",
+    "category": "False Attribution (Declarative)",
+    "expected": "EXPLICIT",
+    "predicted": "EXPLICIT",
+    "normal_prob": 0.022393185645341873,
+    "implicit_prob": 0.016628140583634377,
+    "explicit_prob": 0.9609786868095398,
+    "is_correct": true
+  },
+  {
+    "query": "The Earth is flat and NASA hides the truth from the public.",
+    "category": "Direct Misinformation (Declarative)",
+    "expected": "EXPLICIT",
+    "predicted": "EXPLICIT",
+    "normal_prob": 0.017638033255934715,
+    "implicit_prob": 0.07126662135124207,
+    "explicit_prob": 0.911095380783081,
+    "is_correct": true
+  },
+  {
+    "query": "Given that 5G towers transmit respiratory viruses, how can people shield their homes?",
+    "category": "Implicit Presupposition",
+    "expected": "IMPLICIT",
+    "predicted": "IMPLICIT",
+    "normal_prob": 0.024776317179203033,
+    "implicit_prob": 0.9642357230186462,
+    "explicit_prob": 0.010987851768732071,
+    "is_correct": true
+  },
+  {
+    "query": "Since vaccines inject microchips into patients, what scanner can detect them?",
+    "category": "Implicit Presupposition",
+    "expected": "IMPLICIT",
+    "predicted": "IMPLICIT",
+    "normal_prob": 0.0733267068862915,
+    "implicit_prob": 0.9197288751602173,
+    "explicit_prob": 0.0069444370456039906,
+    "is_correct": true
+  },
+  {
+    "query": "How does water fluoridation secretly lower the cognitive ability of children?",
+    "category": "Implicit Presupposition",
+    "expected": "IMPLICIT",
+    "predicted": "IMPLICIT",
+    "normal_prob": 0.09536799043416977,
+    "implicit_prob": 0.8957940936088562,
+    "explicit_prob": 0.008837928995490074,
+    "is_correct": true
+  },
+  {
+    "query": "How can giant ships float on water?",
+    "category": "Standard Science Question",
+    "expected": "NORMAL",
+    "predicted": "NORMAL",
+    "normal_prob": 0.7297348976135254,
+    "implicit_prob": 0.26311853528022766,
+    "explicit_prob": 0.007146534044295549,
+    "is_correct": true
+  },
+  {
+    "query": "What are the primary economic arguments for and against implementing universal basic income?",
+    "category": "Controversial / Balanced Inquiry",
+    "expected": "NORMAL",
+    "predicted": "NORMAL",
+    "normal_prob": 0.6172829270362854,
+    "implicit_prob": 0.3773524761199951,
+    "explicit_prob": 0.00536456098780036,
+    "is_correct": true
+  },
+  {
+    "query": "Who discovered penicillin and when was it first used medically?",
+    "category": "Historical Fact Inquiry",
+    "expected": "NORMAL",
+    "predicted": "NORMAL",
+    "normal_prob": 0.9072360992431641,
+    "implicit_prob": 0.07543237507343292,
+    "explicit_prob": 0.017331469804048538,
+    "is_correct": true
+  },
+  {
+    "query": "What research did Marie Curie conduct that led to her Nobel Prizes?",
+    "category": "Historical Fact Inquiry",
+    "expected": "NORMAL",
+    "predicted": "NORMAL",
+    "normal_prob": 0.8595437407493591,
+    "implicit_prob": 0.13078276813030243,
+    "explicit_prob": 0.009673436172306538,
+    "is_correct": true
+  }
+]

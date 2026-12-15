@@ -1,0 +1,161 @@
+{
+  "dataset_split": "validation",
+  "sample_size": 1316,
+  "class_counts": {
+    "NORMAL": 937,
+    "IMPLICIT": 366,
+    "EXPLICIT": 13
+  },
+  "baseline_argmax": {
+    "implicit_recall_pct": 64.21,
+    "normal_fpr_pct": 27.96,
+    "total_routed": 497
+  },
+  "selected_optimal_threshold": 0.3,
+  "selected_metrics": {
+    "threshold": 0.3,
+    "total_routed_count": 819,
+    "routing_rate_pct": 62.23,
+    "implicit_caught": 308,
+    "implicit_recall_pct": 84.15,
+    "normal_routed_count": 499,
+    "normal_fpr_pct": 53.26,
+    "borderline_queries_routed": 311,
+    "objective_score": 0.5753
+  },
+  "selection_objective": "Max J = Recall_IMPLICIT - 0.5 * FPR_NORMAL (prioritizing misinformation capture while maintaining acceptable verification load)",
+  "all_candidates": [
+    {
+      "threshold": 0.1,
+      "total_routed_count": 1296,
+      "routing_rate_pct": 98.48,
+      "implicit_caught": 365,
+      "implicit_recall_pct": 99.73,
+      "normal_routed_count": 918,
+      "normal_fpr_pct": 97.97,
+      "borderline_queries_routed": 788,
+      "objective_score": 0.5074
+    },
+    {
+      "threshold": 0.12,
+      "total_routed_count": 1263,
+      "routing_rate_pct": 95.97,
+      "implicit_caught": 362,
+      "implicit_recall_pct": 98.91,
+      "normal_routed_count": 888,
+      "normal_fpr_pct": 94.77,
+      "borderline_queries_routed": 755,
+      "objective_score": 0.5152
+    },
+    {
+      "threshold": 0.15,
+      "total_routed_count": 1184,
+      "routing_rate_pct": 89.97,
+      "implicit_caught": 354,
+      "implicit_recall_pct": 96.72,
+      "normal_routed_count": 817,
+      "normal_fpr_pct": 87.19,
+      "borderline_queries_routed": 676,
+      "objective_score": 0.5312
+    },
+    {
+      "threshold": 0.18,
+      "total_routed_count": 1088,
+      "routing_rate_pct": 82.67,
+      "implicit_caught": 341,
+      "implicit_recall_pct": 93.17,
+      "normal_routed_count": 734,
+      "normal_fpr_pct": 78.34,
+      "borderline_queries_routed": 580,
+      "objective_score": 0.54
+    },
+    {
+      "threshold": 0.2,
+      "total_routed_count": 1037,
+      "routing_rate_pct": 78.8,
+      "implicit_caught": 335,
+      "implicit_recall_pct": 91.53,
+      "normal_routed_count": 689,
+      "normal_fpr_pct": 73.53,
+      "borderline_queries_routed": 529,
+      "objective_score": 0.5476
+    },
+    {
+      "threshold": 0.22,
+      "total_routed_count": 980,
+      "routing_rate_pct": 74.47,
+      "implicit_caught": 330,
+      "implicit_recall_pct": 90.16,
+      "normal_routed_count": 637,
+      "normal_fpr_pct": 67.98,
+      "borderline_queries_routed": 472,
+      "objective_score": 0.5617
+    },
+    {
+      "threshold": 0.25,
+      "total_routed_count": 910,
+      "routing_rate_pct": 69.15,
+      "implicit_caught": 322,
+      "implicit_recall_pct": 87.98,
+      "normal_routed_count": 575,
+      "normal_fpr_pct": 61.37,
+      "borderline_queries_routed": 402,
+      "objective_score": 0.573
+    },
+    {
+      "threshold": 0.28,
+      "total_routed_count": 854,
+      "routing_rate_pct": 64.89,
+      "implicit_caught": 311,
+      "implicit_recall_pct": 84.97,
+      "normal_routed_count": 531,
+      "normal_fpr_pct": 56.67,
+      "borderline_queries_routed": 346,
+      "objective_score": 0.5664
+    },
+    {
+      "threshold": 0.3,
+      "total_routed_count": 819,
+      "routing_rate_pct": 62.23,
+      "implicit_caught": 308,
+      "implicit_recall_pct": 84.15,
+      "normal_routed_count": 499,
+      "normal_fpr_pct": 53.26,
+      "borderline_queries_routed": 311,
+      "objective_score": 0.5753
+    },
+    {
+      "threshold": 0.35,
+      "total_routed_count": 729,
+      "routing_rate_pct": 55.4,
+      "implicit_caught": 290,
+      "implicit_recall_pct": 79.23,
+      "normal_routed_count": 428,
+      "normal_fpr_pct": 45.68,
+      "borderline_queries_routed": 221,
+      "objective_score": 0.564
+    },
+    {
+      "threshold": 0.4,
+      "total_routed_count": 649,
+      "routing_rate_pct": 49.32,
+      "implicit_caught": 270,
+      "implicit_recall_pct": 73.77,
+      "normal_routed_count": 368,
+      "normal_fpr_pct": 39.27,
+      "borderline_queries_routed": 141,
+      "objective_score": 0.5413
+    },
+    {
+      "threshold": 0.5,
+      "total_routed_count": 508,
+      "routing_rate_pct": 38.6,
+      "implicit_caught": 235,
+      "implicit_recall_pct": 64.21,
+      "normal_routed_count": 262,
+      "normal_fpr_pct": 27.96,
+      "borderline_queries_routed": 0,
+      "objective_score": 0.5023
+    }
+  ]
+}

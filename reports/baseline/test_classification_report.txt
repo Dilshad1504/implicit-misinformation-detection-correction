@@ -1,0 +1,20 @@
+IEEE Research Paper Evaluation Report
+Split: TEST (Unseen)
+============================================================
+
+              precision    recall  f1-score   support
+
+      NORMAL     0.6939    0.7619    0.7263       357
+    IMPLICIT     0.7231    0.6583    0.6891       357
+    EXPLICIT     0.9859    0.9776    0.9817       357
+
+    accuracy                         0.7993      1071
+   macro avg     0.8009    0.7993    0.7991      1071
+weighted avg     0.8009    0.7993    0.7991      1071
+
+
+Confusion Matrix (Rows=True, Columns=Pred):
+             NORMAL     IMPLICIT   EXPLICIT  
+NORMAL       272        85         0         
+IMPLICIT     117        235        5         
+EXPLICIT     3          5          349       

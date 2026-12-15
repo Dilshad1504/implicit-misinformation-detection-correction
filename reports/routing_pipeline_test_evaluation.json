@@ -1,0 +1,69 @@
+{
+  "dataset_split": "test",
+  "sample_size": 1317,
+  "class_distribution": {
+    "NORMAL": 937,
+    "IMPLICIT": 366,
+    "EXPLICIT": 14
+  },
+  "stage1_baseline": {
+    "accuracy_pct": 72.21,
+    "macro_f1": 0.6097,
+    "implicit_recall_baseline_pct": 63.66,
+    "inference_latency_ms_per_query": 11.5
+  },
+  "selected_operating_threshold": 0.22,
+  "threshold_comparison_table": [
+    {
+      "threshold": 0.2,
+      "total_routed": 1046,
+      "routing_rate_pct": 79.42,
+      "implicit_recall_pct": 93.72,
+      "implicit_caught": 343,
+      "normal_inspection_rate_pct": 73.53,
+      "normal_routed_count": 689,
+      "borderline_queries_count": 564
+    },
+    {
+      "threshold": 0.22,
+      "total_routed": 987,
+      "routing_rate_pct": 74.94,
+      "implicit_recall_pct": 91.8,
+      "implicit_caught": 336,
+      "normal_inspection_rate_pct": 67.98,
+      "normal_routed_count": 637,
+      "borderline_queries_count": 505
+    },
+    {
+      "threshold": 0.25,
+      "total_routed": 893,
+      "routing_rate_pct": 67.81,
+      "implicit_recall_pct": 88.52,
+      "implicit_caught": 324,
+      "normal_inspection_rate_pct": 59.23,
+      "normal_routed_count": 555,
+      "borderline_queries_count": 411
+    },
+    {
+      "threshold": 0.3,
+      "total_routed": 761,
+      "routing_rate_pct": 57.78,
+      "implicit_recall_pct": 82.24,
+      "implicit_caught": 301,
+      "normal_inspection_rate_pct": 47.6,
+      "normal_routed_count": 446,
+      "borderline_queries_count": 279
+    },
+    {
+      "threshold": 0.5,
+      "total_routed": 482,
+      "routing_rate_pct": 36.6,
+      "implicit_recall_pct": 66.12,
+      "implicit_caught": 242,
+      "normal_inspection_rate_pct": 24.12,
+      "normal_routed_count": 226,
+      "borderline_queries_count": 0
+    }
+  ],
+  "research_disclosure": "The routing threshold tau=0.22 was calibrated on the validation split. The test split (N=1,317) is evaluated here solely as an unbiased reporting benchmark."
+}
